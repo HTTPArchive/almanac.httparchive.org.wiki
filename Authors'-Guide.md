@@ -1,5 +1,3 @@
-# Authors' Guide
-
 This page is kind of an FAQ or list of best practices for chapter authors. Better organization to follow.
 
 ## Choosing metrics
