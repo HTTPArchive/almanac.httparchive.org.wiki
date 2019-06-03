@@ -1,5 +1,17 @@
 This page is kind of an FAQ or list of best practices for chapter authors. Better organization to follow.
 
+## General principles for technical writing
+
+The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. Familiarize yourselves with the "General principles" section, specifically:
+
+- [style and tone](https://developers.google.com/style/tone)
+- [accessible content](https://developers.google.com/style/accessibility)
+- [writing for a global audience](https://developers.google.com/style/translation)
+- [writing inclusive documentation](https://developers.google.com/style/inclusive-documentation)
+
+If all chapter authors and reviewers follow these guidelines, the Almanac will have a consistent style and unified voice.
+
+
 ## Choosing metrics
 
 **Use "percent of websites/requests" rather than "percent of traffic" when measuring adoption.** The HTTP Archive dataset has no concept of site popularity, so we should use metrics relative to the sample size.
