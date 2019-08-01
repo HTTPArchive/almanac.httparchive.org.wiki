@@ -19,6 +19,47 @@ FROM
 4. Fields are descriptively named in `snake_case` (lowercase and underscore-delimited)
 5. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
 
+## Formatting results
+Results with decimal places should be rounded to the nearest hundreth.
+
+When returning a percent value, ensure that the number is between 0 and 100, not 0 and 1, by multiplying the numerator by 100.
+
+```sql
+#standardSQL
+# Take the average percent of external stylesheets over all requests.
+SELECT
+  ROUND(COUNTIF(type = 'css') * 100 / COUNT(0), 2) AS pct_stylesheets
+FROM
+  `httparchive.summary_requests.2019_07_01_*`
+```
+
+## Almanac custom metrics and UDFs
+In the `pages` dataset, there is a payload property of `_almanac` containing an object with several custom metrics. See https://github.com/HTTPArchive/legacy.httparchive.org/blob/master/custom_metrics/almanac.js for the definitions of each metric.
+
+```sql
+#standardSQL
+# 01_15: Percent of pages that include link[rel=modulepreload]
+CREATE TEMP FUNCTION hasModulePreload(payload STRING)
+RETURNS BOOLEAN LANGUAGE js AS '''
+  try {
+    var $ = JSON.parse(payload);
+    var almanac = JSON.parse($._almanac);
+    return !!almanac['link-nodes'].find(e => e.rel.toLowerCase() == 'modulepreload');
+  } catch (e) {
+    return false;
+  }
+
+''';
+
+SELECT
+  COUNTIF(hasModulePreload(payload)) AS num_pages,
+  ROUND(COUNTIF(hasModulePreload(payload)) * 100 / COUNT(0), 2) AS pct_modulepreload
+FROM
+  `httparchive.pages.2019_07_01_*`
+```
+
+Sometimes the values in a custom metric are too complex to process using the `JSON_EXTRACT` functions in BigQuery, so you can do more complex analysis with a user-defined function (UDF). In the example above, the UDF parses both the payload JSON and the JSON-encoded `_almanac` custom metric.
+
 ## Almanac dataset
 `httparchive.almanac` is a dataset containing 1k subset tables for all standard datasets (lighthouse, pages, requests, response_bodies, summary_pages, summary_requests, technologies)
 
