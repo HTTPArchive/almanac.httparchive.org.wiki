@@ -16,7 +16,7 @@ FROM
 1. The first line should be `#standardSQL` so the query is interpreted as [Standard SQL](https://cloud.google.com/bigquery/docs/reference/standard-sql/enabling-standard-sql) syntax
 2. The next line(s) should be a comment describing what the query is analyzing and the metric ID(s) if relevant
 3. Use uppercase for all SQL keywords (SELECT, COUNT, AS, FROM, etc)
-4. Name fields in `snake_case` (lowercase and underscore-delimited)
+4. Fields are descriptively named in `snake_case` (lowercase and underscore-delimited)
 5. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
 
 ## Almanac dataset
