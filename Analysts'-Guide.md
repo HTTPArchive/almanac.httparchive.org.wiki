@@ -1,6 +1,6 @@
 ## Expensing queries
 
-The Analysts team will be added to a whitelist so that any costs incurred to query the dataset are covered by HTTP Archive.
+The Analysts team will be added to a whitelist so that any costs incurred to query the dataset are covered by HTTP Archive. Reach out to rviscomi@ to get your coupon code.
 
 ## Query conventions
 
