@@ -8,9 +8,12 @@ The Analysts team will be added to a whitelist so that any costs incurred to que
 #standardSQL
 # The number of unique websites in the July 2019 crawl.
 SELECT
+  _TABLE_SUFFIX AS client,
   COUNT(DISTINCT url) AS num_pages
 FROM
   `httparchive.summary_pages.2019_07_01_*`
+GROUP BY
+  client
 ```
 
 1. The first line should be `#standardSQL` so the query is interpreted as [Standard SQL](https://cloud.google.com/bigquery/docs/reference/standard-sql/enabling-standard-sql) syntax
@@ -18,6 +21,7 @@ FROM
 3. Use uppercase for all SQL keywords (SELECT, COUNT, AS, FROM, etc)
 4. Fields are descriptively named in `snake_case` (lowercase and underscore-delimited)
 5. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
+6. Separate the desktop and mobile results by grouping by client. When using a wildcard, this will be the `_TABLE_SUFFIX` special value.
 
 ## Formatting results
 Results with decimal places should be rounded to the nearest hundreth.
