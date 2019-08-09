@@ -32,9 +32,12 @@ When returning a percent value, ensure that the number is between 0 and 100, not
 #standardSQL
 # Take the average percent of external stylesheets over all requests.
 SELECT
+  _TABLE_SUFFIX AS client,
   ROUND(COUNTIF(type = 'css') * 100 / COUNT(0), 2) AS pct_stylesheets
 FROM
   `httparchive.summary_requests.2019_07_01_*`
+GROUP BY
+  client
 ```
 
 ## Almanac custom metrics and UDFs
@@ -56,10 +59,13 @@ RETURNS BOOLEAN LANGUAGE js AS '''
 ''';
 
 SELECT
+  _TABLE_SUFFIX AS client,
   COUNTIF(hasModulePreload(payload)) AS num_pages,
   ROUND(COUNTIF(hasModulePreload(payload)) * 100 / COUNT(0), 2) AS pct_modulepreload
 FROM
   `httparchive.pages.2019_07_01_*`
+GROUP BY
+  client
 ```
 
 Sometimes the values in a custom metric are too complex to process using the `JSON_EXTRACT` functions in BigQuery, so you can do more complex analysis with a user-defined function (UDF). In the example above, the UDF parses both the payload JSON and the JSON-encoded `_almanac` custom metric.
@@ -77,11 +83,14 @@ There are also several preprocessed tables to make querying more convenient and 
 #standardSQL
 # Calculates the percent of pages that reference the word "almanac" (case-insensitive).
 SELECT
+  client,
   COUNTIF(REGEXP_CONTAINS(body, '(?i)almanac')) / COUNT(0) AS pct_almanac
 FROM
   `httparchive.almanac.summary_response_bodies`
 WHERE
   firstHtml
+GROUP BY
+  client
 ```
 
 Note that `summary_response_bodies` is an 18 TB table, but thanks to the clustering, this query is limited to _only_ the response bodies that are marked as `firstHtml`. So the query actually completes in ~13 seconds and consumes only 850 GB.
