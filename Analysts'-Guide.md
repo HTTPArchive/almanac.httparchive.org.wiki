@@ -40,6 +40,27 @@ GROUP BY
   client
 ```
 
+*Note*: If you sort by the rounded percent, also be sure to specify a secondary sort field (like the numerator) or more specifically the unrounded percentage. For example:
+
+```sql
+ SELECT
+  _TABLE_SUFFIX AS client,
+  element,
+  COUNT(DISTINCT url) AS pages,
+  total,
+  ROUND(COUNT(DISTINCT url) * 100 / total, 2) AS pct
+FROM
+  `some_dataset`
+GROUP BY
+  client,
+  total,
+  element
+ORDER BY
+  # Sorting by the quotient of pages/total. This value is _not_ rounded.
+  pages / total DESC,
+  client
+```
+
 ## Almanac custom metrics and UDFs
 In the `pages` dataset, there is a payload property of `_almanac` containing an object with several custom metrics. See https://github.com/HTTPArchive/legacy.httparchive.org/blob/master/custom_metrics/almanac.js for the definitions of each metric.
 
