@@ -40,7 +40,7 @@ GROUP BY
   client
 ```
 
-*Note*: If you sort by the rounded percent, also be sure to specify a secondary sort field (like the numerator) or more specifically the unrounded percentage. For example:
+*Note*: If you sort by the rounded percent, also be sure to specify a secondary sort field (like the numerator) or more specifically the unrounded percentage. Otherwise you may get [unexpected results](https://docs.google.com/a/httparchive.org/spreadsheets/d/1WnDKLar_0Btlt9UgT53Giy2229bpV4IM2D_v6OM_WzA/edit?disco=AAAADZh4CYY) due to the loss of granularity. For example:
 
 ```sql
  SELECT
