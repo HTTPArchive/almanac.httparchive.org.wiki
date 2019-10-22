@@ -1,6 +1,14 @@
 # Copyediting
 
-TODO
+The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. The Almanac will most closely follow the "General principles" section, specifically:
+
+- [style-guide highlights](https://developers.google.com/style/highlights) (if nothing else, read this!)
+- [style and tone](https://developers.google.com/style/tone)
+- [accessible content](https://developers.google.com/style/accessibility)
+- [writing for a global audience](https://developers.google.com/style/translation)
+- [writing inclusive documentation](https://developers.google.com/style/inclusive-documentation)
+
+The general tone of the Almanac is "work fun", where we get into the weeds of statistics but try to make it fun and approachable for the average web developer without becoming too silly.
 
 ## Non-technical
 
