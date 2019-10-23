@@ -13,6 +13,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 ## Meta
 
 * When referring to the Web Almanac project, prefer "**Web Almanac**" or "**the Almanac**" not "the almanac"
+* Refer to the "**HTTP Archive**" as such, not "HttpArchive" or similar
 
 ## Non-technical
 
