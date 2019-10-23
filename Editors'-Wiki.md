@@ -10,6 +10,10 @@ The [Google Developer Documentation Style Guide](https://developers.google.com/s
 
 The general tone of the Almanac is "work fun", where we get into the weeds of statistics but try to make it fun and approachable for the average web developer without becoming too silly.
 
+## Meta
+
+* When referring to the Web Almanac project, prefer "**Web Almanac**" or "**the Almanac**" not "the almanac"
+
 ## Non-technical
 
 * Prefer EN-US spelling throughout: "**color**" not "colour"
