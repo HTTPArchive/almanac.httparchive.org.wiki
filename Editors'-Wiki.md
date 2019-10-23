@@ -13,6 +13,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 ## Non-technical
 
 * Prefer EN-US spelling throughout: "**color**" not "colour"
+* Prefer oxford comma: "**a, b, and c**" not "a, b and c"
 
 ## Technical
 
