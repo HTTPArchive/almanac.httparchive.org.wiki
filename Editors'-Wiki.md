@@ -51,17 +51,49 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Check all external links work.
 * Add links to specifications, blog posts, wikipedia for terms, complex subjects or where more reading can be done.
 * Check Graphics look good.
-* Add `<figure>` tags around the figure with `<figcaption>` tags.
+* Add `<figure>` tags around images with `<figcaption>` tags.
 
 ```
 <figure markdown>
-[![text that you want to go into the alt attribute for the image](/static/images/2019/20_HTTP_2/whatpushisusedfor.png)](/static/images/2019/20_HTTP_2/whatpushisusedfor.png)
+[![Pie chart breaking down the percent of asset types that are pushed. JavaScript makes up almost half of the assets, then CSS with about a quarter, images about an eigth, and various text-based types making up the rest.](/static/images/2019/20_HTTP_2/whatpushisusedfor.png)](/static/images/2019/20_HTTP_2/whatpushisusedfor.png)
 <figcaption>Figure 12. What asset types is push used for?</figcaption>
 </figure>
 ```
 
+Note the very description alt text.
 Note the image location is referenced twice - once to draw the image, and a second time to link to it when clicked so it can open the full sized image. 
-* Tables of data should also have figure captions.
+* Google embedded data sheets should also have `<figure>` tags with `<figcaption>` tags, though it is not possible to add Alt text:
+
+```
+<figure>
+<iframe width="600" height="940" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSQlf3_ySLPB5322aTumUZhbVGdaUdkmi1Hs4bYuO3Z1kqM4xspx7REbwXukwPd_tsOSg6oImzpYLM9/pubchart?oid=792398959&amp;format=interactive"></iframe>
+<figcaption>Figure 7. Distribution of websites labelled as having fast, moderate, or slow FCP, broken down by geo.</figcaption>
+</figure>
+```
+
+* Tables of data should also have have `<figure>` tags with `<figcaption>` tags, and no alt text is required:
+
+```
+<figure markdown>
+| CDN               | Prioritizes Correctly? | Desktop | Mobile | Both   |
+| ----------------- | -----------------------| ------- | ------ | ------ |
+| Not using CDN     | Unknown                | 57.81%  | 60.41% | 59.21% |
+| Cloudflare        | Pass                   | 23.15%  | 21.77% | 22.40% |
+| Google            | Fail                   |  6.67%  |  7.11% |  6.90% |
+| Amazon CloudFront | Fail                   |  2.83%  |  2.38% |  2.59% |
+| Fastly            | Pass                   |  2.40%  |  1.77% |  2.06% |
+| Akamai            | Pass                   |  1.79%  |  1.50% |  1.64% |
+|                   | Unknown                |  1.32%  |  1.58% |  1.46% |
+| WordPress         | Pass                   |  1.12%  |  0.99% |  1.05% |
+| Sucuri Firewall   | Fail                   |  0.88%  |  0.75% |  0.81% |
+| Incapsula         | Fail                   |  0.39%  |  0.34% |  0.36% |
+| Netlify           | Fail                   |  0.23%  |  0.15% |  0.19% |
+| OVH CDN           | Unknown                |  0.19%  |  0.18% |  0.18% |
+
+<figcaption>Figure 13. HTTP/2 prioritization support in common CDNs.</figcaption>
+</figure>
+```
+
 * If tables are written in HTML (e.g. to allow use of `colspan` and the like) then ensure headers use `th` tags.
 * Merge paragraphs into single lines - do not try to use newlines to format the markdown to avoid word wrap as too difficult to maintain with edits.
 * Regenerate the chapter and repeat the Word SpellCheck above (in a new Word document so any ignores are not ignored a second time).
