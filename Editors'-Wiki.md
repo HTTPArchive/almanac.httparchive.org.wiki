@@ -62,12 +62,16 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 
 Note the very description alt text.
 Note the image location is referenced twice - once to draw the image, and a second time to link to it when clicked so it can open the full sized image. 
-* Google embedded data sheets should also have `<figure>` tags with `<figcaption>` tags, though it is not possible to add Alt text:
+* Google embedded data sheets should also have `<figure>` tags with `<figcaption>` tags with Alt text in a div with class of "visually-hidden":
 
 ```
 <figure>
-<iframe width="600" height="940" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSQlf3_ySLPB5322aTumUZhbVGdaUdkmi1Hs4bYuO3Z1kqM4xspx7REbwXukwPd_tsOSg6oImzpYLM9/pubchart?oid=792398959&amp;format=interactive"></iframe>
-<figcaption>Figure 7. Distribution of websites labelled as having fast, moderate, or slow FCP, broken down by geo.</figcaption>
+  <iframe aria-labelledby="fig1-caption" width="600" height="371" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSQlf3_ySLPB5322aTumUZhbVGdaUdkmi1Hs4bYuO3Z1kqM4xspx7REbwXukwPd_tsOSg6oImzpYLM9/pubchart?oid=115935793&amp;format=interactive"></iframe>
+  <a href="/static/images/2019/07_Performance/fig1.png" class="fig1-mobile">
+    <img src="/static/images/2019/07_Performance/fig1.png" aria-labelledby="fig1-caption">
+  </a>
+  <div id="fig1-caption" class="visually-hidden">Figure 1. Descriptive text for screen reader users here.</div>
+  <figcaption>Figure 1. Distribution of websites' fast, moderate, and slow FCP performance.</figcaption>
 </figure>
 ```
 
