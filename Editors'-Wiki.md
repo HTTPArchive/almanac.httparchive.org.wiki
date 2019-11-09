@@ -45,6 +45,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Acronyms should be written out in full first time they are used and be conscious of the table of contents generated for the chapter if it's full of acronyms as that may be the first thing the reader sees.
 * Ensure they have the required meta data at the top (check a reviewed chapter for what that is)
 * Check headings - should start with an H2 introduction (`## Introduction`, and not `## Intro`), as the chapter generator will add the H1 chapter title. All other headings should be H2 - H6. Look at the table of contents in generated version to ensure the headings are at correct level.
+* Headings should be sentence case, that is only have first word, proper nouns and acronyms capitalized (e.g. `## How do cache TTLs compare to resource age?`).
 * Ensure there is a Conclusion (`## Conclusion`) and ask Author for one if not, for consistency.
 * Check internal links. They should be of the form `[JavaScript](./javascript) chapter` with a `./` reference, and the link should be on the chapter text itself but not the word "chapter". It is also acceptable to link related text (e.g. `It is important for your website not to be [slow](./performance)`). Make sure no trailing slashed in chapter text (e.g. `./performance/`).
 * Check if more internal links could be added - it's good to reference the other Almanac pages.
@@ -61,8 +62,9 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 ```
 
 Note the very description alt text.
-Note the image location is referenced twice - once to draw the image, and a second time to link to it when clicked so it can open the full sized image. 
-* Google embedded data sheets should also have `<figure>` tags with `<figcaption>` tags with Alt text in a div with class of "visually-hidden":
+Note the image location is referenced twice - once to draw the image, and a second time to link to it when clicked so it can open the full sized image.
+Note that figacaptions should be in sentence case and end with a period or other punctuation mark like a question mark.
+* Google embedded data sheets should also have `<figure>` tags with `<figcaption>` tags with a fallback for mobile and Alt text in a div with class of "visually-hidden":
 
 ```
 <figure>
@@ -100,6 +102,8 @@ Note the image location is referenced twice - once to draw the image, and a seco
 
 * If tables are written in HTML (e.g. to allow use of `colspan` and the like) then ensure headers use `th` tags.
 * Merge paragraphs into single lines - do not try to use newlines to format the markdown to avoid word wrap as too difficult to maintain with edits.
+* Numbers less then ten should be written ("ten" not "10") except for percentages.
+* Code format code and technical items (e.g. HTTP Header names)
 * Regenerate the chapter and repeat the Word SpellCheck above (in a new Word document so any ignores are not ignored a second time).
 * Maybe use an [HTML validator](https://validator.w3.org/nu/) to spot any bugs in the code by copying and pasting the HTML. Not these can report errors that are nothing to do wiht the chapter markdown (compare to an already edited chapter to see the common templating issues).
 * Submit a PR with the author as a reviewer
