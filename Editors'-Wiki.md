@@ -25,6 +25,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Put a space between values and their units: "**10 MB**" not "10MB"
 * Use two words for "**web page**" as opposed to "webpage", unless used in WebPageTest
 * Use lowercase "**web**" and "**internet**", avoid "world wide Web"
+* [Filename extensions should be avoided](https://developers.google.com/style/filenames#file-type-names)
 
 ## Suggested Process
 
