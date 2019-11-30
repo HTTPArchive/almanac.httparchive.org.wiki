@@ -58,25 +58,27 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Add `<figure>` tags around images with `<figcaption>` tags.
 
 ```
-<figure markdown>
-[![Pie chart breaking down the percent of asset types that are pushed. JavaScript makes up almost half of the assets, then CSS with about a quarter, images about an eigth, and various text-based types making up the rest.](/static/images/2019/20_HTTP_2/whatpushisusedfor.png)](/static/images/2019/20_HTTP_2/whatpushisusedfor.png)
-<figcaption>Figure 12. What asset types is push used for?</figcaption>
+<figure id="fig-2">
+    <a href="/static/images/2019/20_HTTP_2/ch20_fig2_http2_usage_by_request.png">
+        <img alt="Figure 2. HTTP/2 usage by request." aria-labelledby="fig2-caption" aria-describedby="fig2-description" src="/static/images/2019/20_HTTP_2/ch20_fig2_http2_usage_by_request.png" width="600" loading="lazy" />
+    </a>
+    <div id="fig2-description" class="visually-hidden">Timeseries chart of HTTP/2 usage showing adoption at 55% for both desktop and mobile as of July 2019. The trend is growing steadily at about 15 points per year.</div>
+    <figcaption id="fig2-caption">Figure 2. HTTP/2 usage by request. (Source: <a href="https://httparchive.org/reports/state-of-the-web#h2">HTTP Archive</a>)</figcaption>
 </figure>
 ```
 
-Note the very description alt text.
+Note the very description alt text, aria-labelledby and aria-describedby
 Note the image location is referenced twice - once to draw the image, and a second time to link to it when clicked so it can open the full sized image.
-Note that figacaptions should be in sentence case and end with a period or other punctuation mark like a question mark.
-* Google embedded data sheets should also have `<figure>` tags with `<figcaption>` tags with a fallback for mobile and Alt text in a div with class of "visually-hidden":
+Note that figcaptions should be in sentence case and end with a period or other punctuation mark like a question mark.
+* Google embedded data sheets should be created with `data-` added to the fallback imagev(JavaScript will automatically convert these to iFrames if the client supports it):
 
 ```
-<figure>
-  <iframe aria-labelledby="fig1-caption" width="600" height="371" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSQlf3_ySLPB5322aTumUZhbVGdaUdkmi1Hs4bYuO3Z1kqM4xspx7REbwXukwPd_tsOSg6oImzpYLM9/pubchart?oid=115935793&amp;format=interactive"></iframe>
-  <a href="/static/images/2019/07_Performance/fig1.png" class="fig1-mobile">
-    <img src="/static/images/2019/07_Performance/fig1.png" aria-labelledby="fig1-caption">
-  </a>
-  <div id="fig1-caption" class="visually-hidden">Figure 1. Descriptive text for screen reader users here.</div>
-  <figcaption>Figure 1. Distribution of websites' fast, moderate, and slow FCP performance.</figcaption>
+<figure id="fig1">
+    <a href="/static/images/2019/07_Performance/fig1.png">
+        <img src="/static/images/2019/07_Performance/fig1.png" alt="Figure 1. Distribution of websites' fast, moderate, and slow FCP performance." aria-labelledby="fig1-caption" aria-describedby="fig1-description" width="600" data-width="600" data-height="371" data-seamless="" data-frameborder="0" data-scrolling="no" data-src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSQlf3_ySLPB5322aTumUZhbVGdaUdkmi1Hs4bYuO3Z1kqM4xspx7REbwXukwPd_tsOSg6oImzpYLM9/pubchart?oid=115935793&amp;format=interactive" loading="lazy" />
+    </a>
+    <div id="fig1-description" class="visually-hidden">Distribution of 1,000 websites' fast, moderate, and slow FCP. The distribution of fast FCP appears to be linear from 100% to 0%.</div>
+    <figcaption id="fig1-caption">Figure 1. Distribution of websites' fast, moderate, and slow FCP performance.</figcaption>
 </figure>
 ```
 
@@ -99,13 +101,13 @@ Note that figacaptions should be in sentence case and end with a period or other
 | Netlify           | Fail                   |  0.23%  |  0.15% |  0.19% |
 | OVH CDN           | Unknown                |  0.19%  |  0.18% |  0.18% |
 
-<figcaption>Figure 13. HTTP/2 prioritization support in common CDNs.</figcaption>
+<figcaption>Figure 14. HTTP/2 prioritization support in common CDNs.</figcaption>
 </figure>
 ```
 
 * If tables are written in HTML (e.g. to allow use of `colspan` and the like) then ensure headers use `th` tags.
 * Merge paragraphs into single lines - do not try to use newlines to format the markdown to avoid word wrap as too difficult to maintain with edits.
-* Numbers less then ten should be written ("ten" not "10") except for percentages.
+* Numbers less than ten should be written ("ten" not "10") except for percentages.
 * Code format code and technical items (e.g. HTTP Header names)
 * Regenerate the chapter and repeat the Word SpellCheck above (in a new Word document so any ignores are not ignored a second time).
 * Maybe use an [HTML validator](https://validator.w3.org/nu/) to spot any bugs in the code by copying and pasting the HTML. Not these can report errors that are nothing to do wiht the chapter markdown (compare to an already edited chapter to see the common templating issues).
