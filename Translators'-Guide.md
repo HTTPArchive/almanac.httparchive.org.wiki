@@ -16,3 +16,27 @@ Below are the guidelines we are following for Translations. Note certain languag
 * When language convention uses spaces, where these do not exist in English, but they should not be separated by line breaks, then use `&nbsp;`. For example in English we use 25% (with no space) but French uses 25 % (with a space). So in the French version it should be translated as `25&nbsp;%` to prevent line breaks separating the 25 and the %. Similarly French normally puts a space before colons, whereas English does not.
 * There will be differences and disagreements between translations. Languages are fluid and spoken in many different places and ways around the world. We will leave it to the translation teams to try to reach consensus. Where either phrasing could be used, the pull request author has final say (reviews are suggestions not dictates) but would strongly advise trying to get consensus. This project is for fun, and we're trying to reach more people by translating, so let's not lose sight over that a disagreement over best way to phrase something. If it helps I would advise the primary or most common dialect is used (e.g. French spoken in France, rather than in Canada) - even if this means swallowing pride about the incorrect use of "American English" when they didn't even invent the language! 😁
 * Ideally use `<i lang="en"></i>` syntax when leaving a phrase untranslated and in English (e.g. `<i lang="en">as-a-Service</i>`). This is better for accessibility as [otherwise screen-readers may not read content out correctly](https://www.youtube.com/watch?v=0uzxu9dQnuU).
+
+## Translation status
+  | English | Spanish | French | Japanese
+-- | -- | -- | -- | --
+JavaScript | ✓ | ✓ |   |  
+CSS | ✓ | ✓ |   | ✓
+Markup | ✓ | ✓ | ✓ | ✓
+Media | ✓ |   |   |  
+Third Parties | ✓ |   | ✓ |  
+Fonts | ✓ |   |   |  
+Performance | ✓ | ✓ |   | ✓
+Security | ✓ |   |   |  
+Accessibility | ✓ |   |   | ✓
+SEO | ✓ |   |   | ✓
+PWA | ✓ |   |   | ✓
+Mobile Web | ✓ |   |   |  
+Ecommerce | ✓ | ✓ |   |  
+CMS | ✓ |   | ✓ |  
+Compression | ✓ |   |   |  
+Caching | ✓ |   | ✓ | ✓
+CDN | ✓ |   |   | ✓
+Page Weight | ✓ |   |   | ✓
+Resource Hints | ✓ |   | ✓ |  
+HTTP/2 | ✓ |   |   | ✓
