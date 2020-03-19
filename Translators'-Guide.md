@@ -18,25 +18,27 @@ Below are the guidelines we are following for Translations. Note certain languag
 * Ideally use `<i lang="en"></i>` syntax when leaving a phrase untranslated and in English (e.g. `<i lang="en">as-a-Service</i>`). This is better for accessibility as [otherwise screen-readers may not read content out correctly](https://www.youtube.com/watch?v=0uzxu9dQnuU).
 
 ## Translation status
-  | English | Spanish | French | Japanese
--- | -- | -- | -- | --
-JavaScript | ✓ | ✓ |   |  
-CSS | ✓ | ✓ |   | ✓
-Markup | ✓ | ✓ | ✓ | ✓
-Media | ✓ |   |   |  
-Third Parties | ✓ |   | ✓ |  
-Fonts | ✓ |   |   |  
-Performance | ✓ | ✓ |   | ✓
-Security | ✓ |   |   |  
-Accessibility | ✓ |   |   | ✓
-SEO | ✓ |   |   | ✓
-PWA | ✓ |   |   | ✓
-Mobile Web | ✓ |   |   |  
-Ecommerce | ✓ | ✓ |   |  
-CMS | ✓ |   | ✓ |  
-Compression | ✓ |   |   |  
-Caching | ✓ |   | ✓ | ✓
-CDN | ✓ |   |   | ✓
-Page Weight | ✓ |   |   | ✓
-Resource Hints | ✓ |   | ✓ |  
-HTTP/2 | ✓ |   |   | ✓
+
+  | English | [Spanish](https://github.com/HTTPArchive/almanac.httparchive.org/issues/498) | [French](https://github.com/HTTPArchive/almanac.httparchive.org/issues/539) | [Japanese](https://github.com/HTTPArchive/almanac.httparchive.org/issues/586) | [Russian](https://github.com/HTTPArchive/almanac.httparchive.org/issues/587) | [Italian](https://github.com/HTTPArchive/almanac.httparchive.org/issues/585) | [Arabic](https://github.com/HTTPArchive/almanac.httparchive.org/issues/540) | [Portuguese](https://github.com/HTTPArchive/almanac.httparchive.org/issues/505)
+-- | -- | -- | -- | -- | -- | -- | -- | --
+JavaScript | ✓ | ✓ |   |   |   |   |   |  
+CSS | ✓ | ✓ |   | ✓ |   |   |   |  
+Markup | ✓ | ✓ | ✓ | ✓ |   |   |   |  
+Media | ✓ |   |   |   |   |   |   |  
+Third Parties | ✓ |   | ✓ |   |   |   |   |  
+Fonts | ✓ |   |   |   |   |   |   |  
+Performance | ✓ | ✓ |   | ✓ |   |   |   |  
+Security | ✓ |   |   |   |   |   |   |  
+Accessibility | ✓ |   |   | ✓ |   |   |   |  
+SEO | ✓ |   |   | ✓ |   |   |   |  
+PWA | ✓ |   |   | ✓ |   |   |   |  
+Mobile Web | ✓ |   |   |   |   |   |   |  
+Ecommerce | ✓ | ✓ |   |   |   |   |   |  
+CMS | ✓ |   | ✓ |   |   |   |   |  
+Compression | ✓ |   |   |   |   |   |   |  
+Caching | ✓ |   | ✓ | ✓ |   |   |   |  
+CDN | ✓ |   |   | ✓ |   |   |   |  
+Page Weight | ✓ |   |   | ✓ |   |   |   |  
+Resource Hints | ✓ |   | ✓ |   |   |   |   |  
+HTTP/2 | ✓ |   |   | ✓ |   |   |   |  
+
