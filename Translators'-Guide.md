@@ -35,7 +35,7 @@ PWA            | ✓ |   |   | ✓ |   |   |   |  
 Mobile Web     | ✓ |   |   |   |   |   |   |  
 Ecommerce      | ✓ | ✓ |   |   |   |   |   |  
 CMS            | ✓ |   | ✓ |   |   |   |   |  
-Compression    | ✓ | ✓ |   |   |   |   |   |  
+Compression    | ✓ |   |   | ✓ |   |   |   |  
 Caching        | ✓ |   | ✓ | ✓ |   |   |   |  
 CDN            | ✓ |   |   | ✓ |   |   |   |  
 Page Weight    | ✓ |   |   | ✓ |   |   |   |  
