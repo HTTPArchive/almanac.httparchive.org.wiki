@@ -25,7 +25,7 @@ JavaScript     | ✓ | ✓ |   |   |   |   |   |  
 CSS.           | ✓ | ✓ |   | ✓ |   |   |   |  
 Markup         | ✓ | ✓ | ✓ | ✓ |   |   |   |  
 Media          | ✓ |   |   |   |   |   |   |  
-Third Parties  | ✓ |   | ✓ |   |   |   |   |  
+Third Parties  | ✓ |   | ✓ | ✓ |   |   |   |  
 Fonts          | ✓ |   |   |   |   |   |   |  
 Performance    | ✓ | ✓ |   | ✓ |   |   |   |  
 Security       | ✓ |   |   |   |   |   |   |  
