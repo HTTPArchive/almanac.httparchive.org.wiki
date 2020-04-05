@@ -28,7 +28,7 @@ Media          | ✓ |   |   |   |   |   |   |  
 Third Parties  | ✓ |   | ✓ | ✓ |   |   |   |  
 Fonts          | ✓ |   |   |   |   |   |   |  
 Performance    | ✓ | ✓ |   | ✓ |   |   |   |  
-Security       | ✓ |   |   |   |   |   |   |  
+Security       | ✓ |   |   | ✓ |   |   |   |  
 Accessibility  | ✓ |   |   | ✓ |   |   |   |  
 SEO            | ✓ |   |   | ✓ |   |   |   |  
 PWA            | ✓ |   |   | ✓ |   |   |   |  
