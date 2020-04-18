@@ -34,7 +34,7 @@ SEO            | ✓ |   |   | ✓ |   |   |   |  
 PWA            | ✓ |   |   | ✓ |   |   |   |  
 Mobile Web     | ✓ |   |   | ✓ |   |   |   |  
 Ecommerce      | ✓ | ✓ |   |   |   |   |   |  
-CMS            | ✓ |   | ✓ |   |   |   |   |  
+CMS            | ✓ |   | ✓ | ✓ |   |   |   |  
 Compression    | ✓ |   |   | ✓ |   |   |   |  
 Caching        | ✓ |   | ✓ | ✓ |   |   |   |  
 CDN            | ✓ |   |   | ✓ |   |   |   |  
