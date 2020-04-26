@@ -26,11 +26,11 @@ CSS.           | ✓ | ✓ |   | ✓ |   |   |   |  
 Markup         | ✓ | ✓ | ✓ | ✓ |   |   |   |  
 Media          | ✓ |   |   |   |   |   |   |  
 Third Parties  | ✓ |   | ✓ | ✓ |   |   |   |  
-Fonts          | ✓ |   |   |   |   |   |   |  
+Fonts          | ✓ |   |   | ✓ |   |   |   |  
 Performance    | ✓ | ✓ |   | ✓ |   |   |   |  
 Security       | ✓ |   |   | ✓ |   |   |   |  
 Accessibility  | ✓ |   |   | ✓ |   |   |   |  
-SEO            | ✓ |   | ✓ | ✓ |   |   |   |  
+SEO            | ✓ | ✓ | ✓ | ✓ |   |   |   |  
 PWA            | ✓ |   |   | ✓ |   |   |   |  
 Mobile Web     | ✓ |   |   | ✓ |   |   |   |  
 Ecommerce      | ✓ | ✓ |   | ✓ |   |   |   |  
