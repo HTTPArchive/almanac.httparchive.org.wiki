@@ -29,7 +29,7 @@ Third Parties  | ✓ |   | ✓ | ✓ |   |   |   |  
 Fonts          | ✓ |   |   | ✓ |   |   |   |  
 Performance    | ✓ | ✓ |   | ✓ |   |   |   |  
 Security       | ✓ |   |   | ✓ |   |   |   |  
-Accessibility  | ✓ |   |   | ✓ |   |   |   |  
+Accessibility  | ✓ | ✓ |   | ✓ |   |   |   |  
 SEO            | ✓ | ✓ | ✓ | ✓ |   |   |   |  
 PWA            | ✓ |   |   | ✓ |   |   |   |  
 Mobile Web     | ✓ |   |   | ✓ |   |   |   |  
