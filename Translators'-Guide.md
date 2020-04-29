@@ -39,6 +39,6 @@ Compression    | ✓ |   |   | ✓ |   |   |   |  
 Caching        | ✓ |   | ✓ | ✓ |   |   |   |  
 CDN            | ✓ |   |   | ✓ |   |   |   |  
 Page Weight    | ✓ |   |   | ✓ |   |   |   |  
-Resource Hints | ✓ |   | ✓ |   |   |   |   |  
+Resource Hints | ✓ |   | ✓ | ✓ |   |   |   |  
 HTTP/2         | ✓ |   |   | ✓ |   |   |   |  
 
