@@ -24,7 +24,7 @@ Below are the guidelines we are following for Translations. Note certain languag
 JavaScript     | ✓ | ✓ |   |   |   |   |   |  
 CSS.           | ✓ | ✓ |   | ✓ |   |   |   |  
 Markup         | ✓ | ✓ | ✓ | ✓ |   |   |   |  
-Media          | ✓ |   |   |   |   |   |   |  
+Media          | ✓ |   |   | ✓ |   |   |   |  
 Third Parties  | ✓ |   | ✓ | ✓ |   |   |   |  
 Fonts          | ✓ |   |   | ✓ |   |   |   |  
 Performance    | ✓ | ✓ |   | ✓ |   |   |   |  
