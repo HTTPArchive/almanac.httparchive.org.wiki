@@ -21,7 +21,7 @@ Below are the guidelines we are following for Translations. Note certain languag
 
   | English | [Spanish](https://github.com/HTTPArchive/almanac.httparchive.org/issues/498) | [French](https://github.com/HTTPArchive/almanac.httparchive.org/issues/539) | [Japanese](https://github.com/HTTPArchive/almanac.httparchive.org/issues/586) | [Russian](https://github.com/HTTPArchive/almanac.httparchive.org/issues/587) | [Italian](https://github.com/HTTPArchive/almanac.httparchive.org/issues/585) | [Arabic](https://github.com/HTTPArchive/almanac.httparchive.org/issues/540) | [Portuguese](https://github.com/HTTPArchive/almanac.httparchive.org/issues/505)
 -- | -- | -- | -- | -- | -- | -- | -- | --
-JavaScript     | ✓ | ✓ |   |   |   |   |   |  
+JavaScript     | ✓ | ✓ |   | ✓ |   |   |   |  
 CSS.           | ✓ | ✓ |   | ✓ |   |   |   |  
 Markup         | ✓ | ✓ | ✓ | ✓ |   |   |   |  
 Media          | ✓ |   |   | ✓ |   |   |   |  
