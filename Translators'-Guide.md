@@ -32,7 +32,7 @@ Security       | ✓ |   |   | ✓ |   |   |   |  
 Accessibility  | ✓ |   | ✓ | ✓ |   |   |   |  
 SEO            | ✓ | ✓ | ✓ | ✓ |   |   |   |  
 PWA            | ✓ |   |   | ✓ |   |   |   |  
-Mobile Web     | ✓ |   |   | ✓ |   |   |   |  
+Mobile Web     | ✓ |   | ✓ | ✓ |   |   |   |  
 Ecommerce      | ✓ | ✓ |   | ✓ |   |   |   |  
 CMS            | ✓ |   | ✓ | ✓ |   |   |   |  
 Compression    | ✓ |   |   | ✓ |   |   |   |  
