@@ -30,7 +30,7 @@ Fonts          | ✓ |   |   | ✓ |   |   |   |  
 Performance    | ✓ | ✓ |   | ✓ |   |   |   |  
 Security       | ✓ |   |   | ✓ |   |   |   |  
 Accessibility  | ✓ |   | ✓ | ✓ |   |   |   |  
-SEO            | ✓ | ✓ | ✓ | ✓ |   |   |   |  
+SEO            | ✓ |   | ✓ | ✓ |   |   |   |  
 PWA            | ✓ |   |   | ✓ |   |   |   |  
 Mobile Web     | ✓ |   | ✓ | ✓ |   |   |   |  
 Ecommerce      | ✓ | ✓ |   | ✓ |   |   |   |  
