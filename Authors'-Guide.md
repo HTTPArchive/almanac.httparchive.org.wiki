@@ -1,5 +1,13 @@
 This page is kind of an FAQ or list of best practices for chapter authors. Better organization to follow.
 
+## Commitment
+
+If you're considering becoming an author of a Web Almanac chapter, you're probably wondering what the level of commitment is. Authors' responsibilities are all different depending on the complexity of the topic, number of coauthors, and how much you have to say. Generally though, you should expect to spend your time in the following way:
+
+- Content planning: about 2 hours working with coauthors and peer reviewers to brainstorm the scope of the chapter and what stats/metrics you'd need from the HTTP Archive dataset. The planning phase may vary year to year but will typically occur during May-June.
+- Data validation: about 1 hour working with data analysts to validate that the results pulled from the dataset align with your expectations. This phase is meant to catch analysis bugs early so we can rerun queries and ensure that your chapter is methodologically valid. This phase typically occurs in August-September.
+- Content writing: about 12 hours working with coauthors, peer reviewers, data analysts, and editors to write and revise the contents of the chapter. This phase typically occurs in October-November.
+
 ## General principles for technical writing
 
 The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. Familiarize yourselves with the "General principles" section, specifically:
