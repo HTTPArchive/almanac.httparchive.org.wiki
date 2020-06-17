@@ -1,3 +1,15 @@
+## Commitment
+
+If you're considering becoming a peer reviewer of a Web Almanac chapter, you're probably wondering what the level of commitment is. Reviewers' responsibilities may vary depending on the complexity of the topic and the total number of reviewers. Generally though, you should expect to spend your time in the following way:
+
+- Content planning: about 2 hours working with authors and other peer reviewers to brainstorm the scope of the chapter and what stats/metrics are needed from the HTTP Archive dataset. The planning phase may vary year to year but will typically occur during May-June.
+- Data validation: about 1 hour working with authors and data analysts to validate that the results pulled from the dataset align with your expectations. This phase is meant to catch analysis bugs early so we can rerun queries and ensure that your chapter is methodologically valid. This phase typically occurs in August-September.
+- Content writing: about 7 hours working with authors to revise the contents of the chapter. This phase typically occurs in October-November.
+
+The total commitment is approximately **10 hours of work** over 6 months.
+
+## Resources
+
 The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. Familiarize yourselves with the "General principles" section, specifically:
 
 - [style-guide highlights](https://developers.google.com/style/highlights) (if nothing else, read this!)
