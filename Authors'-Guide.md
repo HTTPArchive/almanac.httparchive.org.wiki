@@ -10,6 +10,10 @@ If you're considering becoming an author of a Web Almanac chapter, you're probab
 
 The total commitment is approximately **20 hours of work** over 6 months.
 
+### How to join
+
+Nominations for 2020 authors are currently open: https://github.com/HTTPArchive/almanac.httparchive.org/issues/876
+
 ## General principles for technical writing
 
 The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. Familiarize yourselves with the "General principles" section, specifically:
