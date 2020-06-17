@@ -8,6 +8,10 @@ If you're considering becoming a peer reviewer of a Web Almanac chapter, you're 
 
 The total commitment is approximately **10 hours of work** over 6 months.
 
+### How to join
+
+After authors and chapters have been selected, we'll spin off individual tracking issues. At that point feel free to jump into the issues for chapters that interest you and volunteer to be a reviewer.
+
 ## Resources
 
 The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. Familiarize yourselves with the "General principles" section, specifically:
