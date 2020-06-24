@@ -1,4 +1,4 @@
-This page is kind of an FAQ or list of best practices for chapter authors. Better organization to follow.
+Web Almanac authors are subject matter experts from the web community who write about the state of the web within the scope of the chapter. Chapters typically have 1 or 2 authors, but more could be added for chapters with an especially broad scope.
 
 ## Commitment
 
