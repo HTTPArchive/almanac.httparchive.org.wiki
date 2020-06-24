@@ -56,7 +56,7 @@ Authors are only encouraged to author a single chapter to make room for other vo
 
 The minimally viable content team is contains at least one author, reviewer, and analyst.
 
-_Note: The content team may grow or shrink naturally throughout the course of the project. We want to credit everyone who has meaningfully contributed to the project on the Contributors page, so please make sure to keep the team metadata up to date. For example, if someone new gives a lot of helpful feedback on the final draft, they should be credited as a reviewer. If someone volunteers but never actually contributes meaningfully, they should not be credited. Authors and reviewers are also named in the chapter byline of the final publication._
+_Note: The content team may grow or shrink naturally throughout the course of the project. We want to credit everyone who has meaningfully contributed to the project on the Contributors page, so please make sure to keep the team metadata up to date. For example, if someone new gives a lot of helpful feedback on the final draft, they should be credited as a reviewer. If someone volunteers but never actually contributes meaningfully, they should not be credited. Authors, reviewers, and translators are also named in the chapter byline of the final publication._
 
 ## 1. Plan content
 
@@ -88,10 +88,26 @@ Authors and reviewers should review the results for comprehension and correctnes
 
 ## 4. Draft content
 
-Once authors have a clear picture of the data for their chapter, they can start writing the content. The chapter deliverable is a markdown file, submitted via pull request to the Web Almanac on GitHub. Authors and reviewers may find it convenient to collaborate on the draft in a Google Doc.
+Once authors have a clear picture of the data for their chapter, they can start writing the content. Authors and reviewers may find it convenient to collaborate on the draft in a Google Doc.
 
-Chapters may have figures to help visualize the results. Analysts can create charts in Google Sheets, which they or authors can paste into the Google Doc. All visualizations _must_ have accessible descriptions for the visually impaired. There is a style guide for data visualizations (color, font, size, etc) but it's ok to prototype this for drafting purposes. 
+Chapters may have figures to help visualize the results. Analysts can create charts in Google Sheets, which they or the authors can paste into the Google Doc. All visualizations _must_ have accessible descriptions for the visually impaired. There is a style guide for data visualizations (color, font, size, etc) but it's ok to prototype this for drafting purposes.
+
+Peer reviewers should be iteratively giving technical feedback on the draft to ensure that the facts are correct and clearly communicated.
+
+When the draft is ready to be published, it should be converted to markdown. Each markdown file will also have a yaml section at the top for metadata like chapter number, title, description, authors, reviewers, and translators. The authors will create a pull request including the markdown file and any assets to have it reviewed by editors.
 
 ## 5. Publication
 
+Editors will review the chapter carefully for things like minor typos and wording of entire paragraphs. The editors' goal is to ensure that the writing quality is high and consistent across chapters, so that it reads as one cohesive unit despite having dozens of authors.
+
+Editors may either give feedback directly to authors by way of a code review in the chapter draft's pull request, or give all of their edit suggestions to the authors in another branch. Either way, authors should be kept aware of how their words are being changed and have a chance to offer alternatives.
+
+In parts where a chapter references a topic covered in another chapter, editors will also add an internal link so readers can go between chapters as needed. The URLs for these chapters may not be clear during drafting, so authors may omit links or leave them as placeholders.
+
+To help get a chapter ready for publication, the team of web developers will also go through the markdown file to ensure that the data visualizations are embedded correctly and accessibly, figures are numbered sequentially, and fix any markup generation issues.
+
 ## 6. Translation
+
+Asynchronously after chapters have been published, contributors may volunteer to translate content into any of our supported languages. Translators are fluent speakers who are familiar with the technical scope of the chapter.
+
+When a chapter's translation is ready, the translator creates a pull request and assigns it to another fluent speaker for review, if available. Translators should also add their names to the chapter metadata for credit on the published page.
