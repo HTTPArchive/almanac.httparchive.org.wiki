@@ -1,6 +1,8 @@
-Web Almanac authors are subject matter experts from the web community who write about the state of the web within the scope of the chapter. Chapters typically have 1 or 2 authors, but more could be added for chapters with an especially broad scope.
+# Authors' Guide
 
-## Commitment
+Web Almanac authors are subject matter experts from the web community who write about the state of the web within the scope of the chapter.
+
+## Commitment summary
 
 If you're considering becoming an author of a Web Almanac chapter, you're probably wondering what the level of commitment is. Authors' responsibilities are all different depending on the complexity of the topic, number of coauthors, and how much you have to say. Generally though, you should expect to spend your time in the following way:
 
@@ -14,7 +16,7 @@ The total commitment is approximately **20 hours of work** over 6 months.
 
 Nominations for 2020 authors are currently open: https://github.com/HTTPArchive/almanac.httparchive.org/issues/876
 
-## Choosing metrics
+## Principles
 
 **Use "percent of websites/requests" rather than "percent of traffic" when measuring adoption.** The HTTP Archive dataset has no concept of site popularity, so we should use metrics relative to the sample size.
 
@@ -26,7 +28,7 @@ Nominations for 2020 authors are currently open: https://github.com/HTTPArchive/
 
 ## Writing the chapter
 
-You can think of your chapter as a research-based blog post about the state of "X" in 2019, where X is the topic of your chapter. You are the subject matter expert providing an interpretation of the HTTP Archive results so readers can make sense of the data and learn about how X is used in the wild.
+You can think of your chapter as a research-based blog post about the state of "X" in this year, where X is the topic of your chapter. You are the subject matter expert providing an interpretation of the HTTP Archive results so readers can make sense of the data and learn about how X is used in the wild.
 
 Like any blog post, the number of words or pages depends mostly on how much you have to say. If you have a lot to talk about, feel free to make it longer. If your chapter only has a few metrics and the analysis is cut and dry, it's ok for it to be shorter than average. We're not writing a book (despite the terminology) so don't feel like you need to be prosaic or longwinded for the sake of filling the page.
 
