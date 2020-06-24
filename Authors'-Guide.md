@@ -14,19 +14,6 @@ The total commitment is approximately **20 hours of work** over 6 months.
 
 Nominations for 2020 authors are currently open: https://github.com/HTTPArchive/almanac.httparchive.org/issues/876
 
-## General principles for technical writing
-
-The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. Familiarize yourselves with the "General principles" section, specifically:
-
-- [style-guide highlights](https://developers.google.com/style/highlights) (if nothing else, read this!)
-- [style and tone](https://developers.google.com/style/tone)
-- [accessible content](https://developers.google.com/style/accessibility)
-- [writing for a global audience](https://developers.google.com/style/translation)
-- [writing inclusive documentation](https://developers.google.com/style/inclusive-documentation)
-
-If all chapter authors and reviewers follow these guidelines, the Almanac will have a consistent style and unified voice.
-
-
 ## Choosing metrics
 
 **Use "percent of websites/requests" rather than "percent of traffic" when measuring adoption.** The HTTP Archive dataset has no concept of site popularity, so we should use metrics relative to the sample size.
@@ -53,3 +40,16 @@ In addition to explaining what the results mean, leave placeholders for visualiz
 ### Explaining the research methodology
 
 We will have a site-wide Methodology page that discusses our analytical approach at a high level. If your chapter makes use of specialized tools like Wappalyzer, Lighthouse, or the Chrome UX Report, it would be a good idea to mention that in a brief Methodology section of your chapter.
+
+
+### General principles for technical writing
+
+The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. Familiarize yourselves with the "General principles" section, specifically:
+
+- [style-guide highlights](https://developers.google.com/style/highlights) (if nothing else, read this!)
+- [style and tone](https://developers.google.com/style/tone)
+- [accessible content](https://developers.google.com/style/accessibility)
+- [writing for a global audience](https://developers.google.com/style/translation)
+- [writing inclusive documentation](https://developers.google.com/style/inclusive-documentation)
+
+If all chapter authors and reviewers follow these guidelines, the Almanac will have a consistent style and unified voice.
