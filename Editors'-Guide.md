@@ -1,3 +1,17 @@
+# Editors' Guide
+
+Web Almanac editors are technical writers with a keen eye for content quality who help authors polish their final draft.
+
+## Commitment summary
+
+The editing process starts late in the [chapter lifecycle](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Chapter-Lifecycle#5-publication). Authors and reviewers will first iterate on the chapter draft for technical correctness, then editors will iterate on it for content quality. This phase typically occurs in October-November.
+
+There are 20+ chapters and, depending on their length, editing may take up to **2 hours** each.
+
+## How to join
+
+
+
 # Copyediting
 
 The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. The Almanac will most closely follow the "General principles" section, specifically:
