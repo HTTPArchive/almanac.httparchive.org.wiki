@@ -81,7 +81,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 </figure>
 ```
 
-Note the very descriptive `alt` text, `aria-labelledby` and `aria-describedby`. There is admittedly a bit of duplication here, but are several attempts this seems to be the best way to label these figures for Accessibility and SEO benefits.
+Note the very descriptive `alt` text, `aria-labelledby` and `aria-describedby`. There is admittedly a bit of duplication here, but are several attempts this seems to be the best way to label these figures for Accessibility and SEO benefits. But happy to hear any suggestions for better ways to do this!
 Note the image location is referenced twice - once to draw the image, and a second time to link to it when clicked so it can open the full sized image.
 Note that `figcaptions` should be in sentence case and end with a period or other punctuation mark like a question mark.
 * Google embedded data sheets should be created with `data-` added to the fallback image (JavaScript will automatically convert these to iFrames if the client supports it):
