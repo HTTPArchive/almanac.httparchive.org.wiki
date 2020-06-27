@@ -46,8 +46,8 @@ The Jinja2 templates in the `templates` folder allow us to avoid duplicating cod
 
 The templates follow a bit of layering, which can be quite confusing at first. Take for example the CSS chapter in English for 2019. It is made of the following files in the `src` directory:
 
-- The core content, written by the Authors, is in `content/fr/2019/css.md`
-- This is converted to `templates/fr/2019/chapters/css.html` using the `templates/base/2019/chapter.html` EJS template before the site is deployed to production.
+- The core content, written by the Authors, is in `content/en/2019/css.md`
+- This is converted to `templates/en/2019/chapters/css.html` using the `templates/base/2019/chapter.html` EJS template before the site is deployed to production.
 - The `templates/en/2019/chapters/css.html` template extends `templates/en/2019/base_chapter.html` Jinja2 template which adds English wording used in the base_chapter template (note we mostly treat English the same as other languages for consistency).
 - The `templates/en/2019/base_chapter.html` template extends `templates/base/2019/base_chapter.html` Jinja2 template, which is the core HTML for the chapters.
 - The `templates/base/2019/base_chapter.html` template extends the `templates/en/2019/base.html` Jinja2 template, which includes any generic wording and phrases in English needed by the whole site.
