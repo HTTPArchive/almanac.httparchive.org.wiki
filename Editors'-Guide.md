@@ -81,10 +81,10 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 </figure>
 ```
 
-Note the very description alt text, aria-labelledby and aria-describedby
+Note the very descriptive `alt` text, `aria-labelledby` and `aria-describedby`. There is admittedly a bit of duplication here, but are several attempts this seems to be the best way to label these figures for Accessibility and SEO benefits.
 Note the image location is referenced twice - once to draw the image, and a second time to link to it when clicked so it can open the full sized image.
-Note that figcaptions should be in sentence case and end with a period or other punctuation mark like a question mark.
-* Google embedded data sheets should be created with `data-` added to the fallback imagev(JavaScript will automatically convert these to iFrames if the client supports it):
+Note that `figcaptions` should be in sentence case and end with a period or other punctuation mark like a question mark.
+* Google embedded data sheets should be created with `data-` added to the fallback image (JavaScript will automatically convert these to iFrames if the client supports it):
 
 ```
 <figure id="fig1">
@@ -96,7 +96,7 @@ Note that figcaptions should be in sentence case and end with a period or other 
 </figure>
 ```
 
-* Tables of data should also have have `<figure>` tags with `<figcaption>` tags, and no alt text is required:
+* Tables of data should also have have `<figure>` tags with `<figcaption>` tags, and no `alt` text is required:
 
 ```
 <figure markdown>
@@ -119,11 +119,11 @@ Note that figcaptions should be in sentence case and end with a period or other 
 </figure>
 ```
 
-* If tables are written in HTML (e.g. to allow use of `colspan` and the like) then ensure headers use `th` tags.
+* If tables are written in HTML (e.g. to allow use of `colspan` and the like) then ensure headers use `th` tags, and add `scope="row"`/`scope="col"` attributes (especially for complex tables).
 * Merge paragraphs into single lines - do not try to use newlines to format the markdown to avoid word wrap as too difficult to maintain with edits.
 * Numbers less than ten should be written ("ten" not "10") except for percentages.
 * Code format code and technical items (e.g. HTTP Header names)
 * Regenerate the chapter and repeat the Word SpellCheck above (in a new Word document so any ignores are not ignored a second time).
-* Maybe use an [HTML validator](https://validator.w3.org/nu/) to spot any bugs in the code by copying and pasting the HTML. Not these can report errors that are nothing to do wiht the chapter markdown (compare to an already edited chapter to see the common templating issues).
+* Use an [HTML validator](https://validator.w3.org/nu/) to spot any bugs in the code by copying and pasting the HTML. Note these can report errors that are nothing to do with the chapter markdown but we try to keep them clean to avoid this (compare to an already edited chapter to see the common templating issues).
 * Submit a PR with the author as a reviewer
 
