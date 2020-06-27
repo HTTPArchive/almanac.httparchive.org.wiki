@@ -8,7 +8,7 @@ The editing process starts late in the [chapter lifecycle](https://github.com/HT
 
 There are 20+ chapters and, depending on their length, editing may take up to **2 hours** each.
 
-## How to join
+### How to join
 
 Leave a comment on the [Call for Editors](https://github.com/HTTPArchive/almanac.httparchive.org/issues/922) issue.
 
