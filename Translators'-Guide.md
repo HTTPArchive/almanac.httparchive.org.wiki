@@ -1,3 +1,21 @@
+# Translators' Guide
+
+Translators are a group of fluent multilingual technical writers who make the insights of the Web Almanac accessible to new audiences worldwide by translating the contents of the 20+ chapters.
+
+## Commitment summary
+
+The translation process can start as early as October, when the website copy and chapter drafts are finalized. However, it's best to wait until everything is published in November to avoid last-minute content churn. Translations can be an iterative process in which one chapter gets translated at a time over the course of several months.
+
+The time commitment per chapter is about **2 hours**.
+
+There are also fluent translation reviewers who look over the translated pull requests for correctness. The time commitment for these reviewers is no more than **1 hour** per chapter.
+
+### How to join
+
+Leave a comment in the Call for Translators issue.
+
+----
+
 We welcome all translation submissions.
 
 All translation related work is marked with the [Translation](https://github.com/HTTPArchive/almanac.httparchive.org/labels/Translation) label so check if an issue already exists for any language you want to help with.
