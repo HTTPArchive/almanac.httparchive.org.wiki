@@ -14,7 +14,7 @@ Leave a comment in the [Call for Developers](https://github.com/HTTPArchive/alma
 
 Browse issues with the [Development](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3ADevelopment) label.
 
-Casual contributors should fork the repo into their own GitHub and submit pull requests. Core developers can work from the main repo in separate branches, which may be easier for collaboration. Only core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)) are able to alter the `main` or `production` branch and others must submit PRs to `main` for them to merge.
+Casual contributors should fork the repo into their own GitHub and submit pull requests. Frequent developers can work from the main repo in separate branches, which may be easier for collaboration. Only core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)) are able to merge PRs into the `main` and `production` branches and everyone must submit PRs to `main` for them to be reviewed and merged.
 
 For 2020 [we moved our main branch to `main`](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) so those involved in 2019 with their own fork may need to follow the steps in #880 to migrate their own fork.
 
@@ -28,24 +28,24 @@ The Web Almanac website is built using vanilla CSS and JS, hosted on Google Clou
 
 The current tech stack is essentially split into the following pieces:
 
-- Scripts
-- Templates
-- Python
-- Static
-- Config
+- NodeJS Scripts
+- Jinja2/EJS Templates
+- Python code
+- Static files
+- JSON Config
 
 These are discussed in more detail below. This tech stack has served us pretty well, but we are always up for changing this if there are good reasons to and general consensus too. There's probably a bit too much technology in there, some overlap between EJS and Jinja2, possible too many layers of hierarchy for the Jinja2 templates and we've even [discussed in the past whether it should just be a static site](https://github.com/HTTPArchive/almanac.httparchive.org/issues/634)! But that's what we have for now. Raise an issue if you want to discuss the tech stack further, but suggest you familiarise yourself with it first to see advantages and disadvantages of it.
 
-#### Scripts
+#### NodeJS Scripts
 
 The scripts in the `src/tools/generate` folder are Node/JavaScript files which are used to convert the chapters (written in Markdown in the `content` folder), into Jinja2/HTML templates. They use some EJS templates (very like Jinaj2 in functionality but with slight syntax differences). This is run automatically on commit to `main` using a GitHub Action (which also automatically updates CSS and JS cache busting query params), but can also be run manually. Run `npm install` from `src` directory to be able to run the `npm run generate` command.
 
 There are also further commands (`npm run ebooks`) to generate the ebooks using princexml but that only needs to be done on release so core maintainers can take care of that mostly.
 
 
-#### Templates
+#### Jinja2/EJS Templates
 
-The Jinja2 templates in the `templates` folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the `base` folders are the majority of the HTML, and the language specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with about generate process.
+The Jinja2 and EJS templates in the `templates` folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the `base` folders are the majority of the HTML, and the language specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with about generate process.
 
 The templates follow a bit of layering, which can be quite confusing at first. Take for example the CSS chapter in English for 2019. It is made of the following files in the `src` directory:
 
@@ -67,12 +67,12 @@ The non-chapters (e.g. the home, Methodology, table of contents...etc. pages) fo
 Python scripts in the main `src` folder are the webserver code, including mapping of URL routes, to templates and various functions made available to the Jinja2 templates. You need to install the dependencies as detailed in the `src/README` folder and then run the webserver with `python main.py` so you can browse the site locally at `http://127.0.0.1:8080/` using the built in werkzeug development server.
 
 
-#### Static folder
+#### Static files
 
 The static folder contains CSS, JS, Images, Fonts and other "static" files, that can be served directly by Google Cloud Platform without going through Python application server. Developers will mostly be editing the CSS and JS files. Some CSS and JS in inlined into the template, but for code that is shared across many pages (e.g. the core CSS, or the chapter JS) they are separated out into static files to allow caching reuse.
 
 
-#### Config folder
+#### JSON Config
 
 The cofig folder contains a JSON config per year. This allows common config to avoid being hardcoded and using JSON allows the config to be share between the node/JS generate scripts and also the Python/Jinja2 site.
 
@@ -82,7 +82,7 @@ Note the top-level `sql` folder is a collection of the HTTP Archive SQL queries 
 
 ### Releasing
 
-The site is released periodically by the core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)). We won't release on every merge (especially if there are a few PRs in the pipeline that look nearly done), but at the same time not afraid to release if a good bit of functionality, or an important bug fix is now merged.
+The site is released periodically by the core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)) by merging `main` to `production`, carrying out some extra checks, and then uploading to GCP. We won't release on every merge (especially if there are a few PRs in the pipeline that look nearly done), but at the same time not afraid to release if a good bit of functionality, or an important bug fix is merged.
 
 ### Best practices
 
