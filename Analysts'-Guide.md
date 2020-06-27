@@ -1,3 +1,57 @@
+# Analysts' Guide
+
+Analysts are responsible for researching the stats and trends used throughout the Almanac. Analysts work closely with authors and reviewers during the planning phase to give direction on the types of stats that are possible from the dataset, and during the analyzing/writing phases to ensure that the stats are used correctly.
+
+## Commitment summary
+
+- Content planning: about 4 hours working with the [content team](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Chapter-Lifecycle#0-create-content-team) to identify metrics from the HTTP Archive that could be used to support the chapter. This time is also spent preparing queries and augmenting the testing infrastructure as needed (custom metrics). This phase typically occurs in June-July.
+- Data validation: about 6 hours finalizing queries, running them against the dataset, and building a spreadsheet of results for the rest of the content team to review. This phase typically occurs in July-September.
+- Content writing: about 2 hours reviewing the drafts to ensure that the results are being interpreted correctly. This phase typically occurs in September-October.
+
+The total commitment is approximately **12 hours of work** per chapter, spread over 6 months.
+
+### How to join
+
+Browse the list of chapters below and if any topics seem especially interesting to you, simply leave a comment in the issue to be added to the team. Issues marked with the "Help Wanted" label are actively looking for new contributors, so don't be shy!
+
+#### Page Content
+
+- [JavaScript](https://github.com/HTTPArchive/almanac.httparchive.org/issues/897)
+- [CSS](https://github.com/HTTPArchive/almanac.httparchive.org/issues/898)
+- [Markup](https://github.com/HTTPArchive/almanac.httparchive.org/issues/899)
+- [Media](https://github.com/HTTPArchive/almanac.httparchive.org/issues/900)
+- [Third Parties](https://github.com/HTTPArchive/almanac.httparchive.org/issues/901)
+- [Fonts](https://github.com/HTTPArchive/almanac.httparchive.org/issues/902)
+- [Cookies  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/903)
+- [WebAssembly  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/877)
+- [JAMstack  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/878)
+
+#### User Experience
+
+- [Performance](https://github.com/HTTPArchive/almanac.httparchive.org/issues/905)
+- [Security](https://github.com/HTTPArchive/almanac.httparchive.org/issues/906)
+- [Accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/issues/907)
+- [SEO](https://github.com/HTTPArchive/almanac.httparchive.org/issues/908)
+- [PWA](https://github.com/HTTPArchive/almanac.httparchive.org/issues/909)
+- [Mobile Web](https://github.com/HTTPArchive/almanac.httparchive.org/issues/910)
+- [Design  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/911)
+- [Capabilities 🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/912)
+- [Privacy  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/913)
+
+#### Content Publishing
+
+- [Ecommerce](https://github.com/HTTPArchive/almanac.httparchive.org/issues/914)
+- [CMS](https://github.com/HTTPArchive/almanac.httparchive.org/issues/915)
+
+#### Content Distribution
+
+- [Compression](https://github.com/HTTPArchive/almanac.httparchive.org/issues/916)
+- [Caching](https://github.com/HTTPArchive/almanac.httparchive.org/issues/917)
+- [CDN](https://github.com/HTTPArchive/almanac.httparchive.org/issues/918)
+- [Page Weight](https://github.com/HTTPArchive/almanac.httparchive.org/issues/919)
+- [Resource Hints](https://github.com/HTTPArchive/almanac.httparchive.org/issues/920)
+- [HTTP/2](https://github.com/HTTPArchive/almanac.httparchive.org/issues/921)
+
 ## Expensing queries
 
 The Analysts team will be added to a whitelist so that any costs incurred to query the dataset are covered by HTTP Archive. Reach out to @rviscomi to get your coupon code.
