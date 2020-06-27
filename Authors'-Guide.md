@@ -14,7 +14,7 @@ The total commitment is approximately **20 hours of work** over 6 months.
 
 ### How to join
 
-Nominations for 2020 authors are currently open: https://github.com/HTTPArchive/almanac.httparchive.org/issues/876
+Nominations for 2020 authors are currently closed: https://github.com/HTTPArchive/almanac.httparchive.org/issues/876. We'll be selecting the 2020 lead authors and assigning them to the respective chapter tracking issues by **July 6**.
 
 ## Principles
 
