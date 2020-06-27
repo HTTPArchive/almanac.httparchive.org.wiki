@@ -1,14 +1,15 @@
-The Web Almanac website will live at https://almanac.httparchive.org. The website is up now as a "Coming Soon" page.
+# Developers' Guide
 
-The technical architecture of the website will be similar to that of HTTP Archive (https://github.com/HTTPArchive/httparchive.org):
+Developers are responsible for the technical infrastructure of the website and solve complex problems about accessibility, performance, internationalization, SEO, and more. 
 
-- Google App Engine
-- Python 2 flexible environment
-- Flask
-  - Talisman for CSP
-- vanilla JS and CSS
-  - ES6 JS transpiled down using Webpack if needed
+## Commitment summary
 
-The [Development](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3ADevelopment) label will be used to tag all issues for the Developers team.
+- Platform development: Developers will work together to build the front and back ends of the Almanac website, reusing some components from previous editions and building new ones. This is an ongoing commitment with varying levels of work at any given time from June to November.
 
-We are especially in need of developers with an eye for design. If this sounds like you, please speak up and help us craft the look and feel of the UX.
+The amount of time you put in is up to you, but developers typically give about **10 hours** over 6 months.
+
+### How to join
+
+Leave a comment in the [Call for Developers](https://github.com/HTTPArchive/almanac.httparchive.org/issues/924) issue.
+
+Browse issues with the [Development](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3ADevelopment) label.
