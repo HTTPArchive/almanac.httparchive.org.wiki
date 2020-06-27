@@ -8,24 +8,32 @@ Developers are responsible for the technical infrastructure of the website and s
 
 The amount of time you put in is up to you, but developers typically give about **10 hours** over 6 months.
 
-### How to join
+### How to join and contribute
 
 Leave a comment in the [Call for Developers](https://github.com/HTTPArchive/almanac.httparchive.org/issues/924) issue.
 
 Browse issues with the [Development](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3ADevelopment) label.
 
+Casual contributors should fork the repo into their own GitHub and submit pull requests. Core developers can work from the main repo in separate branches, which may be easier for collaboration. Only core maintainers (currently [Rick](https://github.com/rviscomi) and [https://github.com/bazzadp](https://github.com/rviscomi)) are able to alter the `main` or `production` branch and others must submit PRs to `main` for them to merge.
+
+For 2020 [we moved our main branch to `main`](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) so those involved in 2019 with their own fork may need to follow the steps in #880 to migrate their own fork.
+
+Developers should assign Issues to themselves so other developers are aware they are being worked on, and release them if they are unable to continue on that issue for whatever issue. Comment frequently, and reach out for help! We also label issues to make them easier to find. The [good first issue](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) label is a great place to start for new developers!
+
+Developers should also help review other developers code to help the core maintainers, improve the code quality of merged code, and familiarise themselves with changes to the code.
+
 ### Tech Stack
 
 The Web Almanac website is built using vanilla CSS and JS, hosted on Google Cloud Platform, through a Python-based Flask application server, serving Jinja2 templates. Wow that's a lot of technical terms!
 
-The tech stack is essentially split into the following pieces:
+The current tech stack is essentially split into the following pieces:
 
 - Scripts
 - Templates
 - Python
 - Static
 
-These are discussed below:
+These are discussed in more detail below. This tech stack has served us pretty well, but we are always up for changing this if there are good reasons to and general consensus too. There's probably a bit too much technology in there, some overlap between EJS and Jinja2, possible too many layers of hierarchy for the Jinja2 templates and we've even [discussed in the past whether it should just be a static site](https://github.com/HTTPArchive/almanac.httparchive.org/issues/634)! But that's what we have for now. Raise and issue if you want to discuss the tech stack further, but suggest you familiarise yourself with it first to see advantages and disadvantages of it.
 
 #### Scripts
 
@@ -34,7 +42,19 @@ The scripts in the `src/tools/generate` folder are Node/JavaScript files which a
 
 #### Templates
 
-The Jinja2 templates in the `templates` folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the `base` folders are the majority of the HTML, and the language specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with about generate process
+The Jinja2 templates in the `templates` folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the `base` folders are the majority of the HTML, and the language specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with about generate process.
+
+The templates follow a bit of layering, which can be quite confusing at first. Take for example the CSS chapter in English for 2019. It is made of the following files in the `src` directory:
+
+- The core content, written by the Authors, is in `content/fr/2019/css.md`
+- This is converted to `templates/fr/2019/chapters/css.html` using the `templates/base/2019/chapter.html` EJS template before the site is deployed to production.
+- The `templates/en/2019/chapters/css.html` template extends `templates/en/2019/base_chapter.html` Jinja2 template which adds English wording used in the base_chapter template (note we mostly treat English the same as other languages for consistency).
+- The `templates/en/2019/base_chapter.html` template extends `templates/base/2019/base_chapter.html` Jinja2 template, which is the core HTML for the chapters.
+- The `templates/base/2019/base_chapter.html` template extends the `templates/en/2019/base.html` Jinja2 template, which includes any generic wording and phrases in English needed by the whole site.
+- The `templates/en/2019/base.html` template extends the `templates/base/2019/base.html` Jinja2 template, which is the core HTML and design for the 2019 edition.
+- The `templates/base/2019/base.html` template extends the `templates/base.html` Jinja2 template, which is the base HTML every page needs no matter what the year (including standard meta entries, Google Analytics...etc.). Jinja2 allows these to be overridden by layers above.
+
+As you can see it's quite convoluted.  Usually it's easy to figure our what page to edit but it could be simplified a fair bit (maybe just have one translation file instead of a page specific file like `templates/en/2019/base_chapter.html` as well as `templates/en/2019/base.html` file?). Anyway that's what we have for now.
 
 
 #### Python code
@@ -54,3 +74,7 @@ The cofig folder contains a JSON config per year. This allows common config to a
 #### SQL folder
 
 Note the top-level `sql` folder is a collection of the HTTP Archive SQL queries used to get the stats. It is not used on the site (though there is a link to this from chapters to explore). So mostly developers can ignore this folder and leave it for the [https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide](Analysts) to manage. They will also create the figure images for each chapter.
+
+### Best practices
+
+We aim for this site to be as available and inclusive as possible and follow all best practices for creating a website – especially as we are calling out the usage of such best practices on the web! As such the site needs to be built with high quality code (including code reuse rather than duplication, readability and maintainability) and be [performant](https://github.com/HTTPArchive/almanac.httparchive.org/labels/performance) (many of use involved in the Almanac are web performance evangelists). Inclusion and [accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/labels/accessibility) is very important to us and we publish a comprehensive [https://almanac.httparchive.org/en/accessibility-statement](Accessibility Statement) to abide by and keep up to date. [SEO](https://github.com/HTTPArchive/almanac.httparchive.org/labels/SEO) is an important consideration for any site and we have spent a lot of time optimising the site for SEO so must consider that too.
