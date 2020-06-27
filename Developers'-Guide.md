@@ -18,7 +18,7 @@ Casual contributors should fork the repo into their own GitHub and submit pull r
 
 For 2020 [we moved our main branch to `main`](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) so those involved in 2019 with their own fork may need to follow the steps in #880 to migrate their own fork.
 
-Developers should assign Issues to themselves so other developers are aware they are being worked on, and release them if they are unable to continue on that issue for whatever issue. Comment frequently, and reach out for help! We also label issues to make them easier to find. The [good first issue](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) label is a great place to start for new developers!
+Developers should assign Issues to themselves so other developers are aware they are being worked on, and release them if they are unable to continue on that Issue for whatever issue. Comment frequently, and reach out for help! We also label Issues to make them easier to find. The [good first issue](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) label is a great place to start for new developers!
 
 Developers should also help review other developers code to help the core maintainers, improve the code quality of merged code, and familiarise themselves with changes to the code.
 
@@ -32,12 +32,15 @@ The current tech stack is essentially split into the following pieces:
 - Templates
 - Python
 - Static
+- Config
 
-These are discussed in more detail below. This tech stack has served us pretty well, but we are always up for changing this if there are good reasons to and general consensus too. There's probably a bit too much technology in there, some overlap between EJS and Jinja2, possible too many layers of hierarchy for the Jinja2 templates and we've even [discussed in the past whether it should just be a static site](https://github.com/HTTPArchive/almanac.httparchive.org/issues/634)! But that's what we have for now. Raise and issue if you want to discuss the tech stack further, but suggest you familiarise yourself with it first to see advantages and disadvantages of it.
+These are discussed in more detail below. This tech stack has served us pretty well, but we are always up for changing this if there are good reasons to and general consensus too. There's probably a bit too much technology in there, some overlap between EJS and Jinja2, possible too many layers of hierarchy for the Jinja2 templates and we've even [discussed in the past whether it should just be a static site](https://github.com/HTTPArchive/almanac.httparchive.org/issues/634)! But that's what we have for now. Raise an issue if you want to discuss the tech stack further, but suggest you familiarise yourself with it first to see advantages and disadvantages of it.
 
 #### Scripts
 
-The scripts in the `src/tools/generate` folder are Node/JavaScript files which are used to convert the chapters (written in Markdown in the `content` folder), into Jinja2/HTML templates. They use some EJS templates (very like Jinaj2 in functionality but with slight syntax differences). This is run automatically on commit to `main` using a GitHub template, but can also be run manually. Run `npm install` from `src` directory to be able to run the `npm run generate` command.
+The scripts in the `src/tools/generate` folder are Node/JavaScript files which are used to convert the chapters (written in Markdown in the `content` folder), into Jinja2/HTML templates. They use some EJS templates (very like Jinaj2 in functionality but with slight syntax differences). This is run automatically on commit to `main` using a GitHub Action (which also automatically updates CSS and JS cache busting query params), but can also be run manually. Run `npm install` from `src` directory to be able to run the `npm run generate` command.
+
+There are also further commands (`npm run ebooks`) to generate the ebooks using princexml but that only needs to be done on release so core maintainers can take care of that mostly.
 
 
 #### Templates
