@@ -10,9 +10,9 @@ There are 20+ chapters and, depending on their length, editing may take up to **
 
 ## How to join
 
+Leave a comment on the [Call for Editors](https://github.com/HTTPArchive/almanac.httparchive.org/issues/922) issue.
 
-
-# Copyediting
+## Copyediting
 
 The [Google Developer Documentation Style Guide](https://developers.google.com/style/) is an in-depth resource for technical writers. The Almanac will most closely follow the "General principles" section, specifically:
 
@@ -24,24 +24,24 @@ The [Google Developer Documentation Style Guide](https://developers.google.com/s
 
 The general tone of the Almanac is "work fun", where we get into the weeds of statistics but try to make it fun and approachable for the average web developer without becoming too silly.
 
-## Meta
+### Meta
 
 * When referring to the Web Almanac project, prefer "**the Web Almanac**" or "**the Almanac**" not "the almanac"
 * Refer to the "**HTTP Archive**" as such, not "HttpArchive" or similar
 
-## Non-technical
+### Non-technical
 
 * Prefer EN-US spelling throughout: "**color**" not "colour"
 * Prefer oxford comma: "**a, b, and c**" not "a, b and c"
 
-## Technical
+### Technical
 
 * Put a space between values and their units: "**10 MB**" not "10MB"
 * Use two words for "**web page**" as opposed to "webpage", unless used in WebPageTest
 * Use lowercase "**web**" and "**internet**", avoid "world wide Web"
 * [Filename extensions should be avoided](https://developers.google.com/style/filenames#file-type-names)
 
-## Suggested Process
+### Suggested Process
 
 * Open a new branch, and edit the Markdown for the chapter (NOT the HTML).
 * Open the page (either in GitHub markdown or preferable by running the latest version of site).
