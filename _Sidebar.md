@@ -9,4 +9,5 @@
 #### [Analysts' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide)
 #### [Editors' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Editors'-Guide)
 #### [Translators' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Translators'-Guide)
+- [2019 status](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2019-Translation)
 #### [Developers' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Developers'-Guide)
