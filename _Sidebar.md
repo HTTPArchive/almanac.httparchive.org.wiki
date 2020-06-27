@@ -1,5 +1,12 @@
-### Translation Status
+# [Web Almanac Wiki](https://github.com/HTTPArchive/almanac.httparchive.org/wiki)
 
-#### 2019
+## [Chapter Lifecycle](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Chapter-Lifecycle)
 
-#### 2020
+### Contributor Guides
+
+#### [Authors' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Authors'-Guide)
+#### [Reviewers' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Reviewers'-Guide)
+#### [Analysts' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide)
+#### [Editors' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Editors'-Guide)
+#### [Translators' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Translators'-Guide)
+#### [Developers' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Developers'-Guide)
