@@ -12,7 +12,7 @@ There are also fluent translation reviewers who look over the translated pull re
 
 ### How to join
 
-Leave a comment in the Call for Translators issue.
+Leave a comment in the [Call for Translators](https://github.com/HTTPArchive/almanac.httparchive.org/issues/923) issue.
 
 ----
 
