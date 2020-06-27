@@ -14,7 +14,7 @@ Leave a comment in the [Call for Developers](https://github.com/HTTPArchive/alma
 
 Browse issues with the [Development](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3ADevelopment) label.
 
-Casual contributors should fork the repo into their own GitHub and submit pull requests. Core developers can work from the main repo in separate branches, which may be easier for collaboration. Only core maintainers (currently [Rick](https://github.com/rviscomi) and [https://github.com/bazzadp](https://github.com/rviscomi)) are able to alter the `main` or `production` branch and others must submit PRs to `main` for them to merge.
+Casual contributors should fork the repo into their own GitHub and submit pull requests. Core developers can work from the main repo in separate branches, which may be easier for collaboration. Only core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)) are able to alter the `main` or `production` branch and others must submit PRs to `main` for them to merge.
 
 For 2020 [we moved our main branch to `main`](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) so those involved in 2019 with their own fork may need to follow the steps in #880 to migrate their own fork.
 
@@ -77,6 +77,33 @@ The cofig folder contains a JSON config per year. This allows common config to a
 
 Note the top-level `sql` folder is a collection of the HTTP Archive SQL queries used to get the stats. It is not used on the site (though there is a link to this from chapters to explore). So mostly developers can ignore this folder and leave it for the [https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide](Analysts) to manage. They will also create the figure images for each chapter.
 
+### Releasing
+
+The site is released periodically by the core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)). We won't release on every merge (especially if there are a few PRs in the pipeline that look nearly done), but at the same time not afraid to release if a good bit of functionality, or an important bug fix is now merged.
+
 ### Best practices
 
-We aim for this site to be as available and inclusive as possible and follow all best practices for creating a website – especially as we are calling out the usage of such best practices on the web! As such the site needs to be built with high quality code (including code reuse rather than duplication, readability and maintainability) and be [performant](https://github.com/HTTPArchive/almanac.httparchive.org/labels/performance) (many of use involved in the Almanac are web performance evangelists). Inclusion and [accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/labels/accessibility) is very important to us and we publish a comprehensive [https://almanac.httparchive.org/en/accessibility-statement](Accessibility Statement) to abide by and keep up to date. [SEO](https://github.com/HTTPArchive/almanac.httparchive.org/labels/SEO) is an important consideration for any site and we have spent a lot of time optimising the site for SEO so must consider that too.
+We aim for this site to be as available and inclusive as possible and follow all best practices for creating a website – especially as we are calling out the usage of such best practices on the web!
+
+As such the site needs to be built with high quality code (including code reuse rather than duplication, readability and maintainability) and be [performant](https://github.com/HTTPArchive/almanac.httparchive.org/labels/performance) (many of use involved in the Almanac are web performance evangelists).
+
+Inclusion and [accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/labels/accessibility) is very important to us and we publish a comprehensive [https://almanac.httparchive.org/en/accessibility-statement](Accessibility Statement) to abide by and keep up to date. On a similar not internationalisation is very important. At the time of writing the 2019 Web Almanac is available in English and Japanese, and partially available in French and Spanish. The tech stack is built with multi-lingual and multi-year support but [translations](https://github.com/HTTPArchive/almanac.httparchive.org/labels/translation) may require additional development to support language-specific features or other localisation needs.
+
+[SEO](https://github.com/HTTPArchive/almanac.httparchive.org/labels/SEO) is an important consideration for any site and we have spent a lot of time optimising the site for SEO so must consider that too.
+
+### Goals for 2020 edition
+
+We have a good basis of the site thanks to the hard work in 2019 and we've cleaned up most of the outstanding development issues since that was launched. So we're in a good place for 2020, however there's a few things I'd love to tackle in this year as well as launching the site, including:
+
+- Adding more automatic testing (either via scripts or GitHub actions?)  - we have some test cases for the python code, but very little else.
+- Adding automatic linting for HTML/CSS/JS (either via scripts or GitHub actions?). This might be more difficult for HTML and inline code, given we use Jinja2 so not pure HTML but would be code.
+- Improved Production monitoring to know if we have broken anyway.
+- Consider what to do about the (interactive visuals](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896).
+- Simplify the templates (see above).
+- Maybe consider moving off of Python/Flask/Jinja2 to JavaScript-based stack to simplify our technologies?
+- Maybe [consider again whether to move to static site](https://github.com/HTTPArchive/almanac.httparchive.org/issues/634)?
+
+Would love to hear your thoughts on these, or any other goals you think we should have!
+
+Let me know if you have any questions,
+Barry
