@@ -111,3 +111,11 @@ To help get a chapter ready for publication, the team of web developers will als
 Asynchronously after chapters have been published, contributors may volunteer to translate content into any of our supported languages. Translators are fluent speakers who are familiar with the technical scope of the chapter.
 
 When a chapter's translation is ready, the translator creates a pull request and assigns it to another fluent speaker for review, if available. Translators should also add their names to the chapter metadata for credit on the published page.
+
+## Appendix
+
+### Notifications
+
+Because so much of this collaboration happens on GitHub, all contributors must be sure to set their notifications to "Not watching", "Releases only", or "Watching". Those with notifications set to "Ignoring" will not be notified when `@mentioned` in issues.
+
+![image](https://i.imgur.com/yfMISOM.jpg)
