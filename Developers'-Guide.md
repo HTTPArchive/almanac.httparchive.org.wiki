@@ -57,7 +57,7 @@ The templates follow a bit of layering, which can be quite confusing at first. T
 - The `templates/en/2019/base.html` template extends the `templates/base/2019/base.html` Jinja2 template, which is the core HTML and design for the 2019 edition.
 - The `templates/base/2019/base.html` template extends the `templates/base.html` Jinja2 template, which is the base HTML every page needs no matter what the year (including standard meta entries, Google Analytics...etc.). Jinja2 allows these to be overridden by layers above.
 
-As you can see it's quite convoluted.  Usually it's easy to figure our what page to edit but it could be simplified a fair bit (maybe just have one translation file instead of a page specific file like `templates/en/2019/base_chapter.html` as well as `templates/en/2019/base.html` file?). Anyway that's what we have for now.
+As you can see it's quite convoluted.  Usually it's easy to figure out what page to edit from a quick search of the code but this all could probably be simplified a fair bit (maybe just have one translation file instead of a page specific file like `templates/en/2019/base_chapter.html` as well as `templates/en/2019/base.html` file?). Anyway that's what we have for now.
 
 The non-chapters (e.g. the home, Methodology, table of contents...etc. pages) follow a similar route but these do not have their content written in Markdown and are written directly in HTML/Jinja2 as they are normally written by the development team who have the skills and ability to write directly in those, whereas we want chapter authors to concentrate on the content.
 
