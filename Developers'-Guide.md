@@ -56,6 +56,8 @@ The templates follow a bit of layering, which can be quite confusing at first. T
 
 As you can see it's quite convoluted.  Usually it's easy to figure our what page to edit but it could be simplified a fair bit (maybe just have one translation file instead of a page specific file like `templates/en/2019/base_chapter.html` as well as `templates/en/2019/base.html` file?). Anyway that's what we have for now.
 
+The non-chapters (e.g. the home, Methodology, table of contents...etc. pages) follow a similar route but these do not have their content written in Markdown and are written directly in HTML/Jinja2 as they are normally written by the development team who have the skills and ability to write directly in those, whereas we want chapter authors to concentrate on the content.
+
 
 #### Python code
 
