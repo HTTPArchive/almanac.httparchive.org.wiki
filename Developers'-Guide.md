@@ -98,9 +98,8 @@ Inclusion and [accessibility](https://github.com/HTTPArchive/almanac.httparchive
 
 We have a good basis of the site thanks to the hard work in 2019 and we've cleaned up most of the outstanding development issues since that was launched. So we're in a good place for 2020, however there's a few things I'd love to tackle in this year as well as launching the site, including:
 
-- Adding more automatic testing (either via scripts or GitHub actions?)  - we have some test cases for the python code, but very little else.
-- Adding automatic linting for HTML/CSS/JS (either via scripts or GitHub actions?). This might be more difficult for HTML and inline code, given we use Jinja2 so not pure HTML but would be good to have.
-- Improved Production monitoring to know if we have broken anyway.
+- Adding more [automatic testing](https://github.com/HTTPArchive/almanac.httparchive.org/issues/933) (either via scripts or GitHub actions?)  - we have some test cases for the python code, but very little else. Could also add automatic linting for HTML/CSS/JS (either via scripts or GitHub actions?). This might be more difficult for HTML and inline code, given we use Jinja2 so not pure HTML but would be good to have.
+- Improved Production monitoring to know if we have broken anything.
 - Consider what to do about the (interactive visuals](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896).
 - Simplify the templates (see above).
 - Maybe consider moving off of Python/Flask/Jinja2 to JavaScript-based stack to simplify our technologies?
