@@ -54,7 +54,7 @@ Authors can use their own discretion to add new authors to the chapter. Extra la
 
 Authors are only encouraged to author a single chapter to make room for other voices, but exceptions can be made for unstaffed chapters. Reviewers and analysts can contribute to as many chapters as they can afford.
 
-The minimally viable content team is contains at least one author, reviewer, and analyst.
+The minimally viable content team contains at least one author, reviewer, and analyst.
 
 _Note: The content team may grow or shrink naturally throughout the course of the project. We want to credit everyone who has meaningfully contributed to the project on the Contributors page, so please make sure to keep the team metadata up to date. For example, if someone new gives a lot of helpful feedback on the final draft, they should be credited as a reviewer. If someone volunteers but never actually contributes meaningfully, they should not be credited. Authors, reviewers, and translators are also named in the chapter byline of the final publication._
 
