@@ -10,7 +10,7 @@ The total commitment is approximately **10 hours of work** over 6 months.
 
 ### How to join
 
-Using the list below, simply choose a chapter in which you're experienced and interested, and leave a comment asking to join. Issues marked with the "Help Wanted" label are actively looking for new contributors, so don't be shy!
+Using the list below, simply choose a chapter in which you're experienced and interested, and leave a comment asking to join. Issues marked with the [Help Wanted: Reviewers](https://github.com/HTTPArchive/almanac.httparchive.org/labels/help%20wanted%3A%20reviewers) label are actively looking for new contributors, so don't be shy!
 
 #### Page Content
 
