@@ -12,7 +12,7 @@ The total commitment is approximately **12 hours of work** per chapter, spread o
 
 ### How to join
 
-Browse the list of chapters below and if any topics seem especially interesting to you, simply leave a comment in the issue to be added to the team. Issues marked with the "Help Wanted" label are actively looking for new contributors, so don't be shy!
+Browse the list of chapters below and if any topics seem especially interesting to you, simply leave a comment in the issue to be added to the team. Issues marked with the [Help Wanted: Analysts](https://github.com/HTTPArchive/almanac.httparchive.org/labels/help%20wanted%3A%20analysts) label are actively looking for new contributors, so don't be shy!
 
 #### Page Content
 
