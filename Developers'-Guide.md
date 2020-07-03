@@ -51,44 +51,44 @@ The templates follow a bit of layering, which can be quite confusing at first. T
 
 - The core content, written by the Authors, is in [`content/en/2019/css.md`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/content/en/2019/css.md)
 - This is converted to `templates/en/2019/chapters/css.html` using the `templates/base/2019/chapter.html` EJS template before the site is deployed to production.
-- The `templates/en/2019/chapters/css.html` template extends `templates/en/2019/base_chapter.html` Jinja2 template which adds English wording used in the base_chapter template (note we mostly treat English the same as other languages for consistency).
-- The `templates/en/2019/base_chapter.html` template extends `templates/base/2019/base_chapter.html` Jinja2 template, which is the core HTML for the chapters.
-- The `templates/base/2019/base_chapter.html` template extends the `templates/en/2019/base.html` Jinja2 template, which includes any generic wording and phrases in English needed by the whole site.
-- The `templates/en/2019/base.html` template extends the `templates/base/2019/base.html` Jinja2 template, which is the core HTML and design for the 2019 edition.
-- The `templates/base/2019/base.html` template extends the `templates/base.html` Jinja2 template, which is the base HTML every page needs no matter what the year (including standard meta entries, Google Analytics...etc.). Jinja2 allows these to be overridden by layers above.
+- The [`templates/en/2019/chapters/css.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/chapters/css.html) template extends [`templates/en/2019/base_chapter.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/base_chapter.html) Jinja2 template which adds English wording used in the base_chapter template (note we mostly treat English the same as other languages for consistency).
+- The [`templates/en/2019/base_chapter.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/base_chapter.html) template extends `templates/base/2019/base_chapter.html` Jinja2 template, which is the core HTML for the chapters.
+- The [`templates/base/2019/base_chapter.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/base/2019/base_chapter.html) template extends the `templates/en/2019/base.html` Jinja2 template, which includes any generic wording and phrases in English needed by the whole site.
+- The [`templates/en/2019/base.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/base.html) template extends the `templates/base/2019/base.html` Jinja2 template, which is the core HTML and design for the 2019 edition.
+- The [`templates/base/2019/base.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/base/2019/base.html) template extends the [`templates/base.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/base.html) Jinja2 template, which is the base HTML every page needs no matter what the year (including standard meta entries, Google Analytics...etc.). Jinja2 allows these to be overridden by layers above.
 
-As you can see it's quite convoluted.  Usually it's easy to figure out what page to edit from a quick search of the code but this all could probably be simplified a fair bit (maybe just have one translation file instead of a page specific file like `templates/en/2019/base_chapter.html` as well as `templates/en/2019/base.html` file?). Anyway that's what we have for now.
+As you can see it's quite convoluted.  Usually it's easy to figure out what page to edit from a quick search of the code but this all could probably be simplified a fair bit (maybe just have one translation file instead of a page specific file like [`templates/en/2019/base_chapter.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/base_chapter.html) as well as [`templates/en/2019/base.html`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/base.html)  file?). Anyway that's what we have for now.
 
-The non-chapters (e.g. the home, Methodology, table of contents...etc. pages) follow a similar route but these do not have their content written in Markdown and are written directly in HTML/Jinja2 as they are normally written by the development team who have the skills and ability to write directly in those, whereas we want chapter authors to concentrate on the content.
+The non-chapters (e.g. the [Home Page](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/index.html) , [Methodology](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/methodology.html) , [Table of Contents](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/table_of_contents.html) ...etc. pages) follow a similar route but these do not have their content written in Markdown and are written directly in HTML/Jinja2 as they are normally written by the development team who have the skills and ability to write directly in those, whereas we want chapter authors to concentrate on the content.
 
 
 #### Python code
 
-Python scripts in the main `src` folder are the webserver code, including mapping of URL routes, to templates and various functions made available to the Jinja2 templates. You need to install the dependencies as detailed in the `src/README` folder and then run the webserver with `python main.py` so you can browse the site locally at `http://127.0.0.1:8080/` using the built in werkzeug development server.
+Python scripts in the main [`src`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/)  folder are the webserver code, including mapping of URL routes, to templates and various functions made available to the Jinja2 templates. You need to install the dependencies as detailed in the [`src/README.md`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/README.md) file and then run the webserver with `python main.py` so you can browse the site locally at `http://127.0.0.1:8080/` using the built-in [Werkzeug](https://werkzeug.palletsprojects.com/en/1.0.x/) development server.
 
 
 #### Static files
 
-The static folder contains CSS, JS, Images, Fonts and other "static" files, that can be served directly by Google Cloud Platform without going through Python application server. Developers will mostly be editing the CSS and JS files. Some CSS and JS in inlined into the template, but for code that is shared across many pages (e.g. the core CSS, or the chapter JS) they are separated out into static files to allow caching reuse.
+The [`static`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/static/) folder contains CSS, JS, Images, Fonts and other "static" files, that can be served directly by Google Cloud Platform without going through Python application server. Developers will mostly be editing the CSS and JS files. Some CSS and JS are inlined into the templates, but for code that is shared across many pages (e.g. the core CSS, or the chapter JS) they are separated out into static files to allow caching reuse.
 
 
 #### JSON Config
 
-The cofig folder contains a JSON config per year. This allows common config to avoid being hardcoded and using JSON allows the config to be share between the node/JS generate scripts and also the Python/Jinja2 site.
+The [config](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/config) folder contains a JSON config per year. This allows common config to avoid being hardcoded and using JSON allows the config to be share between the node/JS generate scripts and also the Python/Jinja2 site.
 
 #### SQL folder
 
-Note the top-level `sql` folder is a collection of the HTTP Archive SQL queries used to get the stats. It is not used on the site (though there is a link to this from chapters to explore). So mostly developers can ignore this folder and leave it for the [https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide](Analysts) to manage. They will also create the figure images for each chapter.
+Note the top-level [`sql`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/sql) folder is a collection of the HTTP Archive SQL queries used to get the stats. It is not used on the site (though there is a link to this from chapters to explore). So mostly developers can ignore this folder and leave it for the [https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide](Analysts) to manage. They will also create the figure images for each chapter.
 
 ### Releasing
 
-The site is released periodically by the core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)) by merging `main` to `production`, carrying out some extra checks, and then uploading to GCP. We won't release on every merge (especially if there are a few PRs in the pipeline that look nearly done), but at the same time not afraid to release if a good bit of functionality, or an important bug fix is merged.
+The site is released periodically by the core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)) by merging `main` to `production`, carrying out some extra checks, and then uploading to Google Cloud Platform. We won't release on every merge (especially if there are a few PRs in the pipeline that look nearly done), but at the same time not afraid to release if a good bit of functionality, or an important bug fix is merged.
 
 ### Best practices
 
 We aim for this site to be as available and inclusive as possible and follow all best practices for creating a website – especially as we are calling out the usage of such best practices on the web!
 
-As such the site needs to be built with high quality code (including code reuse rather than duplication, readability and maintainability) and be [performant](https://github.com/HTTPArchive/almanac.httparchive.org/labels/performance) (many of use involved in the Almanac are web performance evangelists).
+As such the site needs to be built with high quality code (including code reuse rather than duplication, readability and maintainability) and be [performant](https://github.com/HTTPArchive/almanac.httparchive.org/labels/performance) (many of use involved in the Almanac are web performance evangelists!).
 
 Inclusion and [accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/labels/accessibility) is very important to us and we publish a comprehensive [https://almanac.httparchive.org/en/accessibility-statement](Accessibility Statement) to abide by and keep up to date. On a similar not internationalisation is very important. At the time of writing the 2019 Web Almanac is available in English and Japanese, and partially available in French and Spanish. The tech stack is built with multi-lingual and multi-year support but [translations](https://github.com/HTTPArchive/almanac.httparchive.org/labels/translation) may require additional development to support language-specific features or other localisation needs.
 
