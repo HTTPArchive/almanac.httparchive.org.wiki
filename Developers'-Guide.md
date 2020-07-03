@@ -45,7 +45,7 @@ There are also further commands (`npm run ebooks`) to generate the ebooks using 
 
 #### Jinja2/EJS Templates
 
-The Jinja2 and EJS templates in the `templates` folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the `base` folders are the majority of the HTML, and the language specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with about generate process.
+The Jinja2 and EJS templates in the `templates` folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the `base` folders are the majority of the HTML, and the language specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with the above `npm run generate` process.
 
 The templates follow a bit of layering, which can be quite confusing at first. Take for example the CSS chapter in English for 2019. It is made of the following files in the `src` directory:
 
