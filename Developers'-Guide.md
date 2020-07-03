@@ -38,9 +38,9 @@ These are discussed in more detail below. This tech stack has served us pretty w
 
 #### NodeJS Scripts
 
-The scripts in the [`src/tools/generate`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/tools/generate) folder are Node/JavaScript files which are used to convert the chapters (written in Markdown in the [`content`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/content) folder), into Jinja2/HTML templates. They use some EJS templates (very like Jinaj2 in functionality but with slight syntax differences). This is run automatically on commit to `main` using a GitHub Action (which also automatically updates CSS and JS cache busting query params), but can also be run manually. Run `npm install` from `src` directory to be able to run the `npm run generate` command.
+The scripts in the [`src/tools/generate`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/tools/generate) folder are Node/JavaScript files which are used to convert the chapters (written in Markdown in the [`content`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/content) folder), into Jinja2/HTML templates. They use some EJS templates (very like Jinaj2 in functionality but with slight syntax differences). This is run automatically on commit to `main` using a GitHub Action (which also automatically updates CSS and JS cache busting query params), but can also be run manually. Run `npm install` from [`src`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src) directory to be able to run the `npm run generate` command.
 
-There are also further commands (`npm run ebooks`) to generate the ebooks using princexml but that only needs to be done on release so core maintainers can take care of that mostly.
+There are also further commands (`npm run ebooks`) to generate the ebooks using [princexml](https://www.princexml.com/) but that only needs to be done on release so core maintainers can take care of that mostly.
 
 
 #### Jinja2/EJS Templates
