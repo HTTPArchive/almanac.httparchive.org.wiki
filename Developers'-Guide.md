@@ -38,18 +38,18 @@ These are discussed in more detail below. This tech stack has served us pretty w
 
 #### NodeJS Scripts
 
-The scripts in the `src/tools/generate` folder are Node/JavaScript files which are used to convert the chapters (written in Markdown in the `content` folder), into Jinja2/HTML templates. They use some EJS templates (very like Jinaj2 in functionality but with slight syntax differences). This is run automatically on commit to `main` using a GitHub Action (which also automatically updates CSS and JS cache busting query params), but can also be run manually. Run `npm install` from `src` directory to be able to run the `npm run generate` command.
+The scripts in the [`src/tools/generate`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/tools/generate) folder are Node/JavaScript files which are used to convert the chapters (written in Markdown in the [`content`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/content) folder), into Jinja2/HTML templates. They use some EJS templates (very like Jinaj2 in functionality but with slight syntax differences). This is run automatically on commit to `main` using a GitHub Action (which also automatically updates CSS and JS cache busting query params), but can also be run manually. Run `npm install` from `src` directory to be able to run the `npm run generate` command.
 
 There are also further commands (`npm run ebooks`) to generate the ebooks using princexml but that only needs to be done on release so core maintainers can take care of that mostly.
 
 
 #### Jinja2/EJS Templates
 
-The Jinja2 and EJS templates in the `templates` folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the `base` folders are the majority of the HTML, and the language specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with the above `npm run generate` process.
+The Jinja2 and EJS templates in the [`templates`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates) folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the [`base`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/base) folders are the majority of the HTML, and the language specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with the `npm run generate` process described.
 
 The templates follow a bit of layering, which can be quite confusing at first. Take for example the CSS chapter in English for 2019. It is made of the following files in the `src` directory:
 
-- The core content, written by the Authors, is in `content/en/2019/css.md`
+- The core content, written by the Authors, is in [`content/en/2019/css.md`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/content/en/2019/css.md)
 - This is converted to `templates/en/2019/chapters/css.html` using the `templates/base/2019/chapter.html` EJS template before the site is deployed to production.
 - The `templates/en/2019/chapters/css.html` template extends `templates/en/2019/base_chapter.html` Jinja2 template which adds English wording used in the base_chapter template (note we mostly treat English the same as other languages for consistency).
 - The `templates/en/2019/base_chapter.html` template extends `templates/base/2019/base_chapter.html` Jinja2 template, which is the core HTML for the chapters.
