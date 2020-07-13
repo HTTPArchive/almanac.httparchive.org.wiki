@@ -128,7 +128,7 @@ Note that `figcaptions` should be in sentence case and end with a period or othe
 * Numbers less than ten should be written ("ten" not "10") except for percentages.
 * Code format code and technical items (e.g. HTTP Header names)
 * Regenerate the chapter and repeat the Word SpellCheck above (in a new Word document so any ignores are not ignored a second time).
-* Ensure there are no inline styles (`<p style="...">’) - use classes instead to abide by our [Content Security Policy](https://github.com/HTTPArchive/almanac.httparchive.org/issues/984).
+* Ensure there are no inline styles (`<p style="...">`) - use classes instead to abide by our [Content Security Policy](https://github.com/HTTPArchive/almanac.httparchive.org/issues/984).
 * Use an [HTML validator](https://validator.w3.org/nu/) to spot any bugs in the code by copying and pasting the HTML. Note these can report errors that are nothing to do with the chapter markdown but we try to keep them clean to avoid this (compare to an already edited chapter to see the common templating issues).
 * Submit a PR with the author as a reviewer
 
