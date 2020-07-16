@@ -11,3 +11,4 @@
 ### [Translators' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Translators'-Guide)
 - [2019 status](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2019-Translation)
 ### [Developers' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Developers'-Guide)
+- [Technical accomplishments](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Technical-accomplishments)
