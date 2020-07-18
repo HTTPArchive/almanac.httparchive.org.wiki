@@ -12,49 +12,27 @@ The total commitment is approximately **12 hours of work** per chapter, spread o
 
 ### How to join
 
-Browse the list of chapters below and if any topics seem especially interesting to you, simply leave a comment in the issue to be added to the team. Issues marked with the [Help Wanted: Analysts](https://github.com/HTTPArchive/almanac.httparchive.org/labels/help%20wanted%3A%20analysts) label are actively looking for new contributors, so don't be shy!
-
-#### Page Content
-
-- [JavaScript](https://github.com/HTTPArchive/almanac.httparchive.org/issues/897)
-- [CSS](https://github.com/HTTPArchive/almanac.httparchive.org/issues/898)
-- [Markup](https://github.com/HTTPArchive/almanac.httparchive.org/issues/899)
-- [Media](https://github.com/HTTPArchive/almanac.httparchive.org/issues/900)
-- [Third Parties](https://github.com/HTTPArchive/almanac.httparchive.org/issues/901)
-- [Fonts](https://github.com/HTTPArchive/almanac.httparchive.org/issues/902)
-- [Cookies  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/903)
-- [WebAssembly  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/877)
-- [JAMstack  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/878)
-
-#### User Experience
-
-- [Performance](https://github.com/HTTPArchive/almanac.httparchive.org/issues/905)
-- [Security](https://github.com/HTTPArchive/almanac.httparchive.org/issues/906)
-- [Accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/issues/907)
-- [SEO](https://github.com/HTTPArchive/almanac.httparchive.org/issues/908)
-- [PWA](https://github.com/HTTPArchive/almanac.httparchive.org/issues/909)
-- [Mobile Web](https://github.com/HTTPArchive/almanac.httparchive.org/issues/910)
-- [Design  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/911)
-- [Capabilities 🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/912)
-- [Privacy  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/913)
-
-#### Content Publishing
-
-- [Ecommerce](https://github.com/HTTPArchive/almanac.httparchive.org/issues/914)
-- [CMS](https://github.com/HTTPArchive/almanac.httparchive.org/issues/915)
-
-#### Content Distribution
-
-- [Compression](https://github.com/HTTPArchive/almanac.httparchive.org/issues/916)
-- [Caching](https://github.com/HTTPArchive/almanac.httparchive.org/issues/917)
-- [CDN](https://github.com/HTTPArchive/almanac.httparchive.org/issues/918)
-- [Page Weight](https://github.com/HTTPArchive/almanac.httparchive.org/issues/919)
-- [Resource Hints](https://github.com/HTTPArchive/almanac.httparchive.org/issues/920)
-- [HTTP/2](https://github.com/HTTPArchive/almanac.httparchive.org/issues/921)
+Browse the chapters tagged with the [Help Wanted: Analysts](https://github.com/HTTPArchive/almanac.httparchive.org/labels/help%20wanted%3A%20analysts) label and if any topics seem especially interesting to you, simply leave a comment in the issue to be added to the team. Issues marked with this label are actively looking for new contributors, so don't be shy!
 
 ## Expensing queries
 
-The Analysts team will be added to a whitelist so that any costs incurred to query the dataset are covered by HTTP Archive. Reach out to @rviscomi to get your coupon code.
+The Analysts team will be given BigQuery coupon codes to offset the cost of analysis. To get your code, join the `#web-almanac-analysts` channel on the [HTTP Archive Slack](https://join.slack.com/t/httparchive/shared_invite/zt-45sgwmnb-eDEatOhqssqNAKxxOSLAaA) and ask `@Paul Calvano`.
+
+## Analysis workflow
+
+There could be dozens of queries per chapter, so to help stay organized here is a recommended workflow for analysts to get the queries written and the results shared.
+
+1. When the chapter is outlined, work with the content team to identify the quantifiable metrics that would be needed.
+2. Add each metric to the Metrics section using data-oriented descriptions of what it's measuring, for example "% of mobile pages that have images larger than 10 MB".
+3. Triage the feasibility of each metric based on the capabilities of the HTTP Archive dataset. Feel free to ask around in [`#web-almanac-analysts`](https://join.slack.com/t/httparchive/shared_invite/zt-45sgwmnb-eDEatOhqssqNAKxxOSLAaA) if you're not sure whether a metric is feasible.
+4. Create a git branch off `main` named `<chapter>-sql-<yyyy>` (or similar) and create a subdirectory for your chapter under the [`sql`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/sql) directory named `<yyyy>/<chapter-number>_<chapter-name>`. For example, `2020/01_CSS` (use leading 0s for the chapter number to ensure that they appear in sorted order).
+5. Open up a pull request to merge with the `main` branch, but leave it in draft mode for now. Edit the PR description to contain a checklist of all of the metrics you triaged as feasible in the doc.
+6. As you write the queries for each metric, add a comment to the top of the query using the description from step 2, and give the file a short and descriptive name, like `pct_large_images.sql`. _(Note that in 2019 we used a system of metric IDs like `01_22.sql`, which made it hard to understand what a query did by its name.)_
+7. When all of the queries have been written, request a review from the [@HTTPArchive/analysts](https://github.com/orgs/HTTPArchive/teams/analysts) team.
+8. When the 2020_08_01 HTTP Archive crawl is complete at the end of August, run each query and save its results to your designated spreadsheet linked from the chapter issue. Each metric's results should be in its own tab, which is named us9ing the file name (eg `pct large images`).
+9. To help others interpret the results, leave a comment on the top row of the results with the correct interpretation. For example: "Read as: 4.28% of mobile pages contain images larger than 10 MB".
+10. Authors and reviewers should check the results to make sure they're within expected limits, otherwise the query may need to be rewritten.
+11. When the authors have drafted the chapter, they should leave a placeholder for the data visualization. Generate a chart using the templates provided, publish it to get its embeddable HTML, and replace the placeholder.
 
 ## Query conventions
 
