@@ -60,7 +60,7 @@ The Ebook is generated via the website using the [CSS Paged Media Module](https:
 
 As discussed in our [Accessibility Statement](https://almanac.httparchive.org/en/accessibility-statement) we also ensure this is an accessible Tagged PDF which meets the [PDF/UA-1 standard](https://en.wikipedia.org/wiki/PDF/UA). Again this [accessible PDF is generated directly from our website](https://medium.com/@bruce_39084/making-accessible-tagged-pdfs-with-prince-ad7fd7a48711).
 
-The Ebook is also available in [print-ready format](https://github.com/HTTPArchive/almanac.httparchive.org/pull/1069):
+The Ebook is also available in [print-ready format](https://github.com/HTTPArchive/almanac.httparchive.org/pull/1069), meaning you can send it to your local printers to get a physical book!:
 
 ![Printed Book cover](https://user-images.githubusercontent.com/10931297/89053787-a73ea880-d34f-11ea-9f79-b1fdafe848c8.png)
 ![TOC](https://user-images.githubusercontent.com/10931297/89053573-55961e00-d34f-11ea-8235-29af8727bb0d.png) 
