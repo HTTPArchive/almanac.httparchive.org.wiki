@@ -32,7 +32,7 @@ At present the site works well on any of the currently commonly used browsers, r
 
 This also means the Web Almanac is also available to any device capable of rendering HTML, is fully readable in reader modes of browsers and also can be used in smaller devices if you really desire 😀:
 
-![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056643-42398180-d354-11ea-96f4-22b613c3be37.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056786-7c0a8800-d354-11ea-80e3-1a8a6d05c3fa.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056721-609f7d00-d354-11ea-86ba-1503fc2f3381.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056857-98a6c000-d354-11ea-9ca0-30947513ea39.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056875-a1979180-d354-11ea-9bb6-ae76ba6c851a.png)
+![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89068171-9cdcd880-d368-11ea-88a8-7e5788e94278.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056786-7c0a8800-d354-11ea-80e3-1a8a6d05c3fa.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056721-609f7d00-d354-11ea-86ba-1503fc2f3381.png) ![Css chapter display on iWatch](ttps://user-images.githubusercontent.com/10931297/89068253-c695ff80-d368-11ea-9ebc-34dd54756dde.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056875-a1979180-d354-11ea-9bb6-ae76ba6c851a.png)
 
 ### Performance
 
