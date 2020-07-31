@@ -83,7 +83,7 @@ These are just some of the newer APIs, or more advanced techniques that we use o
 
 ## GitHub Actions
 
-We make a lot of use of [GitHub Actions](https://github.com/HTTPArchive/almanac.httparchive.org/actions) to help with developing, testing, build and releasing the website.
+We make a lot of use of [GitHub Actions](https://github.com/HTTPArchive/almanac.httparchive.org/actions) to help with developing, testing, build and releasing the website, including:
 
 ### Chapter tracker
 
