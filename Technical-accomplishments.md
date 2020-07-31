@@ -62,9 +62,8 @@ As discussed in our [Accessibility Statement](https://almanac.httparchive.org/en
 
 The Ebook is also available in [print-ready format](https://github.com/HTTPArchive/almanac.httparchive.org/pull/1069), meaning you can send it to your local printers to get a physical book!:
 
-![Printed Book cover](https://user-images.githubusercontent.com/10931297/89053787-a73ea880-d34f-11ea-9f79-b1fdafe848c8.png)
-![TOC](https://user-images.githubusercontent.com/10931297/89053573-55961e00-d34f-11ea-8235-29af8727bb0d.png) 
-![Performance Chapter](https://user-images.githubusercontent.com/10931297/89053920-d9e8a100-d34f-11ea-854c-ce89d599db1b.png) ![Colour Figures](https://user-images.githubusercontent.com/10931297/89053505-34cdc880-d34f-11ea-9e44-1c8751bd1d04.png)
+![Printed Book cover](https://user-images.githubusercontent.com/10931297/89068596-78cdc700-d369-11ea-8646-b7348e7e82bc.png) ![TOC](https://user-images.githubusercontent.com/10931297/89068626-84b98900-d369-11ea-8665-083e86b1106d.png) ![Performance Chapter](https://user-images.githubusercontent.com/10931297/89068644-900cb480-d369-11ea-80e2-18aa00349f01.png) ![Colour Figures](https://user-images.githubusercontent.com/10931297/89068666-9dc23a00-d369-11ea-81d9-5317fc628ba1.png)
+
 
 ## Latest browser features
 
