@@ -58,7 +58,7 @@ The Web Almanac is available as both as [an online website](https://almanac.http
 
 The Ebook is generated via the website using the [CSS Paged Media Module](https://www.w3.org/TR/css-page-3/). This is not yet well supported in standard browsers, but specialist tools exist which allow you to [generate a PDF from the HTML, CSS and JavaScript we all know and love](https://www.smashingmagazine.com/2015/01/designing-for-print-with-css/).
 
-As discussed in our [Accessibility Statement](https://almanac.httparchive.org/en/accessibility-statement) we also ensure this is an accessible Tagged PDF which meets the [PDF/UA-1 standard](https://en.wikipedia.org/wiki/PDF/UA). Again this [accessible PDF is generated directly from our website)[https://medium.com/@bruce_39084/making-accessible-tagged-pdfs-with-prince-ad7fd7a48711].
+As discussed in our [Accessibility Statement](https://almanac.httparchive.org/en/accessibility-statement) we also ensure this is an accessible Tagged PDF which meets the [PDF/UA-1 standard](https://en.wikipedia.org/wiki/PDF/UA). Again this [accessible PDF is generated directly from our website](https://medium.com/@bruce_39084/making-accessible-tagged-pdfs-with-prince-ad7fd7a48711).
 
 The Ebook is also available in [print-ready format](https://github.com/HTTPArchive/almanac.httparchive.org/pull/1069):
 
@@ -96,4 +96,6 @@ Our actions automatically [lint all our code](https://github.com/HTTPArchive/alm
 ## Helping other projects
 
 Using such a variety of technologies and having such high standards occasionally means we spot issues with some of the tools, and dependencies we use. Many of these are open source and we have committed improvements to the [Github Super linter](https://github.com/github/super-linter/issues/316), the [Calibre Image compressor](https://github.com/calibreapp/image-actions/pull/54), and the [Flask Talisman](https://github.com/GoogleCloudPlatform/flask-talisman/pulls?q=is%3Apr+bazzadp) security library to name but a few. These changes make our site and development practices better, and hopefully allow others to benefit as well.
+
+Developing on the Web Almanac gives you a wealth of opportunities to work on a variety of interesting web development techniques!
 
