@@ -12,7 +12,7 @@ An important principal we as a project team follow is to ensure the content is a
 
 More details of this is in our [Accessibility Statement](https://almanac.httparchive.org/en/accessibility-statement) but we spend a lot of time ensuring the site is built to the best accessibility standards we can with the appropriate use (but not overuse!) of ARIA atributes where necessary. We use various tools to achieve this including AXE, WAVE, Lighthouse and the Firefox Accessibility tester and attempt to address all issues which are not false positives.
 
-<img src="https://user-images.githubusercontent.com/10931297/89041966-1e6b4100-d33e-11ea-895b-60eac3fd9695.png" width="544" height="400" alt="Accessibility Tools screenshot showing high pass rates for the web almanac website" />
+![Accessibility Tools screenshot showing high pass rates for the web almanac website](https://user-images.githubusercontent.com/10931297/89058439-356a5d00-d357-11ea-9e29-050fd5bf077c.png)
 
 We're not claiming we're perfect, but we make a genuine effort to address all [Accessibility issues](https://github.com/HTTPArchive/almanac.httparchive.org/labels/accessibility) that we are aware of.
 
@@ -95,5 +95,5 @@ Our actions automatically [lint all our code](https://github.com/HTTPArchive/alm
 
 ## Helping other projects
 
-Using such a variety of technologies and having such high standards occasionally means we spot issues with some of the tools, and dependencies we use. Many of these are open source and we have committed improvements to the [Github Super linter](https://github.com/github/super-linter/), the [Calibre Image compressor](https://github.com/calibreapp/image-actions), and the [Flask Talisman](https://github.com/GoogleCloudPlatform/flask-talisman/) security library to name but a few. These changes make our site and development practices better, and hopefully allow others to benefit as well.
+Using such a variety of technologies and having such high standards occasionally means we spot issues with some of the tools, and dependencies we use. Many of these are open source and we have committed improvements to the [Github Super linter](https://github.com/github/super-linter/issues/316), the [Calibre Image compressor](https://github.com/calibreapp/image-actions/pull/54), and the [Flask Talisman](https://github.com/GoogleCloudPlatform/flask-talisman/pulls?q=is%3Apr+bazzadp) security library to name but a few. These changes make our site and development practices better, and hopefully allow others to benefit as well.
 
