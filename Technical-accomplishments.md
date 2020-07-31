@@ -32,13 +32,13 @@ At present the site works well on any of the currently commonly used browsers, r
 
 This also means the Web Almanac is also available to any device capable of rendering HTML, is fully readable in reader modes of browsers and also can be used in smaller devices if you really desire 😀:
 
-![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89046890-84a79200-d345-11ea-8495-a48c57b0d808.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89047112-dc45fd80-d345-11ea-8872-98b354346d49.jpg) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89047119-dea85780-d345-11ea-8a0e-1df431601a3f.jpg) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89047123-e0721b00-d345-11ea-8908-303dcc481f46.jpg) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89047127-e405a200-d345-11ea-9042-da762187d209.jpg)
+![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056643-42398180-d354-11ea-96f4-22b613c3be37.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056786-7c0a8800-d354-11ea-80e3-1a8a6d05c3fa.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056721-609f7d00-d354-11ea-86ba-1503fc2f3381.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056857-98a6c000-d354-11ea-9ca0-30947513ea39.png) ![Css chapter display on iWatch](https://user-images.githubusercontent.com/10931297/89056875-a1979180-d354-11ea-9bb6-ae76ba6c851a.png)
 
 ### Performance
 
 Many of us involved in the Web Almanac are web performance advocates and so of course we ensure [the website is a performant as possible](https://github.com/HTTPArchive/almanac.httparchive.org/labels/performance) despite the wealth of rich data available.
 
-We are pleased to have developed a highly performant and responsive website - despite the time pressures associated with the project and the fact it is developed by volunteers.
+We are pleased to have developed a highly performant and responsive website – despite the time pressures associated with the project and the fact it is developed by volunteers:
 
 ![Lighthouse scores for Web Almanac with 99% for Performance, 100% for Accessibility, 100% for Best Practices and 100% for SEO](https://user-images.githubusercontent.com/10931297/89048613-f8e33500-d347-11ea-9e95-fee0a4bd1c09.png)
 
@@ -47,6 +47,10 @@ The web development team carefully considers all new enhancements and ensure the
 ### Other best practices
 
 As well as all of the above, we ensure we use good semantic HTML, that our websites pass HTML and CSS validators, and that changes are peer reviewed. We also ensure we are developing using good [SEO practices](https://github.com/HTTPArchive/almanac.httparchive.org/labels/SEO) to ensure our content is easy to find. Having access to a wealth of web experts allows us to reach out to them on various issues where the answer is not obvious!
+
+And despite being a static site, we still follow best security practices, including using Content-Security-Policy and privacy protecting features like [Feature-Policy](https://github.com/HTTPArchive/almanac.httparchive.org/issues/988):
+
+![A+ rating on securityheaders.com](https://user-images.githubusercontent.com/10931297/89057440-8ed18c80-d355-11ea-98c5-c4cd5fcb8923.png)
 
 ## Ebook
 
