@@ -11,7 +11,7 @@ Many of the contributors may not be familiar with Git so this guide provides som
   - [Installing Git](#installing-git)
   - [Git Repos and Branches](#git-repos-and-branches)
   - [GitHub forks](#gitHub-forks)
-- [Recommended Git workflow for the Web Almanac](#recommended-git-workflow-for-the-web-almanac]
+- [Recommended Git workflow for the Web Almanac](#recommended-git-workflow-for-the-web-almanac)
 
 ## Introduction
 
