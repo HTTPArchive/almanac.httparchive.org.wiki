@@ -17,10 +17,15 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
 - [Recommended Git workflow for the Web Almanac](#recommended-git-workflow-for-the-web-almanac)
   - [Resynching your main branch to upstream](#resyncing-your-main-branch-to-upstream)
     - [Commands to force reset your main branch to upstream](#commands-to-force-reset-your-main-branch-to-upstream)
-  - [Creating a branch and doing some work](#creating-a-branch-and-doing-some-work)
-  - [Keeping your branch up to date](#keeping-your-branch-up-to-date)
+  - [Creating and working on a branch](#creating-and-working-on-a-branch)
+    - [Keeping your branch up to date](#keeping-your-branch-up-to-date)
   - [Opening a Pull Request](#opening-a-pull-request)
   - [Actioning feedback from pull requests](#actioning-feedback-from-pull-requests)
+    - [Merge conflict checks](#merge-conflict-checks)
+    - [Linter checks](#linter-checks)
+    - [Code review feedback](#code-review-feedback)
+  - [Draft pull requests](#draft-pull-requests)
+  - [Reviewing pull requests](#reviewing-pull-requests)
 - [Glossary of terms](#glossary-of-terms)
 
 
@@ -197,7 +202,7 @@ After this your should visit your forked repo on GitHub and check you get a mess
 
 ![A forked repo which is even with upstream](https://user-images.githubusercontent.com/10931297/89296513-5930ea00-d65a-11ea-9baf-39f2b04a03a5.png)
 
-### Creating a branch and doing some work
+### Creating and working on a branch
 
 So, when you're ready to make your first changes, do the following:
 1. Resync your local copy to upstream as per above (unless you've just forked it, in which case you can skip this step)
@@ -211,7 +216,7 @@ So, when you're ready to make your first changes, do the following:
 9. If you do any changes in GitHub (e.g. of other people are also working on this branch), then you will need to do a `git pull` to pull them down locally before you are able to push any more changes back up to GitHub.
 10. Repeat steps 4-9 as often as you want until you are happy to open a pull request to merge this back into the Web Almanac code base.
 
-### Keeping your branch up to date
+#### Keeping your branch up to date
 
 It is also recommended to merge any changes that have happened to the Web Almanac code to your branch periodically in case it affects your code, and best to do this just before opening a PR.
 
@@ -238,7 +243,7 @@ As mentioned above, you can make more changes to your branch and push them up to
 
 When your pull request is reviewed, the first bit of feedback you're likely to see if from the automated tests that run every time a pull request is opened. They take a few minutes to run and then you will then give you a satisfying green tick, or a scary red cross.
 
-#### Merge Conflict Checks
+#### Merge conflict checks
 
 The first check that GitHub itself will do is check for any [merge conflicts](#git-merge-conflicts) and these must be resolved before the pull request can be merged. If you merge `main` to your code before submitting a pull request, then it's unlikely you'll get any of these (unless someone's got in real quick while you were opening it!) which is why it's recommended to do that, but other pull requests can be action while yours is being reviewed so can still happen. Also smaller pull request, touching few files also reduces the chance of this so where at all possible, break up changes into smaller batches.
 
@@ -264,7 +269,7 @@ Some of the linting suggestions may come across as pedantic but they are importa
 
 If you have any problems understanding exactly what is wrong then reach out in the Converstion tab of the pull request and ask for help and someone will hopefully point out what's wrong. Or improve our linting config if you've genuinely discovered something which should not be flagged!
 
-#### Code Review feedback
+#### Code review feedback
 
 After the automated tests have passed the code will be reviewed manually by another contributor. They can ask questions, or make suggestions to change the code.
 
@@ -280,7 +285,7 @@ After addressing feedback, please re-request a review or make a comment (e.g. "A
 
 Only the Web Almanac maintainers (currently @rviscomi and @bazzadp) can merge pull requests, but **every contributor** can review pull requests, and merging becomes a lot more likely if someone has already had a look through the code.
 
-#### Draft Pull Requests
+#### Draft pull requests
 
 It is also possible to open a draft pull request, if you want early feedback on your code or approach. Please remember to convert to a full pull request when happy.
 
