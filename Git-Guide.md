@@ -307,17 +307,18 @@ We strongly encourage positive GitHub reactions - particular for new contributor
 
 This is a list of terms to those less familiar with Git/GitHub:
 
-- branch - a copy of the code within a repo, where you may be working on code that is not ready to commit back to the main branch
-- fetch - a git command while downloads all changes from a remote repo (i.e. a server) to a local one
-- fork - a complete copy of a repo and all it's branches.
-- local - a complete copy of a repo on your PC
-- main - the primary branch of the Web Almanac repo. Other repos use master for this.
-- merge - to copy changes from one branch into another branch
-- merge request - what a pull request is also known by particularly in GitLab an alternative to GitHub
-- origin - the server version if the repo (the opposite of local)
-- pull - to fetch changes from a remote repo, and then merge them into this branch
-- pull request - a way to merge changes back to the main branch. A pull request is a special issue type that allows the potential merge to be reviewed and commented on before it is merged.
-- rebase - to bring a branch up to date, as if it had been created from now, while maintaining the existing changes on top.
-- repo/repository - a collection of files, split into various branches
-- upstream - the original repo that a fork was created from
+- **branch** - a copy of the code within a repo, where you may be working on code that is not ready to commit back to the main branch
+- **fetch** - a git command while downloads all changes from a remote repo (i.e. a server) to a local one
+- **fork** - a complete copy of a repo and all it's branches.
+- **local** - a complete copy of a repo on your PC
+- **main** - the primary branch of the Web Almanac repo. Other repos use `master` for this.
+- **master** - an alternative name for `main` branch
+- **merge** - to copy changes from one branch into another branch
+- **merge request** - what a pull request is also known by particularly in GitLab an alternative to GitHub
+- **origin** - the server version if the repo (the opposite of local)
+- **pull** - to fetch changes from a remote repo, and then merge them into this branch
+- **pull request** - a way to merge changes back to the main branch. A pull request is a special issue type that allows the potential merge to be reviewed and commented on before it is merged.
+- **rebase** - to bring a branch up to date, as if it had been created from now, while maintaining the existing changes on top.
+- **repo/repository** - a git project which is basically a collection of files - which may exist in several branches.
+- **upstream** - the original repo that a fork was created from
 
