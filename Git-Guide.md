@@ -310,6 +310,7 @@ This is a list of terms to those less familiar with Git/GitHub:
 - **branch** - a copy of the code within a repo, where you may be working on code that is not ready to commit back to the main branch
 - **fetch** - a git command while downloads all changes from a remote repo (i.e. a server) to a local one
 - **fork** - a complete copy of a repo and all it's branches.
+- **LGTM** - Short hand for Looks Good To Me - typically used approving a pull request
 - **local** - a complete copy of a repo on your PC
 - **main** - the primary branch of the Web Almanac repo. Other repos use `master` for this.
 - **master** - an alternative name for `main` branch
