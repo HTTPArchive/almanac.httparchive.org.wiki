@@ -14,7 +14,7 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
   - [GitHub Forks](#github-forks)
   - [Cloning a Git Repo](#cloning-a-git-repo)
   - [Git Merge Conflicts](#git-merge-conflicts)
-- [Recommended Git workflow for the Web Almanac](#recommended-git-workflow-for-the-web-almanac)
+- [Recommended way to use Git for the Web Almanac](#recommended-way-to-use-git-for-the-web-almanac)
   - [Resynching your main branch to upstream](#resyncing-your-main-branch-to-upstream)
     - [Commands to force reset your main branch to upstream](#commands-to-force-reset-your-main-branch-to-upstream)
   - [Creating and working on a branch](#creating-and-working-on-a-branch)
@@ -161,7 +161,7 @@ Merge conflicts get a bad name and people think they are scary to deal with but 
 
 Of course if you're both working on lots of the same code, across lots of files they can be a real pain to deal with - this is one of the main reasons to resync your branch back to the original `main` branch frequently, and also to work on small PRs rather than big unwieldy ones!
 
-## Recommended Git workflow for the Web Almanac
+## Recommended way to use Git for the Web Almanac
 
 When working on the Web Almanac we recommend forking the Web Almanac repo to your copy and working on that. Web Almanac contributors do have access to create branches in the original repo, and that can be useful if you want to work on a branch with another contributor, or if you become one of the core contributors that works on the code a lot, but in general working on a fork is the way you contribute to most GitHub projects so it's good practice to use this.
 
