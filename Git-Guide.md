@@ -15,8 +15,8 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
   - [Cloning a Git Repo](#cloning-a-git-repo)
   - [Git Merge Conflicts](#git-merge-conflicts)
 - [Recommended Git workflow for the Web Almanac](#recommended-git-workflow-for-the-web-almanac)
-  - [Resyncing your main branch to upstream](#resyncing-your-main-branch-to-upstream)
-    - [Commands to force resync your main branch to upstream](#commands-to-force-resync-your-main-branch-to-upstream)
+  - [Resynching your main branch to upstream](#resyncing-your-main-branch-to-upstream)
+    - [Commands to force reset your main branch to upstream](#commands-to-force-reset-your-main-branch-to-upstream)
   - [Creating a branch and doing some work](#creating-a-branch-and-doing-some-work)
   - [Keeping your branch up to date](#keeping-your-branch-up-to-date)
   - [Opening a Pull Request](#opening-a-pull-request)
@@ -34,7 +34,7 @@ Git is a *distributed version control system*. That mouthful basically means it'
 
 The original and primary copy of a code base (called a *repository* or *repo*) is hosted on a server (e.g. GitHub), people will be working on copies in their local machine, and people may have *forked* a copy of the repo to another one also hosted on the server - and then that forked copy may also be copied locally to your machine. Add in different branches in any of those copies and it can quickly become quite confusing.
 
-Git often involves working with the `command line`, which might be less familiar and a bit intimidating for those of you less technically minded. Graphical tools exist to try to replicate this functionality but it's helpful to have some familiarity with using Git on the command line and with a guide line this, hopefully that becomes less daunting a prospect!
+Git often involves working with the command line, which might be less familiar and a bit intimidating for those of you less technically minded. Graphical tools exist to try to replicate this functionality but it's helpful to have some familiarity with using Git on the command line and with a guide line this, hopefully that becomes less daunting a prospect!
 
 ### What is GitHub and how is it different than Git?
 
@@ -169,7 +169,7 @@ It is also **strongly** recommended **not** to work on the `main` branch of your
 
 If you are only working on once thing at once, then using `main` in your fork may seem the quickest and easiest thing to do, but you'd be surprised how often you may want to pause that work for a bit and work on something else instead - and that's one of the advantages of using Git. For example if you are waiting on a pull request to be reviewed, you may want to work on another feature in the meantime on a fresh branch, which is completely independent of your other work. Or perhaps someone discovers an urgent, and easily fixed, bug in the code that you can quickly fix, before coming back to the current work.
 
-Working on a separate branch to `main` allows `main` to be kept in sync with upstream `main`, which allows new branches to be created easily. It also allows more easily for you to merge `main` into your branch periodically. It also keeps your history of changes without a long history on each future pull request. Finally, it also also you to completely reset your `main` back to the same as upstream if you get it completely messed up, without losing any history in other branches.
+Working on a separate branch to `main` allows `main` to be kept in sync with upstream `main`, which allows new branches to be created more easily. It also allows more easily for you to merge `main` into your branch periodically. It also keeps your history of changes without a long history on each future pull request. Finally, it also also you to completely reset your `main` back to the same as upstream if you get it completely messed up, without losing any history in other branches.
 
 ### Resyncing your main branch to upstream
 
@@ -178,11 +178,14 @@ As discussed above it is recommended to use the `main` branch in your fork **onl
 2. You can `rebase` your `main` branch to be based on upstream `main`. This is a special Git command that basically makes it look like you just forked your `main` off of upstream `main` and then applies any change on top of that, so should lead to less risk of old commit messages, but it will still add commits for any changes you added. And again, you shouldn't have any changes on main so this shouldn't be an issue, but you never know...
 3. You can blast away your `main` and basically reset it back to upstream `main`. This sounds extreme but is actually my preferred option to ensure `main` is super clean and reset back to the same as upstream `main`. Not this will (intentionally!) blast away any changes from your `main` and you will lose them completely but, again, there shouldn't be any changes here if following above advice.
 
-So I prefer option 3 - it's the cleanest and ensures `main` is exactly the same as upstream, and that there will be no long histoty of commit messages in your next branch and pull request.
+So I prefer option 3 - it's the cleanest and ensures `main` is exactly the same as upstream, and that there will be no long history of commit messages in your next branch and pull request.
 
-#### Commands to force resync your main branch to upstream
+#### Commands to force reset your main branch to upstream
 
-You can use the following commands to reset your local fork to upsteam and then push those changes to GitHub (*Note you should **ONLY** do this if you are happy to lose all changes to your `main` branch and completely reset it as if you'd just forked it*)
+You can use the below commands to reset your local fork to upsteam and then push those changes to GitHub.
+
+***Note you should ONLY do this if you are happy to lose all changes to your `main` branch and completely reset it as if you'd just forked it. If you have changes in flight on the `main` branch then you will need to either wait until they have been merged, or move them to a new branch and reverse them out before you can do a clean reset.***
+
 ```
 git fetch upstream
 git checkout main
@@ -216,24 +219,100 @@ To merge changes from upstream main do the following:
 
 1. Commit any changes in the branch you are working on.
 2. Fetch and Merge the changes from upstream main directly into your branch - `git pull upstream main`
-3. Commit the changes - `git commit -a`
+3. Commit the merge - `git commit -a`
 4. Push up to GitHub - `git push`
 
 ### Opening a Pull Request
 
-Once you are finished making changes, you should 
+Once you are finished making changes, you should take the following steps to open a pull request back to the original repo to accept your code into the Web Almanac:
 
 1. Merge in any changes that happened to the Web Almanac code since you branches (see above).
 2. Run all the automated tests if making code changes - `pytest` if changing Python code, `npm run test` if changing the templates.
 3. Make sure all your changes are pushed to GitHub.
 4. Open a pull request in GitHub.
-5. Look at the automated tests in the Pull Request Conversation tab when the test completes and change your code to correct any failures, commit and push again.
-6. Assign pull request reviewers if there's anyone in particular you think would be good to review it. If not then someone will pick it up shortly.
+5. Assign pull request reviewers if there's anyone in particular you think would be good to review it. If not then someone will pick it up shortly.
 
 As mentioned above, you can make more changes to your branch and push them up to GitHub and the Pull Request will automatically be updated. There is no need to close the PR and reopen a new one.
 
 ### Actioning feedback from pull requests
 
-When your pull request is reviewed...
+When your pull request is reviewed, the first bit of feedback you're likely to see if from the automated tests that run every time a pull request is opened. They take a few minutes to run and then you will then give you a satisfying green tick, or a scary red cross.
+
+#### Merge Conflict Checks
+
+The first check that GitHub itself will do is check for any [merge conflicts](#git-merge-conflicts) and these must be resolved before the pull request can be merged. If you merge `main` to your code before submitting a pull request, then it's unlikely you'll get any of these (unless someone's got in real quick while you were opening it!) which is why it's recommended to do that, but other pull requests can be action while yours is being reviewed so can still happen. Also smaller pull request, touching few files also reduces the chance of this so where at all possible, break up changes into smaller batches.
+
+#### Linter checks
+
+Another check that we perform is linting the code in the pull request. This runs automated checks for errors or code styling and formatting issues that don't match the code conventions we use.
+
+Below is an example if what you will see if any of these Lint checks fail:
+
+![Failed GitHub Lint Checks](https://user-images.githubusercontent.com/10931297/89305905-1e817e80-d667-11ea-848c-c76792d5c7fb.png)
+
+Click on Details will bring you into the test run:
+
+![Lint Action Run](https://user-images.githubusercontent.com/10931297/89306341-a49dc500-d667-11ea-992d-98b90f62bf47.png)
+
+And then opening the `Lint Code Base` line will show the full details.
+
+![Lint Action Results](https://user-images.githubusercontent.com/10931297/89307520-17f40680-d669-11ea-8297-70ac7b84d403.png)
+
+In this case the README.md file must begin with a heading and not launch straight into the text. Fix this issue, commit and push to resolve the issue.
+
+Some of the linting suggestions may come across as pedantic but they are important as they ensure a sense of consistency across our code base and reduce the chance of errors or misunderstandings.
+
+If you have any problems understanding exactly what is wrong then reach out in the Converstion tab of the pull request and ask for help and someone will hopefully point out what's wrong. Or improve our linting config if you've genuinely discovered something which should not be flagged!
+
+#### Code Review feedback
+
+After the automated tests have passed the code will be reviewed manually by another contributor. They can ask questions, or make suggestions to change the code.
+
+Look upon a good review as an opportunity to learn and improve your code. Feedback can be tough to hear after you've worked hard on code, but stay aware that it is meant with the best possible intention to provide feedback to you for future commits, and to keep our codebase to a high standard. It is not a personal sleight upon you or your code, and if you are getting annoyed with feedback I suggest you take a break and step away and read it again later, in a fresh light. Of course if if you feel that a reviewer is acting inappropriately then please raise it - we have a [code of conduct](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/CODE_OF_CONDUCT.md) and want all contributors to feel welcome. Feel free to also reach out to [the project leads](https://almanac.httparchive.org/en/2020/contributors?teams=leads) if you would like to discuss something privately.
+
+When a reviewer makes a code suggestion you can accept it right in GitHub and it will automatically update your branch. Make sure you do a `git pull` next time you are working locally on your code to pull down these changes. It's quite slow to accept a lot of changes this way, so if there are a lot of changes then sometimes better to change locally, push one commit with the fixes, and then mark each of the suggestions as resolved.
+
+Reviewers may also make small, seemingly pedantic changes - usually they will include the word "nit", to indicate this is a "nitpick" in these. Like the linting, they can seem needless, but they help maintain our code quality.
+
+It should also be noted that not all suggestions may be valid! A reviewers can make a mistake just as easily as the pull request author (more easily in some ways as they often will be reviewing based on reading the code rather than testing it. Feel free to push back on suggestions when you disagree with them. However, it is best to get consensus between reviewer and pull request author where at all possible.
+
+After addressing feedback, please re-request a review or make a comment (e.g. "All feedback address. I think this is good to merge now."). Sometimes it's difficult to know if someone is still working on feedback and a pull request may be left unintentionally, getting out of date, because reviewers are not aware that it's good to merge.
+
+Only the Web Almanac maintainers (currently @rviscomi and @bazzadp) can merge pull requests, but **every contributor** can review pull requests, and merging becomes a lot more likely if someone has already had a look through the code.
+
+#### Draft Pull Requests
+
+It is also possible to open a draft pull request, if you want early feedback on your code or approach. Please remember to convert to a full pull request when happy.
+
+Additionally if making a large number of changes (for example if you need to update every chapter to reformat the way out figures work or something), then best to do this in only one or two files initially, open a pull request (whether draft or full) and get feedback on your approach before you spend time updating all the files! It's much easier to review code changes if they are not drowned out by lots of content changes that needs that code in the same pull request, and much less likely to result in merge conflicts. Then the rest of the files can be added to the pull request, or a separate one opened for those (maybe a new pull request per language if necessary).
+
+### Reviewing pull requests
+
+As mentioned above we **strongly** encourage contributors to help review pull requests. This is a voluntary, collaborative effort for us all and depending on one or two people creates a bottleneck and a single point of failure for the project.
+
+Even if a review pulls up nothing, it is important to approve the pull request - this indicates that it has been reviewed and is just as useful (if not more so) as commenting on code or making suggestions.
+
+Do also be conscious of how feedback will be read. We have many first time contributors who may not be as familiar with language (either programming language or English language!) so do try to avoid technical terms, colloquialism...etc. Though we are aware of [commonly used acronyms in the git world](https://www.freecodecamp.org/news/what-do-cryptic-github-comments-mean-9c1912bcc0a4/) like LGTM. Do be mindful as well that pull request authors have voluntarily spent times on this and we wish to encourage that and foster an inclusive environment. Offensive language is forbidden by our [code of conduct](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/CODE_OF_CONDUCT.md).
+
+We strongly encourage positive GitHub reactions - particular for new contributors. They give quick, encouraging, feedback and add a playful, fun tone:
+
+![GitHub Heart and Rocket reactions](https://user-images.githubusercontent.com/10931297/89312722-7f14b980-d66f-11ea-90e3-5209d77e3105.png)
 
 ## Glossary of terms
+
+This is a list of terms to those less familiar with Git/GitHub:
+
+- branch - a copy of the code within a repo, where you may be working on code that is not ready to commit back to the main branch
+- fetch - a git command while downloads all changes from a remote repo (i.e. a server) to a local one
+- fork - a complete copy of a repo and all it's branches.
+- local - a complete copy of a repo on your PC
+- main - the primary branch of the Web Almanac repo. Other repos use master for this.
+- merge - to copy changes from one branch into another branch
+- merge request - what a pull request is also known by particularly in GitLab an alternative to GitHub
+- origin - the server version if the repo (the opposite of local)
+- pull - to fetch changes from a remote repo, and then merge them into this branch
+- pull request - a way to merge changes back to the main branch. A pull request is a special issue type that allows the potential merge to be reviewed and commented on before it is merged.
+- rebase - to bring a branch up to date, as if it had been created from now, while maintaining the existing changes on top.
+- repo/repository - a collection of files, split into various branches
+- upstream - the original repo that a fork was created from
+
