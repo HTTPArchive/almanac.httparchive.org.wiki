@@ -2,6 +2,17 @@
 
 Many of the contributors may not be familiar with Git so this guide provides some information to those of you new to git about the best way we think of working with it it is.
 
+## Table Of Contents
+
+##### Table of Contents  
+- [Introduction](#introduction)  
+  - [What is Git](#what-is-git)
+  - [What is GitHub and how is it different than Git?](#what-is-github-and-how-is-it-different-than-git)  
+  - [Installing Git](#installing-git)
+  - [Git Repos and Branches](#git-repos-and-branches)
+  - [GitHub forks](#gitHub-forks)
+- Recommended Git workflow for the Web Almanac](#recommended-git-workflow-for-the-web-almanac]
+
 ## Introduction
 
 This section will give some basic background to complete newbies to Git.
@@ -51,3 +62,7 @@ Creating a branch is very quick and is integral to how Git works. Do not feel li
 ### GitHub forks
 
 GitHub has 
+
+## Recommended Git workflow for the Web Almanac
+
+When working on the Web Almanac we recommend the following workflow:
