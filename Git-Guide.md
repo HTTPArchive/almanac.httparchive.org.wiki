@@ -196,12 +196,12 @@ After this your should visit your forked repo on GitHub and check you get a mess
 
 ### Creating a branch and doing some work
 
-Then to make any changes to the following:
+So, when you're ready to make your first changes, do the following:
 1. Resync your local copy to upstream as per above (unless you've just forked it, in which case you can skip this step)
-2. Checkout main - `git checkout main`
+2. Make sure you are in the main branch - `git checkout main`
 3. Branch `main` to a new branch with a meaningful branch name. For example to work on an issue to add new social media icons you'd run this command - `git checkout -b new-social-media-icons` (note the `-b` which means "create a new branch please").
-4. Make your changes.
-5. Test them - follow instructions in src/README.md to run the environment and you can use `pytest` and `npm run test` to run the automated tests.
+4. Make your changes using your favourite code editor (I recommend [Visual Studio Code](https://code.visualstudio.com/) myself).
+5. Test your changes - follow instructions in src/README.md to run the environment and you can use `pytest` and `npm run test` to run the automated tests.
 6. Add any new files you added in this change - e.g. `git add static/images/*.png`
 7. Commit your changes - `git commit -a` and add a message in your editor (usually `vi` which can take some getting used to!).
 8. Push your changes to GitHub - `git push`
@@ -210,7 +210,7 @@ Then to make any changes to the following:
 
 ### Keeping your branch up to date
 
-It is also recommended to merge any changes that have happened to the Web Almanac code to your branch periodically incase it affects your code, and best to do this just before opening a PR.
+It is also recommended to merge any changes that have happened to the Web Almanac code to your branch periodically in case it affects your code, and best to do this just before opening a PR.
 
 To merge changes from upstream main do the following:
 
@@ -221,12 +221,16 @@ To merge changes from upstream main do the following:
 
 ### Opening a Pull Request
 
-1. Merge in any changes locally (see above).
+Once you are finished making changes, you should 
+
+1. Merge in any changes that happened to the Web Almanac code since you branches (see above).
 2. Run all the automated tests if making code changes - `pytest` if changing Python code, `npm run test` if changing the templates.
-3. Push all your changes to GitHub.
+3. Make sure all your changes are pushed to GitHub.
 4. Open a pull request in GitHub.
-5. Look any of the test failures in the Pull Request Conversation tab when the test completes and change your code to correct them, commit and push again.
+5. Look at the automated tests in the Pull Request Conversation tab when the test completes and change your code to correct any failures, commit and push again.
 6. Assign pull request reviewers if there's anyone in particular you think would be good to review it. If not then someone will pick it up shortly.
+
+As mentioned above, you can make more changes to your branch and push them up to GitHub and the Pull Request will automatically be updated. There is no need to close the PR and reopen a new one.
 
 ### Actioning feedback from pull requests
 
