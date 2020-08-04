@@ -9,11 +9,20 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
   - [What is Git](#what-is-git)
   - [What is GitHub and how is it different than Git?](#what-is-github-and-how-is-it-different-than-git)  
   - [Installing Git](#installing-git)
-  - [Git Repos and Branches](#git-repos-and-branches)
+  - [Git Repos](#git-repos)
+  - [Git Branches](#git-branches)
   - [GitHub Forks](#github-forks)
   - [Cloning a Git Repo](#cloning-a-git-repo)
   - [Git Merge Conflicts](#git-merge-conflicts)
 - [Recommended Git workflow for the Web Almanac](#recommended-git-workflow-for-the-web-almanac)
+  - [Resyncing your main branch to upstream](#resyncing-your-main-branch-to-upstream)
+    - [Commands to force resync your main branch to upstream](#commands-to-force-resync-your-main-branch-to-upstream)
+  - [Creating a branch and doing some work](#creating-a-branch-and-doing-some-work)
+  - [Keeping your branch up to date](#keeping-your-branch-up-to-date)
+  - [Opening a Pull Request](#opening-a-pull-request)
+  - [Actioning feedback from pull requests](#actioning-feedback-from-pull-requests)
+- [Glossary of terms](#glossary-of-terms)
+
 
 ## Introduction to Git
 
@@ -173,7 +182,7 @@ So I prefer option 3 - it's the cleanest and ensures `main` is exactly the same 
 
 #### Commands to force resync your main branch to upstream
 
-You can use the following commands to reset your local fork to upsteam and then push those changes to GitHub:
+You can use the following commands to reset your local fork to upsteam and then push those changes to GitHub (*Note you should **ONLY** do this if you are happy to lose all changes to your `main` branch and completely reset it as if you'd just forked it*)
 ```
 git fetch upstream
 git checkout main
