@@ -39,7 +39,7 @@ Git is a *distributed version control system*. That mouthful basically means it'
 
 The original and primary copy of a code base (called a *repository* or *repo*) is hosted on a server (e.g. GitHub), people will be working on copies in their local machine, and people may have *forked* a copy of the repo to another one also hosted on the server - and then that forked copy may also be copied locally to your machine. Add in different branches in any of those copies and it can quickly become quite confusing.
 
-Git often involves working with the command line, which might be less familiar and a bit intimidating for those of you less technically minded. Graphical tools exist to try to replicate this functionality but it's helpful to have some familiarity with using Git on the command line and with a guide line this, hopefully that becomes less daunting a prospect!
+Git often involves working with the command line, which might be less familiar and a bit intimidating for those of you less technically minded. Graphical tools exist to try to replicate this functionality but it's helpful to have some familiarity with using Git on the command line and with a guide like this, hopefully that becomes less daunting a prospect!
 
 ### What is GitHub and how is it different than Git?
 
@@ -209,9 +209,9 @@ So, when you're ready to make your first changes, do the following:
 2. Make sure you are in the main branch - `git checkout main`
 3. Branch `main` to a new branch with a meaningful branch name. For example to work on an issue to add new social media icons you'd run this command - `git checkout -b new-social-media-icons` (note the `-b` which means "create a new branch please").
 4. Make your changes using your favourite code editor (I recommend [Visual Studio Code](https://code.visualstudio.com/) myself).
-5. Test your changes - follow instructions in src/README.md to run the environment and you can use `pytest` and `npm run test` to run the automated tests.
+5. If making code changes then test them - follow instructions in src/README.md to run the environment and you can use `pytest` and `npm run test` to run the automated tests.
 6. Add any new files you added in this change - e.g. `git add static/images/*.png`
-7. Commit your changes - `git commit -a` and add a message in your editor (usually `vi` which can take some getting used to!).
+7. Commit your changes - `git commit -a` and add a message in your editor - usually `vi` which can take some getting used to but basically type your message and then type `Esc w q` to enter command mode (`Esc`) save your file (`w` for write) and quit (`q`).
 8. Push your changes to GitHub - `git push`
 9. If you do any changes in GitHub (e.g. of other people are also working on this branch), then you will need to do a `git pull` to pull them down locally before you are able to push any more changes back up to GitHub.
 10. Repeat steps 4-9 as often as you want until you are happy to open a pull request to merge this back into the Web Almanac code base.
