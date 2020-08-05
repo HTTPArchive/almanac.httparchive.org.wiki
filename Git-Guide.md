@@ -31,7 +31,7 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
 
 ## Introduction to Git
 
-This section will give some basic background to complete newbies to Git. Feel free to skip to the next section](#recommended-git-workflow-for-the-web-almanac) if you understand the basics already.
+This section will give some basic background to complete newbies to Git. Feel free to skip to [the next section](#recommended-git-workflow-for-the-web-almanac) if you understand the basics already.
 
 ### What is Git?
 
