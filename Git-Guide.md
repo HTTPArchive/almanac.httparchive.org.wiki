@@ -211,7 +211,7 @@ So, when you're ready to make your first changes, do the following:
 4. Make your changes using your favourite code editor (I recommend [Visual Studio Code](https://code.visualstudio.com/) myself).
 5. If making code changes then test them - follow instructions in src/README.md to run the environment and you can use `pytest` and `npm run test` to run the automated tests.
 6. Add any new files you added in this change - e.g. `git add static/images/*.png`
-7. Commit your changes - `git commit -a` and add a message in your editor - usually `vi` which can take some getting used to but basically type your message and then type `Esc w q` to enter command mode (`Esc`) save your file (`w` for write) and quit (`q`).
+7. Commit your changes - `git commit -a` and add a message in your editor - usually `vi` which can take some getting used to but basically type your message and then type `Esc : w q !` to enter command mode (`Esc`), start a command (`:`) save your file (`w` for write) and quit (`q`) and overrode any errors (`!`). And btw if you want to cancel the commit at this stage, remove any message you added and type `Esc q !` to quit without saving any changes and Git will see you didn’t add a message and cancel the commit.
 8. Push your changes to GitHub - `git push`
 9. If you do any changes in GitHub (e.g. of other people are also working on this branch), then you will need to do a `git pull` to pull them down locally before you are able to push any more changes back up to GitHub.
 10. Repeat steps 4-9 as often as you want until you are happy to open a pull request to merge this back into the Web Almanac code base.
