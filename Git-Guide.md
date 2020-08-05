@@ -235,7 +235,8 @@ Once you are finished making changes, you should take the following steps to ope
 2. Run all the automated tests if making code changes - `pytest` if changing Python code, `npm run test` if changing the templates.
 3. Make sure all your changes are pushed to GitHub.
 4. Open a pull request in GitHub.
-5. Assign pull request reviewers if there's anyone in particular you think would be good to review it. If not then someone will pick it up shortly.
+5. If the pull request closes and issue then you can add "Close #123" or "Fixes #123" in the first comment and GitHub will automatically close issue #123 when the pull request is merged. If it doesn't fully close the issue, then you should instead say "Makes progress on #123" which will create a link on original issue but not close it.
+6. Assign pull request reviewers if there's anyone in particular you think would be good to review it. If not then someone will pick it up shortly.
 
 As mentioned above, you can make more changes to your branch and push them up to GitHub and the Pull Request will automatically be updated. There is no need to close the PR and reopen a new one.
 
