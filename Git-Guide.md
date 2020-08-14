@@ -81,7 +81,7 @@ Creating a branch is very quick and is integral to how Git works. Do not feel li
 
 Once your changes are ready to merge back to `main` you open a *pull request* (often shortened to PR), which creates a special type of GitHub issue which can be used to merge your changes into the `main` branch.
 
-A pull request is really a GitHub concept and at the end of the day is basically a fancy way of actioning a merge in Git. Bitbucket also used the term Pull Request, while GitLab uses Merge Request. It should also not be confused with `git pull`, which is a Git comment to pull down changes from the server (e.g. GitHub) into your local copy.
+A pull request is really a GitHub concept and at the end of the day is basically a fancy way of actioning a merge in Git. Bitbucket also used the term Pull Request, while GitLab uses Merge Request. It should also not be confused with `git pull`, which is a Git command to pull down changes from the server (e.g. GitHub) into your local copy.
 
 An example pull request on GitHub is shown below:
 ![Example Pull Request](https://user-images.githubusercontent.com/10931297/89284156-41e80180-d646-11ea-96b4-ac8c3634a479.png)
