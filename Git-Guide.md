@@ -92,7 +92,7 @@ In this pull request there are the following tabs:
 - Checks - this shows all the automated checks run on your code so we know it's good! These are setup in the main repo using GitHub Actions and the results are also shown at the bottom of the Conversation tab for open pull requests.
 - Files Changed - this is one of the most useful tabs and shows each line of code changes. Reviewers should look those this tab, and can click on individual lines to make [comments or code improvement suggestions](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request) which are added to the Conversation tab and the person who opened the pull request (called the pull request author) can then answer or address.
 
-You can tab people to review your pull request, assign it to someone to deal with (not used much as kind of repeated the author and reviewers), add labels...etc.
+You can tag people to review your pull request, assign it to someone to deal with (not used much as kind of repeat of the author and reviewers), add labels...etc.
 
 At the bottom of the Conversation tab you will see the following:
 
