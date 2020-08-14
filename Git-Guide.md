@@ -119,7 +119,7 @@ Another extra bit of hassle with a fork, is that you must keep it reasonably up 
 
 ### Cloning a Git Repo
 
-You normally *clone* a repo, which simply means taking a copy of it on your local PC. You can go this by clicking on green Code button on the repo's home page (which may be the original repo of a fork depending how you want to work):
+You normally *clone* a repo, which simply means taking a copy of it on your local PC. You can go this by clicking on green Code button on the repo's home page:
 
 ![Code button in GitHub](https://user-images.githubusercontent.com/10931297/89282546-9b026600-d643-11ea-8d70-aaf73207d3f6.png)
 
