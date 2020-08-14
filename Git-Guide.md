@@ -73,7 +73,7 @@ The Web Almanac repo is available on GitHub at: https://github.com/HTTPArchive/a
 
 A repo will usually contain a number of branches. These are copies of the code where you can work independently on a particular item. The name branch is used because, like a tree, these can diverge from each other - though unlike a tree they are usually merged back when the work is complete.
 
-There will be one main (or master) branch which everything should be merged back into when ready. Traditionally these have been called the `master` branch, but many projects are trying to use more inclusive language and have switched to using the name `main` or similar instead. The Web Almanac [moved to using `main` in June 2020](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) the at present the other HTTP Archive repos still use `master`.
+There will be one main (or master) branch which everything should be merged back into when ready. Traditionally these have been called the `master` branch, but many projects are trying to use more inclusive language and have switched to using the name `main` or similar instead. The Web Almanac [moved to using `main` in June 2020](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) though  at present the other HTTP Archive repos still use `master`.
 
 Creating a branch is very quick and is integral to how Git works. Do not feel like it's a big deal to create a branch (it's not!) and frequently creating small branches, and merging them back in is the best way to use Git. Creating one large branches or reusing branches for lots of different changes is not the best way of using Git and will lead to issues.
 
