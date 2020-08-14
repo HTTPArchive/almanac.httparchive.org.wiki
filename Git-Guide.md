@@ -102,7 +102,7 @@ This shows on this PR that all checks have passed and this is ready to merge. Cl
 
 You can also Close this pull request if you change your mind with the Close button at the bottom, or add a comment with the Comment button if you make a big change to it since opening that you want people following the pull request to be aware of.
 
-Please note you do **NOT** need to Close and Reopen the pull request (or even a new pull request) when you need to make changes based on review feedback - simply pushing changes to the branch will cause any open pull request from that branch to automatically be updated and checks to automatically be rerun. It is expected (and a good thing!) to change your code based on feedback and this is very much part of the flow of pull requests.
+Please note you do **NOT** need to Close and Reopen the pull request (or even open a new pull request) when you need to make changes based on review feedback - simply pushing changes to the branch will cause any open pull request from that branch to automatically be updated and checks to automatically be rerun. It is expected (and a good thing!) to change your code based on feedback and this is very much part of the workflow of pull requests.
 
 ### GitHub Forks
 
