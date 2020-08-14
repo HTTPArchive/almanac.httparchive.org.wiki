@@ -286,7 +286,7 @@ It should also be noted that not all suggestions may be valid! A reviewers can m
 
 After addressing feedback, please re-request a review or make a comment (e.g. "All feedback address. I think this is good to merge now."). Sometimes it's difficult to know if someone is still working on feedback and a pull request may be left unintentionally, getting out of date, because reviewers are not aware that it's good to merge.
 
-Only the Web Almanac maintainers (currently @rviscomi and @bazzadp) can merge pull requests, but **every contributor** can review pull requests, and merging becomes a lot easier (and so more likely!) if someone else has already had a look through the changes. Please, please, please help us review Pull Requests to help spread the load!
+Only the Web Almanac maintainers (currently @rviscomi and @bazzadp) can merge pull requests, but **every contributor** can review pull requests, and merging becomes a lot easier (and so more likely!) if someone else has already had a look through the changes. Please, please, please help us [review Pull Requests](#reviewing-pull-requests) to help spread the load!
 
 #### Draft pull requests
 
