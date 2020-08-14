@@ -72,11 +72,11 @@ The Web Almanac repo is available on GitHub at: https://github.com/HTTPArchive/a
 
 ### Git Branches
 
-A repo will usually contain a number of branches. These are copies of the code where you can work independently on a particular item. The name branch is used because, like a tree, these can diverge from each other - though unlike a tree they are usually merged back when the work is complete.
+A repo will usually contain a number of branches. These are copies of the code where you can work independently on a particular item. The name branch is used because, like a tree, these can diverge from each other - though, unlike a tree, they are usually merged back when the work is complete.
 
 There will be one main (or master) branch which everything should be merged back into when ready. Traditionally these have been called the `master` branch, but many projects are trying to use more inclusive language and have switched to using the name `main` or similar instead. The Web Almanac [moved to using `main` in June 2020](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) though  at present the other HTTP Archive repos still use `master`.
 
-Creating a branch is very quick and is integral to how Git works. Do not feel like it's a big deal to create a branch (it's not!) and frequently creating small branches, and merging them back in is the best way to use Git. Creating one large branches or reusing branches for lots of different changes is not the best way of using Git and will lead to issues.
+Creating a branch is very quick and is integral to how Git works. Git stores branches in an incredibly efficient way and doesn’t literally have a copy of the same code, but only differences basically. So do not feel like it's a big deal to create a branch (it's not!) and frequently creating small branches, and merging them back in is the best way to use Git. Creating one large branches or reusing branches for lots of different changes is not the best way of using Git and will lead to issues.
 
 ### GitHub Pull Requests
 
@@ -316,8 +316,8 @@ And finally, we strongly encourage positive GitHub reactions - particular for ne
 
 This is a list of terms to those less familiar with Git/GitHub:
 
-- **branch** - a copy of the code within a repo, where you may be working on code that is not ready to commit back to the main branch
-- **fetch** - a git command while downloads all changes from a remote repo (i.e. a server) to a local one
+- **branch** - a copy of the code within a repo, where you may be working on code that is not ready to commit back to the main branch. Note Git actually only stores differences so it’s not really a copy, but that’s just an efficiency in Git and you can consider it a copy to all intents and purposes.
+- **fetch** - a git command which downloads all changes from a remote repo (i.e. a server) to a local one
 - **fork** - a complete copy of a repo and all it's branches.
 - **LGTM** - Short hand for Looks Good To Me - typically used approving a pull request
 - **local** - a complete copy of a repo on your PC
@@ -326,7 +326,7 @@ This is a list of terms to those less familiar with Git/GitHub:
 - **merge** - to copy changes from one branch into another branch
 - **merge request** - what a pull request is also known by particularly in GitLab an alternative to GitHub
 - **origin** - the server version if the repo (the opposite of local)
-- **pull** - to fetch changes from a remote repo, and then merge them into this branch
+- **pull** - to fetch changes from a remote repo, and then merge them into this branch in one step
 - **pull request** - a way to merge changes back to the main branch. A pull request is a special issue type that allows the potential merge to be reviewed and commented on before it is merged.
 - **rebase** - to bring a branch up to date, as if it had been created from now, while maintaining the existing changes on top.
 - **repo/repository** - a git project which is basically a collection of files - which may exist in several branches.
