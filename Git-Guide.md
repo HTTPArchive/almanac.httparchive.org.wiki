@@ -11,6 +11,7 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
   - [Installing Git](#installing-git)
   - [Git Repos](#git-repos)
   - [Git Branches](#git-branches)
+  - [GitHub Pull Requests](#github-pull-requests)
   - [GitHub Forks](#github-forks)
   - [Cloning a Git Repo](#cloning-a-git-repo)
   - [Git Merge Conflicts](#git-merge-conflicts)
