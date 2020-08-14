@@ -248,7 +248,7 @@ When your pull request is reviewed, the first bit of feedback you're likely to s
 
 #### Merge conflict checks
 
-The first check that GitHub itself will do is check for any [merge conflicts](#git-merge-conflicts) and these must be resolved before the pull request can be merged. If you merge `main` to your code before submitting a pull request, then it's unlikely you'll get any of these (unless someone's got in real quick while you were opening it!) which is why it's recommended to do that, but other pull requests can be action while yours is being reviewed so can still happen. Also smaller pull request, touching few files also reduces the chance of this so where at all possible, break up changes into smaller batches.
+The first check that GitHub itself will do is check for any [merge conflicts](#git-merge-conflicts) and these must be resolved before the pull request can be merged. If you merge `main` to your code before submitting a pull request, then it's unlikely you'll get any of these (unless someone's got in real quick while you were opening it!) which is why it's recommended to do that, but other pull requests can be action while yours is being reviewed so can still happen. Smaller pull request, touching few files reduces the chance of this so where at all possible, break up changes into smaller batches.
 
 #### Linter checks
 
@@ -266,7 +266,7 @@ And then opening the `Lint Code Base` line will show the full details.
 
 ![Lint Action Results](https://user-images.githubusercontent.com/10931297/89307520-17f40680-d669-11ea-8297-70ac7b84d403.png)
 
-In this case the README.md file must begin with a heading and not launch straight into the text. Fix this issue, commit and push to resolve the issue.
+In this case the README.md file must begin with a heading and not launch straight into the text. Fix the problem, commit and push to resolve the issue.
 
 Some of the linting suggestions may come across as pedantic but they are important as they ensure a sense of consistency across our code base and reduce the chance of errors or misunderstandings.
 
@@ -276,17 +276,17 @@ If you have any problems understanding exactly what is wrong then reach out in t
 
 After the automated tests have passed the code will be reviewed manually by another contributor. They can ask questions, or make suggestions to change the code.
 
-Look upon a good review as an opportunity to learn and improve your code. Feedback can be tough to hear after you've worked hard on code, but stay aware that it is meant with the best possible intention to provide feedback to you for future commits, and to keep our codebase to a high standard. It is not a personal sleight upon you or your code, and if you are getting annoyed with feedback I suggest you take a break and step away and read it again later, in a fresh light. Of course if if you feel that a reviewer is acting inappropriately then please raise it - we have a [code of conduct](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/CODE_OF_CONDUCT.md) and want all contributors to feel welcome. Feel free to also reach out to [the project leads](https://almanac.httparchive.org/en/2020/contributors?teams=leads) if you would like to discuss something privately.
+Look upon a good review as an opportunity to learn and improve your code. Feedback can be tough to hear after you've worked hard on code, but stay aware that it is meant with the best possible intention to provide feedback to you for this and future commits, and to keep our codebase to a high standard. It is not a personal sleight upon you or your code, and if you are getting annoyed with feedback I suggest you take a break and step away and read it again later, in a fresh light. Of course if if you feel that a reviewer is acting inappropriately then please raise it - we have a [code of conduct](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/CODE_OF_CONDUCT.md) and want all contributors to feel welcome. Feel free to also reach out to [the project leads](https://almanac.httparchive.org/en/2020/contributors?teams=leads) if you would like to discuss something privately.
 
-When a reviewer makes a code suggestion you can accept it right in GitHub and it will automatically update your branch. Make sure you do a `git pull` next time you are working locally on your code to pull down these changes. It's quite slow to accept a lot of changes this way, so if there are a lot of changes then sometimes better to change locally, push one commit with the fixes, and then mark each of the suggestions as resolved.
+When a reviewer makes a code suggestion you can accept it right in GitHub and it will automatically update your branch. As this happens in GitHub directly, just make sure you do a `git pull` next time you are working locally on your code to pull down these changes. It's quite slow to accept a lot of changes this way, so if there are a lot of changes then sometimes better to change locally, push one commit with the fixes, and then mark each of the suggestions as resolved.
 
 Reviewers may also make small, seemingly pedantic changes - usually they will include the word "nit", to indicate this is a "nitpick" in these. Like the linting, they can seem needless, but they help maintain our code quality.
 
-It should also be noted that not all suggestions may be valid! A reviewers can make a mistake just as easily as the pull request author (more easily in some ways as they often will be reviewing based on reading the code rather than testing it. Feel free to push back on suggestions when you disagree with them. However, it is best to get consensus between reviewer and pull request author where at all possible.
+It should also be noted that not all suggestions may be valid! A reviewers can make a mistake just as easily as the pull request author (more easily in some ways as they often will be reviewing based on reading the code rather than testing it. Feel free to push back on suggestions when you disagree with them. However, it is best to get consensus between reviewer and pull request author where at all possible so explain why you don’t think you should make the change being suggested.
 
 After addressing feedback, please re-request a review or make a comment (e.g. "All feedback address. I think this is good to merge now."). Sometimes it's difficult to know if someone is still working on feedback and a pull request may be left unintentionally, getting out of date, because reviewers are not aware that it's good to merge.
 
-Only the Web Almanac maintainers (currently @rviscomi and @bazzadp) can merge pull requests, but **every contributor** can review pull requests, and merging becomes a lot more likely if someone has already had a look through the code.
+Only the Web Almanac maintainers (currently @rviscomi and @bazzadp) can merge pull requests, but **every contributor** can review pull requests, and merging becomes a lot easier (and so more likely!) if someone else has already had a look through the changes. Please, please, please help us review Pull Requests to help spread the load!
 
 #### Draft pull requests
 
