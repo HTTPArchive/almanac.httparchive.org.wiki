@@ -127,17 +127,17 @@ This offers a number of options:
 - "Clone with SSH" is the recommended way but is [a little more complicated to set up](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh), but allows you to interact with GitHub without entering your GitHub password each time, and is basically mandatory if using [2FA for your GitHub account](https://docs.github.com/en/github/authenticating-to-github/securing-your-account-with-two-factor-authentication-2fa).
 - "Clone with HTTPS" works but requires you to enter your password each time so gets a little tiresome.
 
-One you copy the SSH or HTTPS URL on the command line simply go to the command line on your PC, into a directory you want to create the copy in and type the following (assuming SSH):
+Once you copy the SSH or HTTPS URL on the command line simply go to the command line on your PC, into a directory you want to create the copy in and type the following (assuming SSH):
 
 ```
 git clone git@github.com:HTTPArchive/almanac.httparchive.org.git
 ```
 
-*Note: this example uses the original repo location, and not the fork location - you should change the git address to the forked version when working from a fork.*
+You can clone a local copy of the original repo, if you plan to (and have access to’g work on branches of that, or you can clone a fork of the original repo. The above example command clones the original repo location, and not the fork location - you should change the git address to the forked version when working from a fork.
 
 And you'll see the repo being downloaded locally. You can then edit any of the files, or add new files, or even delete files to your hearts content. Any changes you make will only be on your PC and then you *push* changes back up to GitHub. We'll cover that later.
 
-Just like with a fork, you need to keep it up to date with both the original, upstream repo, and the GitHub version. We'll explain how to do all that below.
+Just like with a fork, you need to keep any local up to date with both the original, upstream repo, and the GitHub version. We'll explain how to do all that below.
 
 ### Git Merge Conflicts
 
