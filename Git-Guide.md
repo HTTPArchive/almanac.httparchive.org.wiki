@@ -137,7 +137,7 @@ You can clone a local copy of the original repo, if you plan to (and have access
 
 And you'll see the repo being downloaded locally. You can then edit any of the files, or add new files, or even delete files to your hearts content. Any changes you make will only be on your PC and then you *push* changes back up to GitHub. We'll cover that later.
 
-Just like with a fork, you need to keep any local up to date with both the original, upstream repo, and the GitHub version. We'll explain how to do all that below.
+Just like with a fork, you need to keep any local up to date with both the original, upstream repo, and the GitHub version. This is done by using the `git pull`, `git merge` and `git rebase` commands. We'll explain how to do all that below.
 
 ### Git Merge Conflicts
 
