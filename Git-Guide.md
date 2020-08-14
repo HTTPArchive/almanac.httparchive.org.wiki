@@ -141,9 +141,9 @@ Just like with a fork, you need to keep any local up to date with both the origi
 
 ### Git Merge Conflicts
 
-When keeping all the different copies in sync you will inevitably run into the dreaded "merge conflict" - a rite of passage every developer must go throw. This happens were you've changed some code, but so has someone else, and their changes has been merged into `main`, so when you attempt to merge them (either by syncing `main` back to your branch, or by attempting to open a pull request) Git will give up and say "I dunno what to do here - you deal with it!".
+When keeping all the different copies in sync you will inevitably run into the dreaded "merge conflict" - a rite of passage every developer must go through. This happens were you've changed some code, but so has someone else, and their changes has been merged into `main`, so when you attempt to merge (either by syncing `main` back to your branch to update your branch with and new changes since branching, or by attempting to open a pull request) Git will give up and say "I dunno what to do here - you deal with it!".
 
-In actually fact, dealing with merge conflicts is actually very simple. When you open the file you're see something like this:
+In actually fact, dealing with merge conflicts is actually very simple. When you open the file you'll see something like this:
 
 ```
 If you have questions, please
@@ -154,35 +154,35 @@ ask your question in Slack
 >>>>>>> branch-a
 ```
 
-In this case someone changed the line to "open an issue" and merged that to `main` (aka HEAD) and you've changed it to "ask your question in Slack". You simply need to decide what line you want and then delete all the other lines (including the ones starting `<<<<`, `====` and `>>>>`. Then add the "resolved" file to your branch.
+In this case someone changed the line to "open an issue" and merged that to `main` (aka HEAD) and you've also changed it to "ask your question in Slack". Git is warning you that it has been changed since branching but you also changed it. You simply need to decide what line you want and then delete all the other lines (including the ones starting `<<<<`, `====` and `>>>>`. Then add the "resolved" file to your branch.
 
 You can even do it [directly on GitHub](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github).
 
-Merge conflicts get a bad name and people think they are scary to deal with but Git actually makes it fairly easy. It will only complain if the exact same line has changed but two people working on different parts of the same file won't see any merge conflicts.
+Merge conflicts get a bad name and people think they are scary to deal with but Git actually makes it fairly easy. It will also only complain if the exact same line has changed — two people working on different parts of the same file usually won't see any merge conflicts.
 
 Of course if you're both working on lots of the same code, across lots of files they can be a real pain to deal with - this is one of the main reasons to resync your branch back to the original `main` branch frequently, and also to work on small PRs rather than big unwieldy ones!
 
 ## Recommended way to use Git for the Web Almanac
 
-When working on the Web Almanac we recommend forking the Web Almanac repo to your copy and working on that. Web Almanac contributors do have access to create branches in the original repo, and that can be useful if you want to work on a branch with another contributor, or if you become one of the core contributors that works on the code a lot, but in general working on a fork is the way you contribute to most GitHub projects so it's good practice to use this.
+When working on the Web Almanac we recommend forking the Web Almanac repo to your copy and working on that. Web Almanac contributors do have access to create branches in the original repo, and that can be useful if you want to work on a branch with another contributor, or if you become one of the core contributors that works on the code a lot, but in general working on a fork is the way you contribute to most GitHub projects so it's good practice to use this even for the Web Almanac when you don’t need to.
 
 To create your own Fork do the following:
 1. Click the Fork button in GitHub and wait for it to complete.
 2. Clone your fork locally - for me (bazzadp) that means running this command on your PC: `git clone git@github.com:bazzadp/almanac.httparchive.org.git`
 3. Add a link to upstream - `git remote add upstream git@github.com:HTTPArchive/almanac.httparchive.org.git`
 
-It is also **strongly** recommended **not** to work on the `main` branch of your forked repo. When creating a new branch you will usually branch from `main`, so once your `main` has extra changes in it, it is no longer possible (or at least easy!) to create a clean branch.
+It is also **strongly** recommended **not** to work on the `main` branch of your forked repo. When creating a new branch you will usually branch from `main`, so once your `main` has extra changes in it, it is no longer possible (or at least easy!) to create a clean branch for other work.
 
-If you are only working on once thing at once, then using `main` in your fork may seem the quickest and easiest thing to do, but you'd be surprised how often you may want to pause that work for a bit and work on something else instead - and that's one of the advantages of using Git. For example if you are waiting on a pull request to be reviewed, you may want to work on another feature in the meantime on a fresh branch, which is completely independent of your other work. Or perhaps someone discovers an urgent, and easily fixed, bug in the code that you can quickly fix, before coming back to the current work.
+If you are only working on one thing at once, then using `main` in your fork may seem the quickest and easiest thing to do, but you'd be surprised how often you may want to pause that work for a bit and work on something else instead - and that's one of the advantages of using Git. For example if you are waiting on a pull request to be reviewed, you may want to work on another feature in the meantime on a fresh branch, which is completely independent of your other work. Or perhaps someone discovers an urgent, and easily fixed, bug in the code that you can quickly fix, before coming back to the current work.
 
-Working on a separate branch to `main` allows `main` to be kept in sync with upstream `main`, which allows new branches to be created more easily. It also allows more easily for you to merge `main` into your branch periodically. It also keeps your history of changes without a long history on each future pull request. Finally, it also also you to completely reset your `main` back to the same as upstream if you get it completely messed up, without losing any history in other branches.
+Working on a separate branch to `main` allows `main` to be kept in sync with upstream `main`, which allows new branches to be created more easily. It also allows more easily for you to merge uostream `main` into your branch periodically. It also keeps your history of changes without a long history on each future pull request. Finally, it also also you to completely reset your `main` back to the same as upstream if you get it completely messed up, without losing any history in other branches.
 
 ### Resyncing your main branch to upstream
 
 As discussed above it is recommended to use the `main` branch in your fork **only** to sync up with the `main` branch in the original Web Almanac repo. To do that you can do one of several things:
 1. You can merge upstream `main` into your `main` branch - however if you have any changes, the this will add a commit message for each upstream change into your `main`. This means the next time you branch and open a pull request you'll see a long history of old commits, which is a bit noisy and annoying when they were nothing to do with your old pull request. Of course you shouldn't have any changes on `main` (because you're not using this as advised above aren't you?) so this shouldn't be an issue, but you never know...
-2. You can `rebase` your `main` branch to be based on upstream `main`. This is a special Git command that basically makes it look like you just forked your `main` off of upstream `main` and then applies any change on top of that, so should lead to less risk of old commit messages, but it will still add commits for any changes you added. And again, you shouldn't have any changes on main so this shouldn't be an issue, but you never know...
-3. You can blast away your `main` and basically reset it back to upstream `main`. This sounds extreme but is actually my preferred option to ensure `main` is super clean and reset back to the same as upstream `main`. Not this will (intentionally!) blast away any changes from your `main` and you will lose them completely but, again, there shouldn't be any changes here if following above advice.
+2. You can `rebase` your `main` branch to be based on upstream `main`. This is a special Git command that basically makes it look like you just forked your `main` off of upstream `main` and then applies any changes you have made in your repo on top of that, so should lead to less risk of old commit messages, but it will still add commits for any changes you added. And again, you shouldn't have any changes on main so this shouldn't be an issue, but you never know...
+3. You can blast away your `main` and basically reset it back to upstream `main`. This sounds extreme but is actually my preferred option to ensure `main` is super clean and reset back to the same as upstream `main`. Note this will (intentionally!) blast away any changes from your `main` and you will lose them completely but, again, there shouldn't be any changes here if following above advice.
 
 So I prefer option 3 - it's the cleanest and ensures `main` is exactly the same as upstream, and that there will be no long history of commit messages in your next branch and pull request.
 
@@ -190,7 +190,7 @@ So I prefer option 3 - it's the cleanest and ensures `main` is exactly the same 
 
 You can use the below commands to reset your local fork to upsteam and then push those changes to GitHub.
 
-***Note you should ONLY do this if you are happy to lose all changes to your `main` branch and completely reset it as if you'd just forked it. If you have changes in flight on the `main` branch then you will need to either wait until they have been merged, or move them to a new branch and reverse them out before you can do a clean reset.***
+***Note you should ONLY do this if you are happy to lose all changes to your `main` branch and completely reset it as if you'd just forked it. If you have changes in flight on the `main` branch then you will need to either wait until they have been merged, or move them to a new branch before you can do a clean reset of `main`.***
 
 ```
 git fetch upstream
@@ -211,22 +211,22 @@ So, when you're ready to make your first changes, do the following:
 3. Branch `main` to a new branch with a meaningful branch name. For example to work on an issue to add new social media icons you'd run this command - `git checkout -b new-social-media-icons` (note the `-b` which means "create a new branch please").
 4. Make your changes using your favourite code editor (I recommend [Visual Studio Code](https://code.visualstudio.com/) myself).
 5. If making code changes then test them - follow instructions in src/README.md to run the environment and you can use `pytest` and `npm run test` to run the automated tests.
-6. Add any new files you added in this change - e.g. `git add static/images/*.png`
-7. Commit your changes - `git commit -a` and add a message in your editor - usually `vi` which can take some getting used to but basically type your message and then type `Esc : w q !` to enter command mode (`Esc`), start a command (`:`) save your file (`w` for write) and quit (`q`) and overrode any errors (`!`). And btw if you want to cancel the commit at this stage, remove any message you added and type `Esc q !` to quit without saving any changes and Git will see you didn’t add a message and cancel the commit.
-8. Push your changes to GitHub - `git push`
-9. If you do any changes in GitHub (e.g. of other people are also working on this branch), then you will need to do a `git pull` to pull them down locally before you are able to push any more changes back up to GitHub.
+6. Add any new files you added in this change that you want tracked in git - e.g. `git add static/images/*.png`. You also need to do this to re-add merge conflict files that you have resolved. You typically do not need to add other files that are already in the repo that you have changed, as Git will track those already.
+7. Commit your changes - `git commit -a`. This means “save all changes to Git (for tracked files)”. If you only want to commit some files, then `git add` just the files you want and then use `git commit` without the `-a` option. When you commit you need to add a message. Git will automatically open your default Git editor - usually `vi` which can take some getting used to but basically type your message and then type `Esc : w q !` to enter command mode (`Esc`), start a command (`:`) save your file (`w` for write) and quit (`q`) and force override any errors on Dave (`!`). And btw if you want to cancel the commit at this stage, remove any message you added and type `Esc q !` to quit without saving any changes and Git will see you didn’t add a message and cancel the commit.
+8. Push your commutes changes to GitHub - `git push`
+9. If you have any changes in GitHub (e.g. of other people are also working on this branch), then you will need to do a `git pull` to pull them down locally before you are able to push any more changes back up to GitHub.
 10. Repeat steps 4-9 as often as you want until you are happy to open a pull request to merge this back into the Web Almanac code base.
 
 #### Keeping your branch up to date
 
-It is also recommended to merge any changes that have happened to the Web Almanac code to your branch periodically in case it affects your code, and best to do this just before opening a PR.
+It is also recommended to merge any changes that have happened to the Web Almanac code to your branch periodically in case it affects your code, and particularly important to do this just before opening a PR.
 
 To merge changes from upstream main do the following:
 
 1. Commit any changes in the branch you are working on.
-2. Fetch and Merge the changes from upstream main directly into your branch - `git pull upstream main`
+2. Pull the changes from upstream main directly into your branch - `git pull upstream main`
 3. Commit the merge - `git commit -a`
-4. Push up to GitHub - `git push`
+4. Push all your changes up to GitHub - `git push`
 
 ### Opening a Pull Request
 
