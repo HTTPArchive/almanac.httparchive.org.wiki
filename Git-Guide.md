@@ -219,14 +219,15 @@ So, when you're ready to make your first changes, do the following:
 
 #### Keeping your branch up to date
 
-It is also recommended to merge any changes that have happened to the Web Almanac code to your branch periodically in case it affects your code, and particularly important to do this just before opening a PR.
+It is also recommended to merge any changes that have happened to the Web Almanac code (in its `main` branch) into your branch periodically in case it affects your code, and particularly important to do this just before opening a PR.
 
 To merge changes from upstream main do the following:
 
 1. Commit any changes in the branch you are working on.
-2. Pull the changes from upstream main directly into your branch - `git pull upstream main`
-3. Commit the merge - `git commit -a`
-4. Push all your changes up to GitHub - `git push`
+2. Update you local copy of `upstream` - `git fetch upstream main`
+3. Merge the changes from upstream main into your branch - `git merge upstream/main main`
+4. Commit the merge - `git commit -a`
+5. Push all your changes up to GitHub - `git push`
 
 ### Opening a Pull Request
 
