@@ -1,6 +1,6 @@
 # Using Git when contributing to the Web Almanac
 
-Many of the contributors may not be familiar with Git and it can be a confusing world for those new to it with perlexing terms like *clone*, *fork*, *branch*, *merge conflicts* and *rebase*. This guide aims to provide some information to those of you new to git about the best way we think of working with it it is and also serve as a quick reference to some of the git terms, or commands to use.
+Many of the contributors may not be familiar with Git and it can be a confusing world for those new to it with perplexing terms like *clone*, *fork*, *branch*, *merge conflicts* and *rebase*. This guide aims to provide some information to those of you new to git about the best way we think of working with it it is and also serve as a quick reference to some of the git terms, or commands to use.
 
 ## Table Of Contents
 
