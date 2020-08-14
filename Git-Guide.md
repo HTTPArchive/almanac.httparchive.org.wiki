@@ -224,8 +224,8 @@ It is also recommended to merge any changes that have happened to the Web Almana
 To merge changes from upstream main do the following:
 
 1. Commit any changes in the branch you are working on.
-2. Update you local copy of `upstream` - `git fetch upstream main`
-3. Merge the changes from upstream main into your branch - `git merge upstream/main main`
+2. Update you local copy of `upstream` - `git fetch upstream`
+3. Merge the changes from upstream main into your branch - `git merge upstream/main`
 4. Commit the merge - `git commit -a`
 5. Push all your changes up to GitHub - `git push`
 
