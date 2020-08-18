@@ -169,7 +169,7 @@ When working on the Web Almanac we recommend forking the Web Almanac repo to you
 To create your own Fork do the following:
 1. Click the Fork button in GitHub and wait for it to complete.
 2. Clone your fork locally - for me (bazzadp) that means running this command on your PC: `git clone git@github.com:bazzadp/almanac.httparchive.org.git`
-3. Add a link to upstream - `git remote add upstream git@github.com:HTTPArchive/almanac.httparchive.org.git`
+3. Add a link to upstream - `git remote add upstream git@github.com:HTTPArchive/almanac.httparchive.org.git` (change this to the HTTPS URL if not using SSH)
 
 It is also **strongly** recommended **not** to work on the `main` branch of your forked repo. When creating a new branch you will usually branch from `main`, so once your `main` has extra changes in it, it is no longer possible (or at least easy!) to create a clean branch for other work.
 
