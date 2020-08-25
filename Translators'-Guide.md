@@ -20,7 +20,7 @@ Leave a comment in the [Call for Translators](https://github.com/HTTPArchive/alm
 
 We welcome all translation submissions.
 
-All translation related work is marked with the [Translation](https://github.com/HTTPArchive/almanac.httparchive.org/labels/Translation) label so check if an issue already exists for any language you want to help with.
+All translation related work is marked with the [Translation](https://github.com/HTTPArchive/almanac.httparchive.org/labels/Translation) label so check if an issue already exists for any language you want to help with. We also track the language issues and status in the [2019 Translation Progress](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2019-Translation) and [2020 Translation Progress](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2019-Translation) wiki pages.
 
 Below are the guidelines we are following for Translations. Note certain languages may have specific guidelines on top of these, which will be detailed in that language's issue.
 * Open an issue for language translations and track the translations progress in that (example issue: #539). Assign other translators who are part of the team and "claim" a chapter to translate by putting your name against it.
