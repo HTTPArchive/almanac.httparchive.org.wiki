@@ -133,17 +133,17 @@ Once you copy the SSH or HTTPS URL on the command line simply go to the command 
 git clone git@github.com:HTTPArchive/almanac.httparchive.org.git
 ```
 
-You can clone a local copy of the original repo, if you plan to (and have access to’g work on branches of that, or you can clone a fork of the original repo. The above example command clones the original repo location, and not the fork location - you should change the git address to the forked version when working from a fork.
+You can clone a local copy of the original repo, if you plan to (and have access to work on branches of that, or you can clone a fork of the original repo. The above example command clones the original repo location, and not the fork location - you should change the git address to the forked version when working from a fork.
 
-And you'll see the repo being downloaded locally. You can then edit any of the files, or add new files, or even delete files to your hearts content. Any changes you make will only be on your PC and then you *push* changes back up to GitHub. We'll cover that later.
+After running this command you'll see the repo being downloaded locally. You can then branch, edit any of the files, or add new files, or even delete files to your hearts content. Any changes you make will only be on your PC and then you *push* changes back up to GitHub. We'll cover that later.
 
 Just like with a fork, you need to keep any local up to date with both the original, upstream repo, and the GitHub version. This is done by using the `git pull`, `git merge` and `git rebase` commands. We'll explain how to do all that below.
 
 ### Git Merge Conflicts
 
-When keeping all the different copies in sync you will inevitably run into the dreaded "merge conflict" - a rite of passage every developer must go through. This happens were you've changed some code, but so has someone else, and their changes has been merged into `main`, so when you attempt to merge (either by syncing `main` back to your branch to update your branch with and new changes since branching, or by attempting to open a pull request) Git will give up and say "I dunno what to do here - you deal with it!".
+When keeping all the different copies in sync you will inevitably run into the dreaded "merge conflict" - a rite of passage every developer must go through. This happens were you've changed some code, but so has someone else, and their changes has been merged into `main`, so when you attempt to merge (either by syncing `main` back **to** your branch to update your branch with any new changes since branching, or by attempting to open a pull request **from** your branch) Git will give up and say "I dunno what to do here - you deal with it!".
 
-In actually fact, dealing with merge conflicts is actually very simple. When you open the file you'll see something like this:
+In actually fact, dealing with merge conflicts is actually very simple. When you open the conflicted file you'll see something like this:
 
 ```
 If you have questions, please
@@ -154,11 +154,11 @@ ask your question in Slack
 >>>>>>> branch-a
 ```
 
-In this case someone changed the line to "open an issue" and merged that to `main` (aka HEAD) and you've also changed it to "ask your question in Slack". Git is warning you that it has been changed since branching but you also changed it. You simply need to decide what line you want and then delete all the other lines (including the ones starting `<<<<`, `====` and `>>>>`. Then add the "resolved" file to your branch.
+In this case someone changed the line to "open an issue" and merged that to `main` (aka HEAD) and you've also changed it to "ask your question in Slack". Git is warning you that it has been changed since branching but you also changed it. You simply need to decide what line you want and then delete all the other lines (including the ones starting `<<<<`, `====` and `>>>>`. Then `git add` the "resolved" file to your branch.
 
 You can even do it [directly on GitHub](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github).
 
-Merge conflicts get a bad name and people think they are scary to deal with but Git actually makes it fairly easy. It will also only complain if the exact same line has changed — two people working on different parts of the same file usually won't see any merge conflicts.
+Merge conflicts get a bad name and people think they are scary to deal with but Git actually makes it fairly easy. It will also usually only complain if the exact same line has changed — two people working on different parts of the same file usually won't see any merge conflicts.
 
 Of course if you're both working on lots of the same code, across lots of files they can be a real pain to deal with - this is one of the main reasons to resync your branch back to the original `main` branch frequently, and also to work on small PRs rather than big unwieldy ones!
 
