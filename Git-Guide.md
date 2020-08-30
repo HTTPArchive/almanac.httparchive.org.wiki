@@ -1,6 +1,6 @@
 # Using Git when contributing to the Web Almanac
 
-Many of the contributors may not be familiar with Git and it can be a confusing world for those new to it with perplexing terms like *clone*, *fork*, *branch*, *merge conflicts* and *rebase*. This guide aims to provide some information to those of you new to git about the best way we think of working with it it is and also serve as a quick reference to some of the git terms, or commands to use.
+Many of the contributors may not be familiar with Git and it can be a confusing world for those new to it with perplexing terms like *clone*, *fork*, *branch*, *merge conflicts* and *rebase*. This guide aims to provide some information to those of you new to Git about the best way we think of working with it it is and also serve as a quick reference to some of the Git terms, or commands to use.
 
 ## Table Of Contents
 
@@ -32,23 +32,23 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
 
 ## Introduction to Git
 
-This section will give some basic background to complete newbies to Git. Feel free to skip to [the next section](#recommended-git-workflow-for-the-web-almanac) if you understand the basics already.
+This section will give some basic background to complete newbies to Git. Feel free to skip to the next section where [we talk about how we use it on the Web Almanac](#recommended-git-workflow-for-the-web-almanac) if you understand the basics already.
 
 ### What is Git?
 
-Git is a *distributed version control system*. That mouthful basically means it's a way of keeping track of changes to our source code - especially when many, many people are changing various parts of it. The *distributed* part of it is what makes git so interesting (and so complicated!) - there can be many copies of our code, and that can cause fun and games when trying to keep it in sync!
+Git is a *distributed version control system*. That mouthful basically means it's a way of keeping track of changes to our source code and other content - especially when many, many people are changing various parts of it. The *distributed* part of it is what makes Hit so interesting (and so complicated!) - there can be many copies of our code, and that can cause fun and games when trying to keep it in sync!
 
 The original and primary copy of a code base (called a *repository* or *repo*) is hosted on a server (e.g. GitHub), people will be working on copies in their local machine, and people may have *forked* a copy of the repo to another one also hosted on the server - and then that forked copy may also be copied locally to your machine. Add in different branches in any of those copies and it can quickly become quite confusing.
 
-Git often involves working with the command line, which might be less familiar and a bit intimidating for those of you less technically minded. Graphical tools exist to try to replicate this functionality but it's helpful to have some familiarity with using Git on the command line and with a guide like this, hopefully that becomes less daunting a prospect!
+Git often involves working with the command line, which might be less familiar and a bit intimidating for those of you less technically minded. Graphical front end tools exist to try to replicate this command line functionality but it's helpful to have some familiarity with using Git on the command line and with a guide like this, hopefully that becomes less daunting a prospect!
 
 ### What is GitHub and how is it different than Git?
 
 GitHub is not Git, but it is one of the most commonly used instances of Git and adds various features on top of the core versioning of code that Git handles. The main thing GitHub gives you is a Git server to store your code, and a nice web front end to manage it all through. Using the web front end you can view (and even change!) code, raise issues, open and review pull requests, use GitHub Actions to automate things (e.g. test code) and even host wiki pages like this one.
 
-In this Wiki I've tried to differentiate between Git concepts and commands and those specific to GitHub. Other instances of Git that you might be familiar with, or use in work, include GitLab and BitBucket. They have many of the same features as GitHub.
+In this Wiki I've tried to differentiate between Git concepts and commands and those specific to GitHub. Other instances of Git that you might be familiar with, or use in work or other projects, include GitLab and BitBucket. They have many of the same features as GitHub.
 
-GitHub also have a graphical tool called [GitHub Desktop](https://desktop.github.com/) for working on on Git locally.
+GitHub also have a graphical front end tool called [GitHub Desktop](https://desktop.github.com/) for working on on Git locally and syncing it back to GitHub. At the moment that is not covered in this guide (though we would love to add it if any user of it feels like writing it up!).
 
 The Web Almanac makes extensive use of GitHub to help us manage the project and allow all the many disparate contributors to collaborate easily.
 
@@ -66,7 +66,7 @@ If not, then for Windows I recommend installing and using [Git Bash](https://git
 
 ### Git Repos
 
-A Git *Repository* or *Repo* is a collecting on all the code that makes up a project. Well that's not strictly true as a project may also depend on other programs and libraries, but typically they are not stored in the project repo - only the code specific to this project is stored in the repo along with config files that are used to install any necessary libraries to run the code and instead installed (e.g. using a command like `npm install` for node modules).
+A Git *Repository* or *Repo* is a collection on all the code that makes up a project. Well that's not strictly true as a project may also depend on other programs and libraries, but typically they are not stored in the project repo - only the code specific to this project is stored in the repo along with config files that are used to install any necessary libraries to run the code and instead installed (e.g. using a command like `npm install` for node modules).
 
 The Web Almanac repo is available on GitHub at: https://github.com/HTTPArchive/almanac.httparchive.org However, some of the analyst may also be working on one of the other HTTP Archive repos for example to implement [custom metrics](https://github.com/HTTPArchive/legacy.httparchive.org/tree/master/custom_metrics) to gather extra information during the crawl that we will use for analysis.
 
@@ -76,13 +76,13 @@ A repo will usually contain a number of branches. These are copies of the code w
 
 There will be one main (or master) branch which everything should be merged back into when ready. Traditionally these have been called the `master` branch, but many projects are trying to use more inclusive language and have switched to using the name `main` or similar instead. The Web Almanac [moved to using `main` in June 2020](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) though  at present the other HTTP Archive repos still use `master`.
 
-Creating a branch is very quick and is integral to how Git works. Git stores branches in an incredibly efficient way and doesn’t literally have a copy of the same code, but only differences basically. So do not feel like it's a big deal to create a branch (it's not!) and frequently creating small branches, and merging them back in is the best way to use Git. Creating one large branches or reusing branches for lots of different changes is not the best way of using Git and will lead to issues.
+Creating a branch is very quick and is integral to how Git works. Git stores branches in an incredibly efficient way and doesn’t literally have a copy of the same code, but only differences basically. So do not feel like it's a big deal to create a branch (it's not!) and frequently creating small branches, and merging them back in to the main branch when ready is the best way to use Git. Creating large branches or reusing branches for lots of different changes is not the best way of using Git and will lead to issues.
 
 ### GitHub Pull Requests
 
 Once your changes are ready to merge back to `main` you open a *pull request* (often shortened to PR), which creates a special type of GitHub issue which can be used to merge your changes into the `main` branch.
 
-A pull request is really a GitHub concept and at the end of the day is basically a fancy way of actioning a merge in Git. Bitbucket also used the term Pull Request, while GitLab uses Merge Request. It should also not be confused with `git pull`, which is a Git command to pull down changes from the server (e.g. GitHub) into your local copy.
+A pull request is really a GitHub concept and at the end of the day is basically a fancy way of actioning a merge in Git. Bitbucket also use the term Pull Request, while GitLab uses Merge Request. It should also not be confused with `git pull`, which is a Git command to pull down changes from the server (e.g. GitHub) into your local copy.
 
 An example pull request on GitHub is shown below:
 ![Example Pull Request](https://user-images.githubusercontent.com/10931297/89284156-41e80180-d646-11ea-96b4-ac8c3634a479.png)
