@@ -107,9 +107,9 @@ Please note you do **NOT** need to Close and Reopen the pull request (or even op
 
 ### GitHub Forks
 
-As well as branches, GitHub has the concept of *forks*, which basically means taking a complete copy of the repo (and all its branches) into your own GitHub account. You can then create a branch in that fork, and then open a pull request to from your branch on your fork, all the way back to the the original repo (called the *upstream* repo). It may sound like an Inception level of abstraction and confusion but it actually works quite well once you get your head around it.
+As well as branches, GitHub has the concept of *forks*, which basically means taking a complete copy of the repo (and all its branches at that time) into your own GitHub account. You can then create a branch in that fork, and then open a pull request to to merge code from your branch on your fork, all the way back to the the original repo (called the *upstream* repo). It may sound like an Inception level of abstraction and confusion but it actually works quite well once you get your head around it.
 
-*Note there is some confusion as to the name "fork" as traditionally that [term was used when you wanted to take a project in a different direction than the original developers](https://drewdevault.com/2019/05/24/What-is-a-fork.html) - so you forked the code and never merged back again. In GitHub a fork is used to make changes outside of the original repo but usually with the intention of merging them back into the original repo once complete.*
+*Note there is some confusion as to the name *fork* as traditionally that [term was used when you wanted to take a project in a different direction than the original developers](https://drewdevault.com/2019/05/24/What-is-a-fork.html) - so you *forked* the code and never merged back again. In GitHub a *fork* is used to make changes outside of the original repo but usually with the intention of merging them back into the original repo once complete.*
 
 Why would you fork when you can just work in the original repo? Well many projects don't want people messing with the original repo so restrict permissions to only allow core contributors to create branches in the original repo. Others **must** therefore fork to make changes and then open pull requests to the original repo for review before they are committed.
 
@@ -119,7 +119,7 @@ Another extra bit of hassle with a fork, is that you must keep it reasonably up 
 
 ### Cloning a Git Repo
 
-You normally *clone* a repo, which simply means taking a copy of it on your local PC. You can go this by clicking on green Code button on the repo's home page:
+To work on a project in GitHub you would normally *clone* a repo, which simply means taking a copy of it on your local PC. It is possible to make small edits on the GitHub.com website but it’s quite limited and often doesn’t allow you to run code locally to test it for example. You can clone a repo by clicking on green Code button on the repo's home page:
 
 ![Code button in GitHub](https://user-images.githubusercontent.com/10931297/89282546-9b026600-d643-11ea-8d70-aaf73207d3f6.png)
 
