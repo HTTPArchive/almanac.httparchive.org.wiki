@@ -239,10 +239,10 @@ To merge changes from upstream main do the following:
 Once you are finished making changes, you should take the following steps to open a pull request back to the original repo to accept your code into the Web Almanac:
 
 1. Merge in any changes that happened to the Web Almanac code since you branches (see above).
-2. Run all the automated tests if making code changes - `pytest` if changing Python code, `npm run test` if changing the templates.
+2. Run all the automated tests if making code changes - `pytest` if changing Python code and `npm run test` to test every page on the website.
 3. Make sure all your changes are pushed to GitHub.
 4. Open a pull request in GitHub.
-5. If the pull request closes and issue then you can add "Close #123" or "Fixes #123" in the first comment and GitHub will automatically close issue #123 when the pull request is merged. If it doesn't fully close the issue, then you should instead say "Makes progress on #123" which will create a link on original issue but not close it.
+5. If the pull request closes an issue then you can add "Close #123" or "Fixes #123" in the first comment and GitHub will automatically close issue #123 when the pull request is merged. If it doesn't fully close the issue, then you should instead say something like "Makes progress on #123" which will create a link on original issue but not close it.
 6. Assign pull request reviewers if there's anyone in particular you think would be good to review it. If not then someone will pick it up shortly.
 
 As mentioned above, you can make more changes to your branch and push them up to GitHub and the Pull Request will automatically be updated. There is no need to close the PR and reopen a new one.
@@ -253,7 +253,7 @@ When your pull request is reviewed, the first bit of feedback you're likely to s
 
 #### Merge conflict checks
 
-The first check that GitHub itself will do is check for any [merge conflicts](#git-merge-conflicts) and these must be resolved before the pull request can be merged. If you merge `main` to your code before submitting a pull request, then it's unlikely you'll get any of these (unless someone's got in real quick while you were opening it!) which is why it's recommended to do that, but other pull requests can be action while yours is being reviewed so can still happen. Smaller pull request, touching few files reduces the chance of this so where at all possible, break up changes into smaller batches.
+The first check that GitHub itself will do is check for any [merge conflicts](#git-merge-conflicts) and these must be resolved before the pull request can be merged. If you merge `main` to your code before submitting a pull request, then it's unlikely you'll get any of these (unless someone's got in real quick while you were opening it!) which is why it's recommended to do that, but other pull requests can be action while yours is being reviewed so can still happen. Smaller pull request, touching few files reduces the chance of this so again, where at all possible, break up changes into smaller batches.
 
 #### Linter checks
 
