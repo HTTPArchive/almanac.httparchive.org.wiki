@@ -305,13 +305,13 @@ As mentioned above we **strongly** encourage contributors to help review pull re
 
 Even if a review pulls up nothing, it is important to approve the pull request - this indicates that it has been reviewed and is just as useful (if not more so) as commenting on code or making suggestions.
 
-Do also be conscious of how feedback will be read. We have many first time contributors who may not be as familiar with language (either programming language or English language!) so do try to avoid technical terms, colloquialism...etc. Though we are aware of [commonly used acronyms in the git world](https://www.freecodecamp.org/news/what-do-cryptic-github-comments-mean-9c1912bcc0a4/) like LGTM.
+Do also be conscious of how feedback will be read. We have many first time contributors who may not be as familiar with language (either programming language or English language!) so do try to avoid technical terms, colloquialism...etc. Though we are aware of [commonly used acronyms and terms in the Git world](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Git-Guide#glossary-of-terms) like LGTM (“Looks Good To Me”)
 
-Do be mindful as well that pull request authors have voluntarily spent times on this and we wish to encourage that and foster an inclusive environment. Offensive language is forbidden by our [code of conduct](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/CODE_OF_CONDUCT.md).
+Do be mindful as well that pull request authors have voluntarily spent time on this and we wish to encourage that and foster an inclusive environment. Offensive language is forbidden by our [code of conduct](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/CODE_OF_CONDUCT.md).
 
 Do remember that a code review is also about reviewing the authors changes, and not about showing off your own knowledge! Try not to get side-tracked but instead raise a new issue if you want to consider something else that comes up during a code review but is not directly related.
 
-On that note, do also remember that code can be improved incrementally. Small changes are much better in git. So, while it’s OK to point out a fully solution do remember that [“Perfection is the enemy of good”](https://en.wikipedia.org/wiki/Perfect_is_the_enemy_of_good) and accepting a change that is an improvement and then improving further in future iterations can often be better than holding out for the perfection solution initially. Of course that doesn’t mean we should accept code that regresses the quality, or seems like the wrong way of doing it at all!
+On that note, do also remember that code can be improved incrementally. Small changes are much better in Git. So, while it’s OK to point out a fuller solution do remember that [“Perfection is the enemy of good”](https://en.wikipedia.org/wiki/Perfect_is_the_enemy_of_good) and accepting a change that is an improvement and then improving further in future iterations can often be better than holding out for the perfect solution that may never come. Of course that doesn’t mean we should accept code that regresses the quality, or seems like the wrong way of doing it completely!
 
 And finally, we strongly encourage positive GitHub reactions - particular for new contributors. They give quick, encouraging, feedback and add a playful, fun tone:
 
