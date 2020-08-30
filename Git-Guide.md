@@ -175,7 +175,7 @@ It is also **strongly** recommended **not** to work on the `main` branch of your
 
 If you are only working on one thing at once, then using `main` in your fork may seem the quickest and easiest thing to do, but you'd be surprised how often you may want to pause that work for a bit and work on something else instead - and that's one of the advantages of using Git. For example if you are waiting on a pull request to be reviewed, you may want to work on another feature in the meantime on a fresh branch, which is completely independent of your other work. Or perhaps someone discovers an urgent, and easily fixed, bug in the code that you can quickly fix, before coming back to the current work.
 
-Working on a separate branch to `main` allows `main` to be kept in sync with upstream `main`, which allows new branches to be created more easily. It also allows more easily for you to merge uostream `main` into your branch periodically. It also keeps your history of changes without a long history on each future pull request. Finally, it also also you to completely reset your `main` back to the same as upstream if you get it completely messed up, without losing any history in other branches.
+Working on a separate branch to `main` allows `main` to be kept in sync with upstream `main`, which allows new branches to be created more easily. It also allows you to merge upstream `main` into your branch periodically more easily. It also keeps your history of changes without a long history on each future pull request. Finally, it also also you to completely reset your `main` back to the same as upstream if you get it completely messed up, without losing any history in other branches.
 
 ### Resyncing your main branch to upstream
 
