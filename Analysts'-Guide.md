@@ -54,6 +54,8 @@ GROUP BY
 4. Fields are descriptively named in `snake_case` (lowercase and underscore-delimited)
 5. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
 6. Separate the desktop and mobile results by grouping by client. When using a wildcard, this will be the `_TABLE_SUFFIX` special value.
+7. Filenames should have a .sql extension for syntax highlighting in GitHub and other editors.
+8. Filenames should not have spaces in them to make them easier to reference from the web.
 
 ## Formatting results
 Results with decimal places should be rounded to the nearest hundreth.
