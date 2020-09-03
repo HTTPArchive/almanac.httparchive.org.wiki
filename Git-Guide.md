@@ -19,6 +19,7 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
   - [Resynching your main branch to upstream](#resyncing-your-main-branch-to-upstream)
     - [Commands to force reset your main branch to upstream](#commands-to-force-reset-your-main-branch-to-upstream)
   - [Creating and working on a branch](#creating-and-working-on-a-branch)
+    - [Committing Changes - To Vi or Not to Vi](#committing-changes---to-vi-or-not-to-vi)
     - [Keeping your branch up to date](#keeping-your-branch-up-to-date)
   - [Opening a Pull Request](#opening-a-pull-request)
   - [Actioning feedback from pull requests](#actioning-feedback-from-pull-requests)
