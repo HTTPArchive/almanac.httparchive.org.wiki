@@ -222,6 +222,36 @@ So, when you're ready to make your first changes, do the following:
 9. If there are any changes already in GitHub (e.g. of other people are also working on this branch), then you will get and error and need to do a `git pull` to pull them down locally before you are able to push any more changes back up to GitHub.
 10. Repeat steps 4-9 as often as you want until you are happy to open a pull request to merge this back into the Web Almanac code base.
 
+#### Committing changes - to vi or not to vi
+
+My preferred method of committing changes is to use this:
+
+```
+git commit -a
+```
+
+This takes all the changes for existing tracked files and adds them to the commit. New files still need to be added with `git add` but all files currently tracked by Git are already included. This then opens the default Git editor (usually `vi`) and lists the files for this commit, any files not included and allows you to add the message and complete the commit. If you close `vi` without adding a message then it cancels the commit.
+
+However `vi` can be quite a barrier to people as it's quick a confusing editor with a command and an edit mode, and needing to remember command sequences (like `ESC + w + q + !`). For those not familiar with linux and `vi` this might be quite a stumbling block.
+
+You can provide the message on the command line so you don't have to got near git using a sequence of commands like this:
+
+```
+git status
+git add file1 file2
+git commit -m "Committing file1 and file2"
+```
+
+This does require you to add the files or folders first so a bit more painful than `git commit -a`. Alternatively you use the `-a` and `-m` switches:
+
+```
+git status
+git commit -a -m "Committing all open files"
+```
+
+The downside is that, unlike the `vi` method, it won't show you the list of files so a bit more dangerous, but if you do a `git status` before you should see the files that will be committed. Plus you can alway revert changes if you need to.
+
+
 #### Keeping your branch up to date
 
 It is also recommended to merge any changes that have happened to the Web Almanac code (in its `main` branch) into your branch periodically in case it affects your code, and particularly important to do this just before opening a PR.
