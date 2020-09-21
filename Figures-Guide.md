@@ -2,6 +2,17 @@
 
 The Web Almanac is primarily about combining the raw stats and trends of the HTTP Archive with the expertise of the web community. As such presenting the data in the chapters in various figures is critical to the aims and success of the project. We want well presented figures that are consistent throughout the chapters and are as accessible as possible across a wide variety of devices, while also enabling additional features to analyse the data both now and in the future.
 
+## Who is responsible for creating figures?
+
+In short - we all are!
+
+- Analysts should create the data from queries.
+- Authors should then review the data and pick which ones they would like to include in the chapter and provide some guidance on what format they want this presented in (chart, tables...etc.), and Authors should also pick external data sources (images, videos..etc.).
+- Analysts should then create the charts in Google Sheets and provide the markup to the Authors. Authors should then add/review Captions and Descriptions.
+- Reviewers should review the figures and ensure they are correct and back up what is being stated in the text.
+- Editors should review Figures to ensure they are description, easily understood by non-experts, and follow a consistent style across chapters.
+- Developers should add new functionality to make adding figures easier
+
 ## Types of visuals in the Web Almanac
 
 ### Google Sheets
