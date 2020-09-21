@@ -6,7 +6,9 @@ The Web Almanac is primarily about combining the raw stats and trends of the HTT
 
 ### Google Sheets
 
-As of this writing we use Google Sheets to gather the results of our analysis. We then made iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where sheets are not available depending on network and device capabilities. Additional information is provided in tables.
+As of this writing we use Google Sheets to gather the results of our analysis. We then made iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where sheets are not available depending on network and device capabilities. Additional information is provided in tables (see below).
+
+Analysts are encouraged to present the data in the most readable and interesting way and a [Data Visualization Template Sheet](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit?ouid=100913442712895572649&usp=sheets_home&ths=true) has been created with various examples. See also examples form 2019 Web Almanac for [column bar charts](https://almanac.httparchive.org/en/2019/css#fig-1), [pie charts](https://almanac.httparchive.org/en/2019/css#fig-2), [scatter charts](https://almanac.httparchive.org/en/2019/css#fig-21), [percentage stacked bar chart](https://almanac.httparchive.org/en/2019/caching#fig-21) and more [complex bar charts with lots of data](https://almanac.httparchive.org/en/2019/performance#fig1).
 
 ### Tables
 
@@ -58,6 +60,8 @@ classes      |             | Additional classes to be provided to the callout fi
 
 ##### Standard size embed making use of defaults:
 
+See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/2019/css#fig-14)
+
 ```
 {{ figure_markup(
   image="fig14.png",
@@ -72,6 +76,10 @@ classes      |             | Additional classes to be provided to the callout fi
 
 ##### Non-standard size embed
 
+If your images are not 600 by 371 then you need to provide height and width attributes.
+
+See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/2019/css#fig-14)
+
 ```
 { figure_markup(
   image="fig2.png",
@@ -80,8 +88,6 @@ classes      |             | Additional classes to be provided to the callout fi
   chart_url="https://docs.google.com/spreadsheets/d/e/2PACX-1vQO5CabwLwQ5Lj1_9bbEFnFM1qEqCorymaBHrcaNiMSJ7sYDKHUI5iish5VAS-SxN447UTW-1-5-OjE/pubchart?oid=1985913808&format=interactive",
   width=600,
   height=415,
-  data_width=600,
-  data_height=415,
   sheets_gid="1987870596",
   sql_file="02_06b.sql"
   )
@@ -91,6 +97,8 @@ classes      |             | Additional classes to be provided to the callout fi
 #### Images and Video examples
 
 #### Image with explicit alt attribute:
+
+See [how this looks in the 2019 JavaScript chapter](https://almanac.httparchive.org/en/2019/javascript#fig-4)
 
 ```
 {{ figure_markup(
@@ -106,6 +114,8 @@ classes      |             | Additional classes to be provided to the callout fi
 
 #### Image with different link example
 
+See [how this looks in the 2019 Markup chapter](https://almanac.httparchive.org/en/2019/markup#fig-8)
+
 ```
 {{ figure_markup(
   link="https://rainy-periwinkle.glitch.me/scatter/html",
@@ -119,6 +129,8 @@ classes      |             | Additional classes to be provided to the callout fi
 ```
 
 ##### YouTube embed example
+
+See [how this looks in the 2019 Mobile Web chapter](https://almanac.httparchive.org/en/2019/mobile-web#fig-2)
 
 ```
 {{ figure_markup(
@@ -138,6 +150,8 @@ classes      |             | Additional classes to be provided to the callout fi
 
 ##### Big Number example
 
+See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/2019/css#fig-19)
+
 ```
 {{ figure_markup(
   caption="Percent of desktop and mobile pages that include logical properties.",
@@ -150,6 +164,8 @@ classes      |             | Additional classes to be provided to the callout fi
 ```
 
 ##### Really Big Number example
+
+See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/2019/css#fig-22)
 
 ```
 {{ figure_markup(
@@ -170,6 +186,8 @@ The `figure_link` should be used to create figures names and other links.
 
 #### Simple Markdown Table example
 
+See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/en/2019/http2#fig-3)
+
 ```
 <figure markdown>
 | Protocol | Desktop | Mobile | Both   |
@@ -184,6 +202,8 @@ The `figure_link` should be used to create figures names and other links.
 ```
 
 #### Complex HTML Table example
+
+See [how this looks in the 2019 Security chapter](https://almanac.httparchive.org/en/2019/security#fig-17)
 
 ```
 <figure>
