@@ -12,7 +12,7 @@ We want well presented figures that are consistent throughout the chapters and a
 - [Types of visuals in the Web Almanac](#types-of-visuals-in-the-web-almanac)
   - [Google Sheets](#google-sheets)
   - [Tables](#tables)
-  - [Images / Video](#images-video)
+  - [Images / Video](#images--video)
   - [Call-out figures](#call-out-figures)
 - [More Interactive Visuals](#more-interactive-visuals)
 - [How to embed figures in the chapters](#how-to-embed-figures-in-the-chapters)
