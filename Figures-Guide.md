@@ -1,6 +1,8 @@
 # Web Almanac Figures
 
-The Web Almanac is primarily about combining the raw stats and trends of the HTTP Archive with the expertise of the web community. As such presenting the data in the chapters in various figures is critical to the aims and success of the project. We want well presented figures that are consistent throughout the chapters and are as accessible as possible across a wide variety of devices, while also enabling additional features to analyse the data both now and in the future.
+The Web Almanac is primarily about combining the raw stats and trends of the HTTP Archive with the expertise of the web community. As such presenting the data in the chapters in various figures is critical to the aims and success of the project.
+
+We want well presented figures that are consistent throughout the chapters and are as accessible as possible across a wide variety of devices, while also enabling additional features to analyse the data both now and in the future.
 
 ## Who is responsible for creating figures?
 
@@ -42,7 +44,7 @@ The Google Sheet embeds only give us limited interactivity (basically highlighti
 
 ## How to embed figures in the chapters
 
-Jinja2 templates have been created to make it as easy as possible to embed figures in a consistent fashion, while avoiding complex markup or repetitive coding.
+Jinja2 templates have been created to make it as easy as possible to embed figures in a consistent fashion, while avoiding complex markup or repetitive coding. This will also automatically handle figure numbering, creating anchor links and adding "Show Description" buttons. In future we hope to expand on this [with direct links to query data and SQL](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1138) so are asking for that information to be included in the markup.
 
 ### Charts, Images and Callout Figures
 
