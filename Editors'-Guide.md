@@ -39,7 +39,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Put a space between values and their units: "**10 MB**" not "10MB"
 * Thousands are written as "10k" (lowercase for kilo and no space as part of number)
 * Use two words for "**web page**" as opposed to "webpage", unless used in WebPageTest
-* Use lowercase "**web**" and "**internet**", avoid "world wide Web"
+* Use lowercase "**web**" and "**internet**", avoid "World Wide Web"
 * It’s [Jamstack](https://github.com/jamstack/jamstack.org/issues/279) not JAMstack, JAMStack or JAM stack
 * [Filename extensions should be avoided](https://developers.google.com/style/filenames#file-type-names)
 
@@ -47,26 +47,26 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 
 * Open a new branch, and edit the Markdown for the chapter (NOT the HTML).
 * Open the page (either in GitHub markdown or preferable by running the latest version of site as per the src/README.md).
-* Copy and paste the body of the chapter into Word
-* Select the whole text and set Language to US English
-* Run a spell and grammar check, and make any necessary changes in Markdown
-* Do a global search any change smart quote to standard quotes (“ -> ", ” -> ", ‘ -> ', ’ -> ')
+* Copy and paste the body of the chapter into Word.
+* Select the whole text and set Language to US English.
+* Run a spell and grammar check, and make any necessary changes in Markdown.
+* Do a global search any change smart quote to standard quotes for consistency (“ -> ", ” -> ", ‘ -> ', ’ -> ').
 * Check all instances of "it's" to ensure they mean "it is", and if not it should be "its" without apostrophe. In fact I find it better to explicitly change this to "it is" where appropriate.
-* Actually read the chapter now and make the edits
+* Actually read the chapter now and make the edits.
 * Split up large paragraphs.
 * Split up long sentences.
 * If it takes you several re-reads to understand a sentence/paragraph, then it is probably not clear. Reword.
 * Authors may be used to writing for their area of expertise - the Almanac will likely attract readers from vary levels of expertise in each subject so bring it up a level. You may need to explain things that may be obvious to that particularly community (e.g. performance, security, SEO etc.) but are not to those less familiar with that.
 * You can edit for conciseness, but be conscious that authors have spent considerably time on this and will likely question any large cuts. That's not to say they shouldn't be edited down.
-* If in doubt on how a word is written, check out the [word list](https://developers.google.com/style/word-list)
-* Acronyms should be written out in full first time they are used and be conscious of the table of contents generated for the chapter if it's full of acronyms as that may be the first thing the reader sees.
+* If in doubt on how a word is written, check out the [word list](https://developers.google.com/style/word-list).
+* Acronyms should be written out in full first time they are used and be conscious of the table of contents generated for the chapter if it's full of acronyms, as that may be the first thing the reader sees.
 * Check for common typos: javascript should be JavaScript, webpage should be web page, webserver should be web server.
 * Check for proper hyphenation of [third-party](https://github.com/HTTPArchive/almanac.httparchive.org/issues/339) and first-party: with hyphen for adjective (e.g. third-party performance, third-party assets) and without for noun ("The biggest third party...").
-* Ensure the required meta data is at the top (check a reviewed chapter for what that is)
+* Ensure the required meta data is at the top (check a 2019 chapter for what that is)
 * Check headings - should start with an H2 introduction (`## Introduction`, and not `## Intro`), as the chapter generator will add the H1 chapter title. All other headings should be H2 - H6. Look at the table of contents in generated version to ensure the headings are at correct level.
 * Headings should be sentence case, that is only have first word, proper nouns and acronyms capitalized (e.g. `## How do cache TTLs compare to resource age?`).
 * Ensure there is a Conclusion (`## Conclusion`) and ask Author for one if not, for consistency.
-* Check internal links. They should be of the form `[JavaScript](./javascript) chapter` with a `./` reference, and the link should be on the chapter text itself but not the word "chapter". It is also acceptable to link related text (e.g. `It is important for your website not to be [slow](./performance)`). Make sure no trailing slashed in chapter text (e.g. `./performance/`).
+* Check internal links. They should be of the form `[JavaScript](./javascript) chapter` with a `./` reference, and the link should be on the chapter text itself but not the word "chapter". It is also acceptable to link related text (e.g. `It is important for your website not to be [slow](./performance)`). Make sure no trailing slashed in chapter text (e.g. `./performance/`). Cross year links should be of the form `in the [2019 JavaScript chapter](../2019/javascript)`
 * Check if more internal links could be added - it is good to reference the other Almanac pages.
 * Check all external links work.
 * Add links to specifications, blog posts, wikipedia for terms, complex subjects or where more reading can be done.
@@ -84,6 +84,6 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Code format code and technical items (e.g. HTTP Header names)
 * Regenerate the chapter and repeat the Word SpellCheck above (in a new Word document so any ignores are not ignored a second time).
 * Ensure there are no inline styles (`<p style="...">`) - use classes instead to abide by our [Content Security Policy](https://github.com/HTTPArchive/almanac.httparchive.org/issues/984).
-* Use an [HTML validator](https://validator.w3.org/nu/) to spot any bugs in the code by copying and pasting the HTML. Note these can report errors that are nothing to do with the chapter markdown but we try to keep them clean to avoid this (compare to an already edited chapter to see the common templating issues).
 * Submit a PR with the author as a reviewer
+* Handle any linting or generation errors automatically run on the PR.
 
