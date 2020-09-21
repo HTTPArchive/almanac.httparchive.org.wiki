@@ -16,7 +16,7 @@ We want well presented figures that are consistent throughout the chapters and a
   - [Call-out figures](#call-out-figures)
 - [More Interactive Visuals](#more-interactive-visuals)
 - [How to embed figures in the chapters](#how-to-embed-figures-in-the-chapters)
-  - [Charts, Images and Callout Figures](#charts-images-and-callout-figures)
+  - [Charts, Images and Callout Figures examples](#charts-images-and-callout-figures-examples)
     - [Embedded Google Sheets examples](#embedded-google-sheets-examples)
       - [Standard size embed making use of defaults](#standard-size-embed-making-use-of-defaults-example)
       - [Non-standard size embed example](#non-standard-size-embed-example)
@@ -27,7 +27,7 @@ We want well presented figures that are consistent throughout the chapters and a
     - [Call out figure examples](#call-out-figure-examples)
       - [Big Number example](#big-number-example)
       - [Really Big Number example](#really-big-number-example)
-  - [Tables](#tables)
+  - [Table examples](#table-examples)
     - [Simple Markdown Table example](#simple-markdown-table-example)
     - [Complex HTML Table example](#complex-html-table-example)
 
@@ -73,7 +73,7 @@ The Google Sheet embeds only give us limited interactivity (basically highlighti
 
 Jinja2 templates have been created to make it as easy as possible to embed figures in a consistent fashion, while avoiding complex markup or repetitive coding. This will also automatically handle figure numbering, creating anchor links and adding "Show Description" buttons. In future we hope to expand on this [with direct links to query data and SQL](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1138) so are asking for that information to be included in the markup.
 
-### Charts, Images and Callout Figures
+### Charts, Images and Callout Figures examples
 
 These can be created with the `figure_markup` macro (see examples below), which has the following options available:
 
@@ -219,7 +219,7 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 }}
 ```
 
-### Tables
+### Table examples
 
 Tables can be written in HTML or Markdown. Complex tables should be written in HTML with appropriate `colspan`, `rowspan` and `scope` attributes.
 
