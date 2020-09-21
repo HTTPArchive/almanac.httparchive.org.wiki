@@ -8,10 +8,11 @@ In short - we all are!
 
 - Analysts should create the data from queries.
 - Authors should then review the data and pick which ones they would like to include in the chapter and provide some guidance on what format they want this presented in (chart, tables...etc.), and Authors should also pick external data sources (images, videos..etc.).
-- Analysts should then create the charts in Google Sheets and provide the markup to the Authors. Authors should then add/review Captions and Descriptions.
-- Reviewers should review the figures and ensure they are correct and back up what is being stated in the text.
+- Analysts should then create the charts in Google Sheets, export the images and add to Git, and provide the basic markup to the Authors as discussed below.
+- Authors should then add/review Captions and Descriptions as their the writers not the Analysts.
+- Once a chpater is ready for review, Reviewers should review the figures and ensure they are correct and back up what is being stated in the text.
 - Editors should review Figures to ensure they are description, easily understood by non-experts, and follow a consistent style across chapters.
-- Developers should add new functionality to make adding figures easier
+- Developers should add new functionality to make adding figures easier.
 
 ## Types of visuals in the Web Almanac
 
