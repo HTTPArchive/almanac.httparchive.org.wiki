@@ -17,21 +17,19 @@ We want well presented figures that are consistent throughout the chapters and a
 - [More Interactive Visuals](#more-interactive-visuals)
 - [How to embed figures in the chapters](#how-to-embed-figures-in-the-chapters)
   - [Charts, Images and Callout Figures](#charts-images-and-callout-figures)
-   - [Embedded Google Sheets examples](#embedded-google-sheets-examples)
-    - [Standard size embed making use of defaults](#standard-size-embed-making-use-of-defaults-example)
-    - [Non-standard size embed](#non-standard-size-embed)
-   - [Images and Video examples](#images-and-Video-examples)
-   - [Image with explicit alt attribute example](#image-with-explicit-alt-attribute-example)
-   - [Image with different link example](#image-with-different-link-example)
-    - [YouTube embed example](#youTube-embed-example)
-   - [Call out figure examples](#call-out-figure-examples)
-    - [Big Number example](#big-number-example)
-    - [Really Big Number example](#really-big-number-example)
+    - [Embedded Google Sheets examples](#embedded-google-sheets-examples)
+      - [Standard size embed making use of defaults](#standard-size-embed-making-use-of-defaults-example)
+      - [Non-standard size embed](#non-standard-size-embed)
+    - [Images and Video examples](#images-and-Video-examples)
+      - [Image with explicit alt attribute example](#image-with-explicit-alt-attribute-example)
+      - [Image with different link example](#image-with-different-link-example)
+      - [YouTube embed example](#youTube-embed-example)
+    - [Call out figure examples](#call-out-figure-examples)
+      - [Big Number example](#big-number-example)
+      - [Really Big Number example](#really-big-number-example)
   - [Tables](#tables)
-   - [Simple Markdown Table example](#simple-markdown-table-example)
-   - [Complex HTML Table example](#complex-html-table-example)
-
-
+    - [Simple Markdown Table example](#simple-markdown-table-example)
+    - [Complex HTML Table example](#complex-html-table-example)
 
 ## Who is responsible for creating figures?
 
