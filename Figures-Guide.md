@@ -14,7 +14,7 @@ We want well presented figures that are consistent throughout the chapters and a
   - [Tables](#tables)
   - [Images / Video](#images--video)
   - [Call-out figures](#call-out-figures)
-- [More Interactive Visuals](#more-interactive-visuals)
+  - [More Interactive Visuals](#more-interactive-visuals)
 - [How to embed figures in the chapters](#how-to-embed-figures-in-the-chapters)
   - [Charts, Images and Callout Figures examples](#charts-images-and-callout-figures-examples)
     - [Embedded Google Sheets examples](#embedded-google-sheets-examples)
@@ -36,11 +36,12 @@ We want well presented figures that are consistent throughout the chapters and a
 In short - we all are!
 
 - Analysts should create the data from queries.
-- Authors should then review the data and pick which ones they would like to include in the chapter and provide some guidance on what format they want this presented in (chart, tables...etc.), and Authors should also pick external data sources (images, videos..etc.).
-- Analysts should then create the charts in Google Sheets, export the images and add to Git, and provide the basic markup to the Authors as discussed below.
+- Authors should then review the data and pick which ones they would like to include in the chapter and provide some guidance on what format they want this presented in (chart, tables...etc.)
+- Authors should also pick external data sources (images, videos..etc.).
+- Analysts should then create the charts in Google Sheets, export the fallback images and add to Git, and provide the basic markup to the Authors as described below.
 - Authors should then add/review Captions and Descriptions as their the writers not the Analysts.
-- Once a chpater is ready for review, Reviewers should review the figures and ensure they are correct and back up what is being stated in the text.
-- Editors should review Figures to ensure they are description, easily understood by non-experts, and follow a consistent style across chapters.
+- Once a chapter is ready for review, Reviewers should review the figures and ensure they are technically correct and back up what is being stated in the text.
+- Editors should review Figures to ensure they are marked up correctly, are descriptive, easily understood by non-experts, and follow a consistent style across chapters.
 - Developers should add new functionality to make adding figures easier.
 
 ## Types of visuals in the Web Almanac
@@ -65,7 +66,7 @@ Other images or videos which are not made of our data, or which are created outs
 
 Call-out figures allow us to highlight key stats in each chapter and also help add a visual break to text. These are typically large text with a label ([example large stats](https://almanac.httparchive.org/en/2019/css#fig-13), but can also be smaller text ([example smaller text](https://almanac.httparchive.org/en/2019/css#fig-22)).
 
-## More Interactive Visuals
+### More Interactive Visuals
 
 The Google Sheet embeds only give us limited interactivity (basically highlighting data on hover) and in 2020 we are looking at a more interactive visualisation. this is being tracked in [issue 896](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896). Still deciding exactly what that will look like so please comment on that issue if you've a good candidate or any ideas on this!
 
