@@ -6,6 +6,33 @@ The Web Almanac is primarily about combining the raw stats and trends of the HTT
 
 We want well presented figures that are consistent throughout the chapters and are as accessible as possible across a wide variety of devices, while also enabling additional features to analyse the data both now and in the future.
 
+## Table of contents
+
+- [Who is responsible for creating figures?](#who-is-responsible-for-creating-figures)
+- [Types of visuals in the Web Almanac](#types-of-visuals-in-the-web-almanac)
+  - [Google Sheets](#google-sheets)
+  - [Tables](#tables)
+  - [Images / Video](#images-video)
+  - [Call-out figures](#call-out-figures)
+- [More Interactive Visuals](#more-interactive-visuals)
+- [How to embed figures in the chapters](#how-to-embed-figures-in-the-chapters)
+  - [Charts, Images and Callout Figures](#charts-images-and-callout-figures)
+   - [Embedded Google Sheets examples](#embedded-google-sheets-examples)
+    - [Standard size embed making use of defaults](#standard-size-embed-making-use-of-defaults-example)
+    - [Non-standard size embed](#non-standard-size-embed)
+   - [Images and Video examples](#images-and-Video-examples)
+   - [Image with explicit alt attribute example](#image-with-explicit-alt-attribute-example)
+   - [Image with different link example](#image-with-different-link-example)
+    - [YouTube embed example](#youTube-embed-example)
+   - [Call out figure examples](#call-out-figure-examples)
+    - [Big Number example](#big-number-example)
+    - [Really Big Number example](#really-big-number-example)
+  - [Tables](#tables)
+   - [Simple Markdown Table example](#simple-markdown-table-example)
+   - [Complex HTML Table example](#complex-html-table-example)
+
+
+
 ## Who is responsible for creating figures?
 
 In short - we all are!
@@ -74,7 +101,7 @@ classes      |             | Additional classes to be provided to the callout fi
 
 #### Embedded Google Sheets examples
 
-##### Standard size embed making use of defaults:
+##### Standard size embed making use of defaults example
 
 See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/2019/css#fig-14)
 
@@ -90,7 +117,7 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 }}
 ```
 
-##### Non-standard size embed
+##### Non-standard size embed example
 
 If your images are not 600 by 371 then you need to provide height and width attributes.
 
@@ -112,7 +139,7 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 
 #### Images and Video examples
 
-#### Image with explicit alt attribute:
+#### Image with explicit alt attribute example
 
 See [how this looks in the 2019 JavaScript chapter](https://almanac.httparchive.org/en/2019/javascript#fig-4)
 
