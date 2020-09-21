@@ -19,7 +19,7 @@ We want well presented figures that are consistent throughout the chapters and a
   - [Charts, Images and Callout Figures](#charts-images-and-callout-figures)
     - [Embedded Google Sheets examples](#embedded-google-sheets-examples)
       - [Standard size embed making use of defaults](#standard-size-embed-making-use-of-defaults-example)
-      - [Non-standard size embed](#non-standard-size-embed)
+      - [Non-standard size embed](#non--standard-size-embed)
     - [Images and Video examples](#images-and-Video-examples)
       - [Image with explicit alt attribute example](#image-with-explicit-alt-attribute-example)
       - [Image with different link example](#image-with-different-link-example)
