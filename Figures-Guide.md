@@ -1,0 +1,226 @@
+# Web Almanac Figures
+
+The Web Almanac is primarily about combining the raw stats and trends of the HTTP Archive with the expertise of the web community. As such presenting the data in the chapters in various figures is critical to the aims and success of the project. We want well presented figures that are consistent throughout the chapters and are as accessible as possible across a wide variety of devices, while also enabling additional features to analyse the data both now and in the future.
+
+## Types of visuals in the Web Almanac
+
+### Google Sheets
+
+As of this writing we use Google Sheets to gather the results of our analysis. We then made iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where sheets are not available depending on network and device capabilities. Additional information is provided in tables.
+
+### Tables
+
+Raw table data is also an option, either as an alternative to a graph, or as an additional figure to provide ease of access to the underlying statistics that make up a graph.
+
+Note: We do not insist on tables for all graphs for accessibility reasons, as the data sheets themselves are made available and linked from the chapters. Instead descriptive `alt` attributes, ARIA labels and ARIA descriptions are given in the chapters.
+
+### Images / Video
+
+Other images or videos which are not made of our data, or which are created outside of Google Sheets, may also be included. Images should be added to the chapter directory so they are hosted on our website. Credit and sources should be given and authors should ensure they have permission to use the images. Videos should be hosted from YouTube where possible and a fallback image should be created.
+
+### Call-out figures
+
+Call-out figures allow us to highlight key stats in each chapter and also help add a visual break to text. These are typically large text with a label ([example large stats](https://almanac.httparchive.org/en/2019/css#fig-13), but can also be smaller text ([example smaller text](https://almanac.httparchive.org/en/2019/css#fig-22)).
+
+## More Interactive Visuals
+
+The Google Sheet embeds only give us limited interactivity (basically highlighting data on hover) and in 2020 we are looking at a more interactive visualisation. this is being tracked in [issue 896](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896). Still deciding exactly what that will look like so please comment on that issue if you've a good candidate or any ideas on this!
+
+## How to embed figures in the chapters
+
+Jinja2 templates have been created to make it as easy as possible to embed figures in a consistent fashion, while avoiding complex markup or repetitive coding.
+
+### Charts, Images and Callout Figures
+
+These can be created with the `figure_markup` macro (see examples below), which has the following options available:
+
+Attribute    |Default value|Notes
+-------------|-------------|---------------------------------------------------
+image        |             | The filename of the image in the chapter directory
+link         | image       | Where to go when the image is clicked - by default this will be the image itself but it is possible to override.
+video        |             | The full URL of any video (in which case the image becomes the fallback image for print)
+caption      |             | A short caption for the figure explaining the key points.
+alt          | caption     | By default this uses the `caption` value but an explicit `alt` attribute can be provided to remove HTML tags for example.
+description  |             | A short paragraph detailing the entire contents of the figure. This should supplement the caption with additional information and ideally explain most of the stats.
+chart_url    |             | The URL to the Google Sheets embed for this chart
+sheets_gid   |             | New for 2020! This will be used in future to link directly to the datasheet tab for this figure.
+sql_file     |             | New for 2020! This will be used in future to link directly to the SQL query for this figure.
+width        | 600         | The width of the image - this will default to 600 if not provided so must be provided if different.
+height       | 371         | The height of the image - this will default to 371 if not provided so must be provided if different.
+video_width  | width       | The width of the video - defaults to same as image width
+video_height | height      | The height of the video - defaults to same as image height
+data_width   | width       | The width of the chart - defaults to same as image width
+data_height  | height      | The height of the chart - defaults to same as image height
+content      |             | The content for the call-out figures
+classes      |             | Additional classes to be provided to the callout figure (e.g. `big-number` or `really-big-number`)
+
+#### Embedded Google Sheets examples
+
+##### Standard size embed making use of defaults:
+
+```
+{{ figure_markup(
+  image="fig14.png",
+  caption="Popularity of direction values.",
+  description="Bar chart showing the popularity of direction values ltr and rtl. ltr is used by 32% of desktop pages and 40% of mobile pages. rtl is used by 32% of desktop pages and 36% of mobile pages.",
+  chart_url="https://docs.google.com/spreadsheets/d/e/2PACX-1vQO5CabwLwQ5Lj1_9bbEFnFM1qEqCorymaBHrcaNiMSJ7sYDKHUI5iish5VAS-SxN447UTW-1-5-OjE/pubchart?oid=136847988&format=interactive",
+  sheets_gid="693111191",
+  sql_file="02_12.sql"
+  )
+}}
+```
+
+##### Non-standard size embed
+
+```
+{ figure_markup(
+  image="fig2.png",
+  caption="Top named colors.",
+  description="Pie chart showing the most popular named colors. White is the most popular at 40%, then black at 22%, red 11%, and blue 5%.",
+  chart_url="https://docs.google.com/spreadsheets/d/e/2PACX-1vQO5CabwLwQ5Lj1_9bbEFnFM1qEqCorymaBHrcaNiMSJ7sYDKHUI5iish5VAS-SxN447UTW-1-5-OjE/pubchart?oid=1985913808&format=interactive",
+  width=600,
+  height=415,
+  data_width=600,
+  data_height=415,
+  sheets_gid="1987870596",
+  sql_file="02_06b.sql"
+  )
+}}
+```
+
+#### Images and Video examples
+
+#### Image with explicit alt attribute:
+
+```
+{{ figure_markup(
+  image="js-processing-reddit.png",
+  alt='JavaScript processing times for reddit.com.',
+  caption='JavaScript processing times for reddit.com. From <a href="https://v8.dev/blog/cost-of-javascript-2019">The cost of JavaScript in 2019</a>.',
+  description="Bar chart showing 3 different devices: at the top a Pixel 3 has small amount on both the main thread and the worker thread of less than 400ms. For a Moto G4 it is approximately 900 ms on main thread and a further 300 ms on worker thread. And the final bar is an Alcatel 1X 5059D with over 2,000 ms on the main thread and over 500 ms on worker thread.",
+  width=600,
+  height=363
+  )
+}}
+```
+
+#### Image with different link example
+
+```
+{{ figure_markup(
+  link="https://rainy-periwinkle.glitch.me/scatter/html",
+  image="element_categories.png",
+  caption="Element popularity categorized by standardization.",
+  description="Scatter graph showing HTML, SVG, and Math ML use relatively few tags while non-standard elements (split into \"in global ns\", \"dasherized\" and \"colon\") are much more spread out.",
+  width=600,
+  height=1065
+  )
+}}
+```
+
+##### YouTube embed example
+
+```
+{{ figure_markup(
+  video="https://www.youtube.com/embed/Lx1cYJAVnzA",
+  video_width=560,
+  video_height=315,
+  image="fig2.png",
+  caption="Example of how painful of an experience waiting for JS to load can be.",
+  description="Video showing two web pages loading and each page has a figure tapping repeatedly on a button throughout the video, to no effect. There is a clock ticking up from 0 seconds at the top, and an initial happy emoji face for each website, that starts to turn less happy as clock passes 6 seconds, wide-eyed at 8 seconds, angry at 10 seconds, really angry at 13 seconds and crying at 19 seconds shortly after which the video ends.",
+  width=610,
+  height=343
+  )
+}}
+```
+
+#### Call out figure examples
+
+##### Big Number example
+
+```
+{{ figure_markup(
+  caption="Percent of desktop and mobile pages that include logical properties.",
+  content="0.6%",
+  classes="big-number",
+  sheets_gid="1578885596",
+  sql_file="02_05.sql"
+)
+}}
+```
+
+##### Really Big Number example
+
+```
+{{ figure_markup(
+  caption="The largest known <code>z-index</code> value.",
+  content="999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999 !important",
+  classes="really-big-number",
+  sheets_gid="2073114478",
+  sql_file="02_38.sql"
+)
+}}
+```
+
+### Tables
+
+Tables can be written in HTML or Markdown. Complex tables should be written in HTML with appropriate `colspan`, `rowspan` and `scope` attributes.
+
+The `figure_link` should be used to create figures names and other links.
+
+#### Simple Markdown Table example
+
+```
+<figure markdown>
+| Protocol | Desktop | Mobile | Both   |
+| -------- | ------- | ------ | ------ |
+|          |  0.09%  |  0.08% |  0.08% |
+| HTTP/1.0 |  0.09%  |  0.08% |  0.09% |
+| HTTP/1.1 | 62.36%  | 63.92% | 63.22% |
+| HTTP/2   | 37.46%  | 35.92% | 36.61% |
+
+<figcaption>{{ figure_link(caption="HTTP version usage for home pages.", sheets_gid="1839783729", sql_file="20_01.sql") }}</figcaption>
+</figure>
+```
+
+#### Complex HTML Table example
+
+```
+<figure>
+  <table>
+    <thead>
+      <tr>
+        <td></td>
+        <th scope="colgroup" colspan="2" >No. of Home Pages</th>
+        <th scope="colgroup" colspan="2" >% of Home Pages</th>
+      </tr>
+      <tr>
+        <th scope="col">Prefix value</th>
+        <th scope="col">Desktop</th>
+        <th scope="col">Mobile</th>
+        <th scope="col">Desktop</th>
+        <th scope="col">Mobile</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>__Secure-</code></td>
+        <td>640</td>
+        <td>628</td>
+        <td>0.01%</td>
+        <td>0.01%</td>
+      </tr>
+      <tr>
+        <td><code>__Host-</code></td>
+        <td>154</td>
+        <td>157</td>
+        <td>0.00%</td>
+        <td>0.00%</td>
+      </tr>
+    </tbody>
+  </table>
+<figcaption>{{ figure_link(caption="Cookie prefix usage.", sheets_gid="1184654637", sql_file="08_38.sql") }}</figcaption>
+</figure>
+```
+
+
