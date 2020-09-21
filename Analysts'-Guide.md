@@ -60,16 +60,16 @@ GROUP BY
 ## Formatting results
 Results with decimal places should be rounded to the nearest hundreth.
 
-When returning a percent value, ensure that the number is between 0 and 100, not 0 and 1, by multiplying the numerator by 100.
+When returning a percent value, ensure that the number is between 0 and 1, not 0 and 100 (we used 0 to 100 in 2019 but switched in 2020 to allow easier formatting in Sheets).
 
 ```sql
 #standardSQL
 # Take the average percent of external stylesheets over all requests.
 SELECT
   _TABLE_SUFFIX AS client,
-  ROUND(COUNTIF(type = 'css') * 100 / COUNT(0), 2) AS pct_stylesheets
+  ROUND(COUNTIF(type = 'css') / COUNT(0), 2) AS pct_stylesheets
 FROM
-  `httparchive.summary_requests.2019_07_01_*`
+  `httparchive.summary_requests.2020_08_01_*`
 GROUP BY
   client
 ```
@@ -82,7 +82,7 @@ GROUP BY
   element,
   COUNT(DISTINCT url) AS pages,
   total,
-  ROUND(COUNT(DISTINCT url) * 100 / total, 2) AS pct
+  ROUND(COUNT(DISTINCT url) / total, 2) AS pct
 FROM
   `some_dataset`
 GROUP BY
