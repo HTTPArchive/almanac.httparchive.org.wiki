@@ -1,6 +1,6 @@
 # Web Almanac Figures
 
-The Web Almanac is primarily about combining the raw stats and trends of the HTTP Archive with the expertise of the web community. As such presenting the data in the chapters in various figures is critical to the aims and success of the project.
+The Web Almanac is about combining the raw stats and trends of the HTTP Archive with the expertise of the web community. As such presenting the data in the chapters in various figures is critical to the aims and success of the project.
 
 ![Example Images from Web Almanac](https://user-images.githubusercontent.com/10931297/93780494-264db000-fc20-11ea-90d4-95e3beb73bbf.png)
 
@@ -81,6 +81,7 @@ The Google Sheet embeds only give us limited interactivity (basically highlighti
 We include two types of descriptions of figures:
 - Caption
 - Description
+These are important for general readability, accessibility and SEO issues so authors should ensure these are written well.
 
 ### Writing good figure Captions
 
@@ -137,7 +138,7 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 
 ```
 {{ figure_markup(
-  image="fig14.png",
+  image="direction-popularity.png",
   caption="Popularity of direction values.",
   description="Bar chart showing the popularity of direction values ltr and rtl. ltr is used by 32% of desktop pages and 40% of mobile pages. rtl is used by 32% of desktop pages and 36% of mobile pages.",
   chart_url="https://docs.google.com/spreadsheets/d/e/2PACX-1vQO5CabwLwQ5Lj1_9bbEFnFM1qEqCorymaBHrcaNiMSJ7sYDKHUI5iish5VAS-SxN447UTW-1-5-OjE/pubchart?oid=136847988&format=interactive",
@@ -155,7 +156,7 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 
 ```
 { figure_markup(
-  image="fig2.png",
+  image="top-named-colors.png",
   caption="Top named colors.",
   description="Pie chart showing the most popular named colors. White is the most popular at 40%, then black at 22%, red 11%, and blue 5%.",
   chart_url="https://docs.google.com/spreadsheets/d/e/2PACX-1vQO5CabwLwQ5Lj1_9bbEFnFM1qEqCorymaBHrcaNiMSJ7sYDKHUI5iish5VAS-SxN447UTW-1-5-OjE/pubchart?oid=1985913808&format=interactive",
@@ -210,7 +211,7 @@ See [how this looks in the 2019 Mobile Web chapter](https://almanac.httparchive.
   video="https://www.youtube.com/embed/Lx1cYJAVnzA",
   video_width=560,
   video_height=315,
-  image="fig2.png",
+  image="painful-loading-website.png",
   caption="Example of how painful of an experience waiting for JS to load can be.",
   description="Video showing two web pages loading and each page has a figure tapping repeatedly on a button throughout the video, to no effect. There is a clock ticking up from 0 seconds at the top, and an initial happy emoji face for each website, that starts to turn less happy as clock passes 6 seconds, wide-eyed at 8 seconds, angry at 10 seconds, really angry at 13 seconds and crying at 19 seconds shortly after which the video ends.",
   width=610,
