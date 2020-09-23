@@ -46,6 +46,8 @@ In short - we all are!
 
 ## Types of visuals in the Web Almanac
 
+We've a few different options for embedding figures (and we'll give code samples for some of these below!), but they fall into these categories:
+
 ### Google Sheets
 
 As of this writing we use Google Sheets to gather the results of our analysis. We then made iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where sheets are not available depending on network and device capabilities. Additional information is provided in tables (see below).
