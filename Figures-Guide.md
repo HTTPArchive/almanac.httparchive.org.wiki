@@ -46,7 +46,7 @@ In short - we all are!
 
 ## Types of visuals in the Web Almanac
 
-We've a few different options for embedding figures (and we'll give code samples for some of these below!), but they fall into these categories:
+We've a few different options for embedding figures (and [there are code samples for these below](#how-to-embed-figures-in-the-chapters)), but they fall into these categories:
 
 ### Google Sheets
 
