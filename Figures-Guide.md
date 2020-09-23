@@ -4,7 +4,7 @@ The Web Almanac is primarily about combining the raw stats and trends of the HTT
 
 ![Example Images from Web Almanac](https://user-images.githubusercontent.com/10931297/93780494-264db000-fc20-11ea-90d4-95e3beb73bbf.png)
 
-We want well presented figures that are consistent throughout the chapters and are as accessible as possible across a wide variety of devices, while also enabling additional features to analyse the data both now and in the future.
+We want well-presented figures that are consistent throughout the chapters and are as accessible as possible across a wide variety of devices, while also enabling additional features to analyze the data both now and in the future.
 
 ## Table of contents
 
@@ -41,7 +41,7 @@ In short - we all are!
 
 - Analysts should create the data from queries.
 - Authors should then review the data and pick which ones they would like to include in the chapter and provide some guidance on what format they want this presented in (chart, tables...etc.)
-- Authors should also pick external data sources (images, videos..etc.).
+- Authors should also pick external data sources (images, videos...etc.).
 - Analysts should then create the charts in Google Sheets, export the fallback images and add to Git, and provide the basic markup to the Authors as described below.
 - Authors should then add/review Captions and Descriptions as they are the writers not the Analysts.
 - Once a chapter is ready for review, Reviewers should review the figures and ensure they are technically correct and back up what is being stated in the text.
@@ -66,7 +66,7 @@ Note: We do not insist on tables for all graphs for accessibility reasons, as th
 
 ### Images / Video
 
-Other images or videos which are not made of our data, or which are created outside of Google Sheets, may also be included. Images should be added to the chapter directory so they are hosted on our website. Credit and sources should be given and authors should ensure they have permission to use the images. Videos should be hosted from YouTube where possible and a fallback image should be created.
+Other images or videos which are not made of our data, or which are created outside of Google Sheets, may also be included. Images should be added to the chapter directory, so they are hosted on our website. Credit and sources should be given, and authors should ensure they have permission to use the images. Videos should be hosted from YouTube where possible and a fallback image should be created.
 
 ### Call-out figures
 
@@ -74,7 +74,7 @@ Call-out figures allow us to highlight key stats in each chapter and also help a
 
 ### More interactive visuals
 
-The Google Sheet embeds only give us limited interactivity (basically highlighting data on hover) and in 2020 we are looking at a more interactive visualisation. this is being tracked in [issue 896](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896). Still deciding exactly what that will look like so please comment on that issue if you've a good candidate or any ideas on this!
+The Google Sheet embeds only give us limited interactivity (basically highlighting data on hover) and in 2020 we are looking at a more interactive visualization. this is being tracked in [issue 896](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896). Still deciding exactly what that will look like so please comment on that issue if you've a good candidate or any ideas on this!
 
 ## Writing good captions and descriptions
 
@@ -112,10 +112,10 @@ These can be created with the `figure_markup` macro (see examples below), which 
 Attribute    |Default value|Notes
 -------------|-------------|---------------------------------------------------
 image        |             | The filename of the image in the chapter directory
-link         | image       | Where to go when the image is clicked - by default this will be the image itself but it is possible to override.
+link         | image       | Where to go when the image is clicked - by default this will be the image itself, but it is possible to override if you want to link somewhere else.
 video        |             | The full URL of any video (in which case the image becomes the fallback image for print)
 caption      |             | A short caption for the figure explaining the key points.
-alt          | caption     | By default this uses the `caption` value but an explicit `alt` attribute can be provided to remove HTML tags for example.
+alt          | caption     | By default this uses the `caption` value, but an explicit `alt` attribute can be provided to remove HTML tags for example.
 description  |             | A short paragraph detailing the entire contents of the figure. This should supplement the caption with additional information and ideally explain most of the stats.
 chart_url    |             | The URL to the Google Sheets embed for this chart
 sheets_gid   |             | New for 2020! This will be used in future to link directly to the datasheet tab for this figure.
@@ -324,6 +324,6 @@ We need still graphics of all the Google Sheets for devices where the embeds wil
 
 Alternatively you can also use any browser extension that takes element screenshots like [HTML Elements Screenshot](https://chrome.google.com/webstore/detail/html-elements-screenshot/mckfdaahjhmnchjihljdiakamamondld?hl=en). Do not take screenshots manually as they typically are lower resolution and the dimensions will be off.
 
-Please run all screenshots through [TinyPNG.com](https://tinypng.com/) (which handles PNG and JPEG despite it's name). We have a Calibre GitHub Action to automatically compress images raised in a Pull Request but I find TinyPNG does a better compression job and images can be dragged on to it, and downloaded in bulk to make this easy.
+Please run all screenshots through [TinyPNG.com](https://tinypng.com/) (which handles PNG and JPEG despite its name). We have a Calibre GitHub Action to automatically compress images raised in a Pull Request, but I find TinyPNG does a better compression job and images can be dragged on to it and downloaded in bulk to make this easy.
 
-Images should be given description names, and not fig1.png like some of the chapters used last year.
+Images should be given description names, and not `fig1.png` (note this was used for some chapters last year, but trying to give more descriptive names this year).
