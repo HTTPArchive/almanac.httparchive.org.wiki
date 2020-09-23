@@ -15,3 +15,4 @@
 - [Technical accomplishments](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Technical-accomplishments)
 
 ## [Git Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Git-Guide)
+## [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide)
