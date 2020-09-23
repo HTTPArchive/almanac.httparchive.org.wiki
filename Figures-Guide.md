@@ -39,7 +39,7 @@ We want well-presented figures that are consistent throughout the chapters and a
 
 In short - we all are!
 
-- Analysts should create the data from queries.
+- Analysts should create the data from SQL queries of the HTTP Archive and CrUX datasets.
 - Authors should then review the data and pick which ones they would like to include in the chapter and provide some guidance on what format they want this presented in (chart, tables...etc.)
 - Authors should also pick external data sources (images, videos...etc.).
 - Analysts should then create the charts in Google Sheets, export the fallback images and add to Git, and provide the basic markup to the Authors as described below.
