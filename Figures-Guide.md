@@ -33,6 +33,7 @@ We want well presented figures that are consistent throughout the chapters and a
   - [Table examples](#table-examples)
     - [Simple Markdown Table example](#simple-markdown-table-example)
     - [Complex HTML Table example](#complex-html-table-example)
+- [How to take screenshots of Google Sheet graphics](#how-to-take-screenshots-of-google-sheet-graphics)
 
 ## Who is responsible for creating figures?
 
@@ -315,4 +316,14 @@ See [how this looks in the 2019 Security chapter](https://almanac.httparchive.or
 </figure>
 ```
 
+## How to take screenshots of Google Sheet graphics
 
+We need still graphics of all the Google Sheets for devices where the embeds will not show (e.g. Mobile Devices). I find the easiest way is to use the newly added [Capture node Screenshot](https://developers.google.com/web/updates/2020/08/devtools#capture-node-screenshot) in Chrome Dev Tools (Chrome 86 so in Chrome Canary at this time of writing). Only issue with this is that Sheets disables right click so you have to hunt for the chart in Element tab of Dev tools - searching for the chart title works. You want the inner element with a width and height style:
+
+![Chrome Dev Tools Google Sheets Graphic Element](https://user-images.githubusercontent.com/10931297/94041621-66e52f00-fdc2-11ea-95df-0876d1c7c6c7.png)
+
+Alternatively you can also use any browser extension that takes element screenshots like [HTML Elements Screenshot](https://chrome.google.com/webstore/detail/html-elements-screenshot/mckfdaahjhmnchjihljdiakamamondld?hl=en). Do not take screenshots manually as they typically are lower resolution and the dimensions will be off.
+
+Please run all screenshots through [TinyPNG.com](https://tinypng.com/) (which handles PNG and JPEG despite it's name). We have a Calibre GitHub Action to automatically compress images raised in a Pull Request but I find TinyPNG does a better compression job and images can be dragged on to it, and downloaded in bulk to make this easy.
+
+Images should be given description names, and not fig1.png like some of the chapters used last year.
