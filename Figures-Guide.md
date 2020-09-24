@@ -17,7 +17,7 @@ We want well-presented figures that are consistent throughout the chapters and a
   - [More Interactive Visuals](#more-interactive-visuals)
 - [Writing good captions and descriptions](#writing-good-captions-and-descriptions)
   - [Writing good figure Captions](#writing-good-figure-captions)
-  - [Writing good figure Description](#writing-good-figure-description)
+  - [Writing good figure Descriptions](#writing-good-figure-descriptions)
 - [How to embed figures in the chapters](#how-to-embed-figures-in-the-chapters)
   - [Charts, Images and Callout Figures examples](#charts-images-and-callout-figures-examples)
     - [Embedded Google Sheets examples](#embedded-google-sheets-examples)
@@ -54,7 +54,7 @@ We've a few different options for embedding figures (and [there are code samples
 
 ### Google Sheets
 
-As of this writing we use Google Sheets to gather the results of our analysis. We then made iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where sheets are not available depending on network and device capabilities. Additional information is provided in tables (see below).
+As of this writing we use Google Sheets to gather the results of our analysis. We then make iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where sheets are not available depending on network and device capabilities. Additional information is provided in tables (see below).
 
 Analysts are encouraged to present the data in the most readable and interesting way and a [Data Visualization Template Sheet](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit?ouid=100913442712895572649&usp=sheets_home&ths=true) has been created with various examples. See also examples form 2019 Web Almanac for [column bar charts](https://almanac.httparchive.org/en/2019/css#fig-1), [pie charts](https://almanac.httparchive.org/en/2019/css#fig-2), [scatter charts](https://almanac.httparchive.org/en/2019/css#fig-21), [percentage stacked bar chart](https://almanac.httparchive.org/en/2019/caching#fig-21) and more [complex bar charts with lots of data](https://almanac.httparchive.org/en/2019/performance#fig-1).
 
@@ -70,28 +70,29 @@ Other images or videos which are not made of our data, or which are created outs
 
 ### Call-out figures
 
-Call-out figures allow us to highlight key stats in each chapter and also help add a visual break to text. These are typically large text with a label ([example large stats](https://almanac.httparchive.org/en/2019/css#fig-13), but can also be smaller text ([example smaller text](https://almanac.httparchive.org/en/2019/css#fig-22)).
+Call-out figures allow us to highlight key stats in each chapter and also help add a visual break to text. These are typically large text with a label ([example large stats](https://almanac.httparchive.org/en/2019/css#fig-13)), but can also be smaller text for large stats ([example smaller text](https://almanac.httparchive.org/en/2019/css#fig-22)).
 
 ### More interactive visuals
 
-The Google Sheet embeds only give us limited interactivity (basically highlighting data on hover) and in 2020 we are looking at a more interactive visualization. this is being tracked in [issue 896](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896). Still deciding exactly what that will look like so please comment on that issue if you've a good candidate or any ideas on this!
+The Google Sheet embeds only give us limited interactivity (basically highlighting data on hover) and in 2020 we are looking at a more interactive visualization. This is being tracked in [issue 896](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896). Still deciding exactly what that will look like so please comment on that issue if you've a good candidate or any ideas on this!
 
 ## Writing good captions and descriptions
 
 We include two types of descriptions of figures:
 - Caption
 - Description
+
 These are important for general readability, accessibility and SEO issues so authors should ensure these are written well.
 
 ### Writing good figure Captions
 
-The Caption is the title of the figure, and also is used as the Alt-text (though it's possible to list this separately too). The caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML for `<code>` elements or source links. Cations should be short - a sentence or two.
+The Caption is the title of the figure, and also is used as the Alt-text (though it's possible to have different alt test too). The Caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML for `<code>` elements or source links (in which case a plain text Alt attribute should be included too). Cations should be short - a sentence or two.
 
-### Writing good figure Description
+### Writing good figure Descriptions
 
-The Description is a much more detailed piece of text, typically several sentences long. It is only required for images, videos and charts and not for tables. It should describe the contents of the figure for visually impaired users and, given that, try to break up really long sentences and use punctuation to give the listener/reader a chance to digest the description!
+The Description is a much more detailed piece of text, typically several sentences long. It is only required for images, videos and charts and not for tables. It should describe the contents of the figure for visually impaired users. Given that, try to break up really long sentences and use punctuation to give the listener/reader a chance to digest the description!
 
-You should describe what the chart is showing and, where possible, include the actual statistics. You do not need to include the phrases "Picture of" or "Image of" as these will be announced by screen readers, but it can be helpful to explain the graph type.
+You should describe what the chart is showing and, where possible, include the actual statistics. You do not need to include the phrases "Picture of" or "Image of" as these will be announced by screen readers, but it can be helpful to explain the graph type (e.g. bar chart).
 
 For example:
 
@@ -104,7 +105,7 @@ For more detailed graphs where listing all the data points is not feasible (or e
 
 ## How to embed figures in the chapters
 
-Jinja2 templates have been created to make it as easy as possible to embed figures in a consistent fashion, while avoiding complex markup or repetitive coding. This will also automatically handle figure numbering, creating anchor links and adding "Show Description" buttons. In future we hope to expand on this [with direct links to query data and SQL](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1138) so are asking for that information to be included in the markup.
+Jinja2 macros have been created to make it as easy as possible to embed figures in a consistent fashion, while avoiding complex markup or repetitive coding. This will also automatically handle figure numbering, creating anchor links and adding "Show Description" buttons. In future we hope to expand on this [with direct links to query data and SQL](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1138) so are asking for that information to be included in the markup.
 
 ### Charts, Images and Callout Figures examples
 
@@ -112,23 +113,25 @@ These can be created with the `figure_markup` macro (see examples below), which 
 
 Attribute    |Default value|Notes
 -------------|-------------|---------------------------------------------------
-image        |             | The filename of the image in the chapter directory
+image        |             | The filename of the fallback image in the chapter directory.
 link         | image       | Where to go when the image is clicked - by default this will be the image itself, but it is possible to override if you want to link somewhere else.
-video        |             | The full URL of any video (in which case the image becomes the fallback image for print)
-caption      |             | A short caption for the figure explaining the key points.
+video        |             | The full URL of any video (in which case the image becomes the fallback image for print).
+caption      |             | A short caption for the figure explaining the key points (see [above](#writing-good-figure-captions)).
 alt          | caption     | By default this uses the `caption` value, but an explicit `alt` attribute can be provided to remove HTML tags for example.
-description  |             | A short paragraph detailing the entire contents of the figure. This should supplement the caption with additional information and ideally explain most of the stats.
-chart_url    |             | The URL to the Google Sheets embed for this chart
+description  |             | A short paragraph detailing the entire contents of the figure (see [above](#writing-good-figure-descriptions)). This should supplement the caption with additional information and ideally explain most of the stats.
+chart_url    |             | The URL to the Google Sheets embed for this chart.
 sheets_gid   |             | New for 2020! This will be used in future to link directly to the datasheet tab for this figure.
 sql_file     |             | New for 2020! This will be used in future to link directly to the SQL query for this figure.
 width        | 600         | The width of the image - this will default to 600 if not provided so must be provided if different.
 height       | 371         | The height of the image - this will default to 371 if not provided so must be provided if different.
-video_width  | width       | The width of the video - defaults to same as image width
-video_height | height      | The height of the video - defaults to same as image height
-data_width   | width       | The width of the chart - defaults to same as image width
-data_height  | height      | The height of the chart - defaults to same as image height
-content      |             | The content for the call-out figures
-classes      |             | Additional classes to be provided to the callout figure (e.g. `big-number` or `really-big-number`)
+video_width  | width       | The width of the video - defaults to same as image width.
+video_height | height      | The height of the video - defaults to same as image height.
+data_width   | width       | The width of the chart - defaults to same as image width.
+data_height  | height      | The height of the chart - defaults to same as image height.
+content      |             | The content for the call-out figures.
+classes      |             | Additional classes to be provided to the callout figure (e.g. `big-number` or `really-big-number`).
+
+Be mindful to escape quotes (or switch between single and double quotes so you don't have to do this).
 
 #### Embedded Google Sheets examples
 
@@ -177,7 +180,7 @@ See [how this looks in the 2019 JavaScript chapter](https://almanac.httparchive.
 ```
 {{ figure_markup(
   image="js-processing-reddit.png",
-  alt='JavaScript processing times for reddit.com.',
+  alt="JavaScript processing times for reddit.com.",
   caption='JavaScript processing times for reddit.com. From <a href="https://v8.dev/blog/cost-of-javascript-2019">The cost of JavaScript in 2019</a>.',
   description="Bar chart showing 3 different devices: at the top a Pixel 3 has small amount on both the main thread and the worker thread of less than 400ms. For a Moto G4 it is approximately 900 ms on main thread and a further 300 ms on worker thread. And the final bar is an Alcatel 1X 5059D with over 2,000 ms on the main thread and over 500 ms on worker thread.",
   width=600,
@@ -186,7 +189,11 @@ See [how this looks in the 2019 JavaScript chapter](https://almanac.httparchive.
 }}
 ```
 
+Note the use of single quotes in the `caption` value to allow use of double quotes in the text.
+
 #### Image with different link example
+
+This allows you to link to a different tool, rather than just display the image in a larger format when clicked.
 
 See [how this looks in the 2019 Markup chapter](https://almanac.httparchive.org/en/2019/markup#fig-8)
 
@@ -201,6 +208,8 @@ See [how this looks in the 2019 Markup chapter](https://almanac.httparchive.org/
   )
 }}
 ```
+
+Again note the use of escaped double quotes for the description in this example.
 
 ##### YouTube embed example
 
@@ -219,6 +228,8 @@ See [how this looks in the 2019 Mobile Web chapter](https://almanac.httparchive.
   )
 }}
 ```
+
+Note the different widths and heights for the video and the image.
 
 #### Call out figure examples
 
@@ -254,9 +265,9 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 
 ### Table examples
 
-Tables can be written in HTML or Markdown. Complex tables should be written in HTML with appropriate `colspan`, `rowspan` and `scope` attributes.
+Tables can be written in HTML or Markdown. Complex tables should be written in HTML with appropriate `colspan`, `rowspan` and `scope` attributes, as shown below.
 
-The `figure_link` should be used to create figures names and other links.
+The `figure_link` macro should be used to create figures names and other links in the caption.
 
 #### Simple Markdown Table example
 
@@ -276,6 +287,10 @@ See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/
 ```
 
 #### Complex HTML Table example
+
+Headings should use `<th>` elements (except when empty when `<td></td>` should be used) and should be given `scope="colgroup"` or `scope="rowgroup">` attributes. `colspan` and `rowspan` can be used as appropriate.
+
+Again the `figure_link` macro should be used to create figures names and other links in the caption.
 
 See [how this looks in the 2019 Security chapter](https://almanac.httparchive.org/en/2019/security#fig-17)
 
@@ -323,7 +338,9 @@ We need still graphics of all the Google Sheets for devices where the embeds wil
 
 ![Chrome Dev Tools Google Sheets Graphic Element](https://user-images.githubusercontent.com/10931297/94041621-66e52f00-fdc2-11ea-95df-0876d1c7c6c7.png)
 
-Alternatively you can also use any browser extension that takes element screenshots like [HTML Elements Screenshot](https://chrome.google.com/webstore/detail/html-elements-screenshot/mckfdaahjhmnchjihljdiakamamondld?hl=en). Do not take screenshots manually as they typically are lower resolution and the dimensions will be off.
+Alternatively you can also use any browser extension that takes element screenshots like [HTML Elements Screenshot](https://chrome.google.com/webstore/detail/html-elements-screenshot/mckfdaahjhmnchjihljdiakamamondld?hl=en).
+
+Do not take screenshots manually as they typically are lower resolution and the dimensions will be off. Resolution is also poor in Google Sheets download options unfortunately so it should also not be used.
 
 Please run all screenshots through [TinyPNG.com](https://tinypng.com/) (which handles PNG and JPEG despite its name). We have a Calibre GitHub Action to automatically compress images raised in a Pull Request, but I find TinyPNG does a better compression job and images can be dragged on to it and downloaded in bulk to make this easy.
 
