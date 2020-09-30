@@ -41,11 +41,11 @@ In short - we all are!
 
 - Analysts should create the data from SQL queries of the HTTP Archive and CrUX datasets.
 - Authors should then review the data and pick which ones they would like to include in the chapter and provide some guidance on what format they want this presented in (chart, tables...etc.)
-- Authors should also pick external data sources (images, videos...etc.).
+- Authors should also select any external data sources (images, videos...etc.) from their experience as experts in the given topic. Images should be copied locally to the chapter directory in git and so authors should ensure they have permission to use any external images.
 - Analysts should then create the charts in Google Sheets, export the fallback images and add to Git, and provide the basic markup to the Authors as described below.
 - Authors should then add/review Captions and Descriptions as they are the writers not the Analysts.
 - Once a chapter is ready for review, Reviewers should review the figures and ensure they are technically correct and back up what is being stated in the text.
-- Editors should review Figures to ensure they are marked up correctly, are descriptive, easily understood by non-experts, and follow a consistent style across chapters.
+- Editors should review figures to ensure they are marked up correctly, are descriptive, easily understood by non-experts, and follow a consistent style across chapters.
 - Developers should add new functionality to make adding figures easier.
 
 ## Types of visuals in the Web Almanac
@@ -86,11 +86,11 @@ These are important for general readability, accessibility and SEO issues so aut
 
 ### Writing good figure Captions
 
-The Caption is the title of the figure, and also is used as the Alt-text (though it's possible to have different alt text too). The Caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML for `<code>` elements or source links (in which case a plain-text Alt attribute should be included too). Captions should be short - a sentence or two.
+The **caption** is the title of the figure, and also is used as the Alt-text (though it's possible to have different alt text too). The caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML for `<code>` elements or source links (in which case a plain-text Alt attribute should be included too). Captions should be short - a sentence or two.
 
 ### Writing good figure Descriptions
 
-The Description is a much more detailed piece of text, typically several sentences long. It is only required for images, videos and charts and not for tables. It should describe the contents of the figure for visually impaired users. Given that, try to break up really long sentences and use punctuation to give the listener/reader a chance to digest the description!
+The **description** is a much more detailed piece of text, typically several sentences long. It is only required for images, videos and charts and not for tables. It should describe the contents of the figure for visually impaired users. Given that, try to break up really long sentences and use punctuation to give the listener/reader a chance to digest the description!
 
 You should describe what the chart is showing and, where possible, include the actual statistics. You do not need to include the phrases "Picture of" or "Image of" as these will be announced by screen readers, but it can be helpful to explain the graph type (e.g. bar chart).
 
