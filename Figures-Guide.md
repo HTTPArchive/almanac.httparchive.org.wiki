@@ -86,7 +86,7 @@ These are important for general readability, accessibility and SEO issues so aut
 
 ### Writing good figure Captions
 
-The Caption is the title of the figure, and also is used as the Alt-text (though it's possible to have different alt test too). The Caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML for `<code>` elements or source links (in which case a plain text Alt attribute should be included too). Cations should be short - a sentence or two.
+The Caption is the title of the figure, and also is used as the Alt-text (though it's possible to have different alt text too). The Caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML for `<code>` elements or source links (in which case a plain-text Alt attribute should be included too). Captions should be short - a sentence or two.
 
 ### Writing good figure Descriptions
 
