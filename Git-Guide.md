@@ -193,10 +193,16 @@ You can use the below commands to reset your local fork to upsteam and then push
 
 ***Note you should ONLY do this if you are happy to lose all changes to your `main` branch and completely reset it as if you'd just forked it. If you have changes in flight on the `main` branch then you will need to either wait until they have been merged, or move them to a new branch before you can do a clean reset of `main`.***
 
+Check if upstream already exists:
+```
+git remove -v
+```
+
 Add an upstream remote, if not already added previously:
 ```
 git remote add upstream git@github.com:HTTPArchive/almanac.httparchive.org.git
 ```
+
 Then force reset your main branch:
 ```
 git fetch upstream
