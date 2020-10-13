@@ -41,7 +41,7 @@ In addition to explaining what the results mean, leave placeholders for visualiz
 
 ### Explaining the research methodology
 
-We will have a site-wide Methodology page that discusses our analytical approach at a high level. If your chapter makes use of specialized tools like Wappalyzer, Lighthouse, or the Chrome UX Report, it would be a good idea to mention that in a brief Methodology section of your chapter.
+We will have a site-wide Methodology page that discusses our analytical approach, including the sample population and tools used. If your chapter has any methodological edge cases or exceptions, for example having to query the September 2020 dataset rather than the standard August dataset, that would be important to mention. But don't feel that you need to reintroduce every tool or process used if readers will have already seen it in other chapters or if it's covered in the Methodology.
 
 
 ### General principles for technical writing
