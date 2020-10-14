@@ -54,27 +54,27 @@ We've a few different options for embedding figures (and [there are code samples
 
 ### Google Sheets
 
-As of this writing we use Google Sheets to gather the results of our analysis. We then make iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where sheets are not available depending on network and device capabilities. Additional information is provided in tables (see below).
+As of this writing we use Google Sheets to gather the results of our analysis. We then make iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where Sheets graphs are not loaded depending on network and device capabilities. Additional information is provided in tables (see below).
 
-Analysts are encouraged to present the data in the most readable and interesting way and a [Data Visualization Template Sheet](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit?ouid=100913442712895572649&usp=sheets_home&ths=true) has been created with various examples in the Web Almanac style. On top of this @rviscomi has created [a video to show you how to apply these to your data](https://youtu.be/U970L69sd0w?t=78) (about the 1min 20 seconds mark for chart example). See also examples form 2019 Web Almanac for [column bar charts](https://almanac.httparchive.org/en/2019/css#fig-1), [pie charts](https://almanac.httparchive.org/en/2019/css#fig-2), [scatter charts](https://almanac.httparchive.org/en/2019/css#fig-21), [percentage stacked bar chart](https://almanac.httparchive.org/en/2019/caching#fig-21) and more [complex bar charts with lots of data](https://almanac.httparchive.org/en/2019/performance#fig-1).
+Analysts are encouraged to present the data in the most readable and interesting way and a [Data Visualization Template Sheet](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit?ouid=100913442712895572649&usp=sheets_home&ths=true) has been created with various examples in the Web Almanac style. On top of this @rviscomi has created [a video to show you how to apply these to your data](https://youtu.be/U970L69sd0w?t=78) (about the 1min 20 seconds mark for chart example). See also examples from the 2019 Web Almanac for [column bar charts](https://almanac.httparchive.org/en/2019/css#fig-1), [pie charts](https://almanac.httparchive.org/en/2019/css#fig-2), [scatter charts](https://almanac.httparchive.org/en/2019/css#fig-21), [percentage stacked bar chart](https://almanac.httparchive.org/en/2019/caching#fig-21) and more [complex bar charts with lots of data](https://almanac.httparchive.org/en/2019/performance#fig-1).
 
 ### Tables
 
 Raw table data is also an option, either as an alternative to a graph, or as an additional figure to provide ease of access to the underlying statistics that make up a graph.
 
-Note: We do not insist on tables for all graphs for accessibility reasons, as the data sheets themselves are made available and linked from the chapters. Instead descriptive `alt` attributes, ARIA labels and ARIA descriptions are given in the chapters.
+Note: We do not insist on tables for all graphs (as some publications might for accessibility reasons), as the data sheets themselves are made available and linked from the chapters. Instead, accessibility is handled with descriptive `alt` attributes, ARIA labels and ARIA descriptions which are given in the chapters the the figure markup.
 
 ### Images / Video
 
-Other images or videos which are not made of our data, or which are created outside of Google Sheets, may also be included. Images should be added to the chapter directory, so they are hosted on our website. Credit and sources should be given, and authors should ensure they have permission to use the images. Videos should be hosted from YouTube where possible and a fallback image should be created.
+Other images or videos which are not made of our data, or which are created outside of Google Sheets (e.g. complex graphs that sheets can’t handle or other HTTP archive stats), may also be included. Images should be added to the chapter directory, so they are hosted on our website. Credit and sources should be given, and authors should ensure they have permission to use the images. Videos should be hosted from YouTube where possible and a fallback image should be created for our ebook.
 
 ### Call-out figures
 
-Call-out figures allow us to highlight key stats in each chapter and also help add a visual break to text. These are typically large text with a label ([example large stats](https://almanac.httparchive.org/en/2019/css#fig-13)), but can also be smaller text for large stats ([example smaller text](https://almanac.httparchive.org/en/2019/css#fig-22)).
+Call-out figures allow us to highlight key stats in each chapter and also help add a visual break to text. These are typically large text with a label ([example large stats](https://almanac.httparchive.org/en/2019/css#fig-13)), but can also be smaller text for longer stats ([example smaller text](https://almanac.httparchive.org/en/2019/css#fig-22)).
 
 ### More interactive visuals
 
-The Google Sheet embeds only give us limited interactivity (basically highlighting data on hover) and in 2020 we are looking at a more interactive visualization. This is being tracked in [issue 896](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896). Still deciding exactly what that will look like so please comment on that issue if you've a good candidate or any ideas on this!
+The Google Sheet embeds only give us limited interactivity (basically highlighting data on hover) and in 2020 we are looking at more interactive visualizations. This is being tracked in [issue 896](https://github.com/HTTPArchive/almanac.httparchive.org/issues/896). Still deciding exactly what that will look like so please comment on that issue if you've a good candidate or any ideas on this!
 
 ## Writing good captions and descriptions
 
