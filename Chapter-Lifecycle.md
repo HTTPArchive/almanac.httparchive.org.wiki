@@ -90,7 +90,7 @@ Authors and reviewers should review the results for comprehension and correctnes
 
 Once authors have a clear picture of the data for their chapter, they can start writing the content. Authors and reviewers may find it convenient to collaborate on the draft in a Google Doc.
 
-Chapters may have figures to help visualize the results. Analysts can create charts in Google Sheets, which they or the authors can paste into the Google Doc. All visualizations _must_ have accessible descriptions for the visually impaired. There is a style guide for data visualizations (color, font, size, etc) but it's ok to prototype this for drafting purposes.
+Chapters may have figures to help visualize the results. Analysts can create charts in Google Sheets, which they or the authors can paste into the Google Doc. All visualizations _must_ have accessible descriptions for the visually impaired. There is a style guide for data visualizations (color, font, size, etc) but it's ok to prototype this for drafting purposes. See the [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide) for detailed documentation on adding figures to a chapter.
 
 Peer reviewers should be iteratively giving technical feedback on the draft to ensure that the facts are correct and clearly communicated.
 
