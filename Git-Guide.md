@@ -38,7 +38,7 @@ This section will give some basic background to complete newbies to Git. Feel fr
 
 ### What is Git?
 
-Git is a *distributed version control system*. That mouthful basically means it's a way of keeping track of changes to our source code and other content - especially when many, many people are changing various parts of it. The *distributed* part of it is what makes Hit so interesting (and so complicated!) - there can be many copies of our code, and that can cause fun and games when trying to keep it in sync!
+Git is a *distributed version control system*. That mouthful basically means it's a way of keeping track of changes to our source code and other content - especially when many, many people are changing various parts of it. The *distributed* part of it is what makes Git so interesting (and so complicated!) - there can be many copies of our code, and that can cause fun and games when trying to keep it in sync!
 
 The original and primary copy of a code base (called a *repository* or *repo*) is hosted on a server (e.g. GitHub), people will be working on copies in their local machine, and people may have *forked* a copy of the repo to another one also hosted on the server - and then that forked copy may also be copied locally to your machine. Add in different branches in any of those copies and it can quickly become quite confusing.
 
