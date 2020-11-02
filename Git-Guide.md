@@ -326,7 +326,7 @@ As with lots of things in git, there are many ways to handle branches (including
 
 The other alternative is to just create a new folder and checkout the whole repo and manage it completely separately. This can be easier, safer and less confusing for those less familiar with git if working on a limited number of branches. However it doesn't scale very well and is not the way you're gonna get the most out of git so as soon as you go beyond a second branch I'd strongly encourage you get used to checking out between branches.
 
-I do encourage separate folders however if you have different repos (e.g. your do some of the main work on the HTTPArchive repo, and some work on your own fork) as switching repo that a folder points to, while also possible, is yet more confusing.
+I do encourage separate folders however if you have different repos (e.g. your do some of the main work on the HTTPArchive repo, and some work on your own fork) as switching repo that a folder points to, while also possible, is adding yet more confusion to the pile! 🙂
 
 ### Opening a Pull Request
 
