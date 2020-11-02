@@ -399,7 +399,7 @@ As mentioned above we **strongly** encourage contributors to help review pull re
 
 Even if a review pulls up nothing, it is important to approve the pull request - this indicates that it has been reviewed and is just as useful (if not more so) as commenting on code or making suggestions.
 
-Do also be conscious of how feedback will be read. We have many first time contributors who may not be as familiar with language (either programming language or English language!) so do try to avoid technical terms, colloquialism...etc. Though we are aware of [commonly used acronyms and terms in the Git world](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Git-Guide#glossary-of-terms) like LGTM (“Looks Good To Me”)
+Do also be conscious of how feedback will be read. We have many first time contributors who may not be as familiar with language (either programming language or English language!) so do try to avoid technical terms, colloquialism...etc. Though we are aware of [commonly used acronyms and terms in the Git world](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Git-Guide#glossary-of-terms) like LGTM (“Looks Good To Me”).
 
 Do be mindful as well that pull request authors have voluntarily spent time on this and we wish to encourage that and foster an inclusive environment. Offensive language is forbidden by our [code of conduct](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/CODE_OF_CONDUCT.md).
 
@@ -410,6 +410,8 @@ On that note, do also remember that code can be improved incrementally. Small ch
 And finally, we strongly encourage positive GitHub reactions - particular for new contributors. They give quick, encouraging, feedback and add a playful, fun tone:
 
 ![GitHub Heart and Rocket reactions](https://user-images.githubusercontent.com/10931297/89312722-7f14b980-d66f-11ea-90e3-5209d77e3105.png)
+
+We discourage the negative ones though (thumbs down 👎, or confused 😕). Better to add a comment (politely!) explaining your concerns and then if others agree with you, they can "thumbs up" your comment. This keeps things on a positive tone and also means your cause for concerns are fully understood.
 
 ## Glossary of terms
 
