@@ -21,6 +21,7 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
   - [Creating and working on a branch](#creating-and-working-on-a-branch)
     - [Committing Changes - To Vi or Not to Vi](#committing-changes---to-vi-or-not-to-vi)
     - [Keeping your branch up to date](#keeping-your-branch-up-to-date)
+    - [Switching between branches](#switching-between-branches)
   - [Opening a Pull Request](#opening-a-pull-request)
   - [Actioning feedback from pull requests](#actioning-feedback-from-pull-requests)
     - [Merge conflict checks](#merge-conflict-checks)
@@ -272,6 +273,60 @@ To merge changes from upstream main do the following:
 3. Merge the changes from upstream main into your branch - `git merge upstream/main`
 4. Commit the merge - `git commit -a`
 5. Push all your changes up to GitHub - `git push`
+
+
+#### Switching between branches
+
+Git allows working on several branches at once. This allows you to work on something else while you are stuck on one bit of work (waiting for answers, or pull request feedback, or you just fancy a break!). Use `git checkout` to switch between branches and use `git status` to ensure all your changes are committed when switching between branches.
+
+For example, let's say you are working on `feature1` branch:
+
+```
+git checkout main
+git pull
+git checkout -b feature1
+# Make some changes
+git commit -m "Commit my changes for feature1"
+# Make some more changes
+git commit -m "Commit some more changes for feature1"
+# Push changes to Github.com if you want to (always good to do this in case your computer dies!)
+git push
+...etc.
+```
+
+And then you want to take a break from `feature1`, in which case you should open a new branch - in most cases you want to branch from `main` again, and not from `feature1` branch so make sure you flip back to `main` again if this is the case:
+
+```
+# Check your branch is clean and everything has been committed
+git status
+# Create a new branch from main
+git checkout main
+git pull
+git checkout -b feature2
+# Make some changes and push
+git commit -m "Commit my changes for feature2"
+git push
+```
+
+You are now free to switch back to `feature1` if you want using `git checkout` (note you don't need the `-b` flag as that's only needed to create a new branch that doesn't exist, whereas just switching between branches that already exist don't need it):
+
+```
+git checkout feature1
+```
+
+And then switch back to `feature2` later:
+
+```
+git checkout feature2
+```
+
+The main concern with multiple branches like this is getting yourself confused! Using `git status` here is your friend to double check you're on the correct branch and all outstanding changes have been committed.
+
+As with lots of things in git, there are many ways to handle branches (including the `git branch` command), but I'd encourage you to stick with few commands and use `git checkout`, `git commit`, `git push`, `git pull` and `git status` as much as possible as you can do most things with those and it's already getting confusing 🙂
+
+The other alternative is to just create a new folder and checkout the whole repo and manage it completely separately. This can be easier, safer and less confusing for those less familiar with git if working on a limited number of branches. However it doesn't scale very well and is not the way you're gonna get the most out of git so as soon as you go beyond a second branch I'd strongly encourage you get used to checking out between branches.
+
+I do encourage separate folders however if you have different repos (e.g. your do some of the main work on the HTTPArchive repo, and some work on your own fork) as switching repo that a folder points to, while also possible, is yet more confusing.
 
 ### Opening a Pull Request
 
