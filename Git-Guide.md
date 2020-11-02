@@ -324,7 +324,7 @@ The primary concern with multiple branches like this is getting yourself confuse
 
 As with lots of things in Git, there are many ways to handle branches (including the `git branch` command), but I'd encourage you to stick with few commands and use `git checkout`, `git commit`, `git push`, `git pull` and `git status` as much as possible as you can do most things with those and it's already getting confusing!
 
-The other alternative is to just create a new folder and checkout the whole repo and manage it completely separately. This can be easier, safer and less confusing for those less familiar with Git if working on a limited number of branches. However it doesn't scale very well and is not the way you're gonna get the most out of Git so as soon as you go beyond a second branch I'd strongly encourage you get used to checking out between branches.
+The other alternative is to just create a new folder and clone the whole repo again and manage it completely separately. This can be easier, safer and less confusing for those less familiar with Git if working on a limited number of branches. However it doesn't scale very well and is not the way you're gonna get the most out of Git so as soon as you go beyond a second branch I'd strongly encourage you get used to checking out between branches.
 
 I do encourage separate folders however if you have different repos (e.g. your do some of the main work on the HTTPArchive repo, and some work on your own fork) as switching repo that a folder points to, while also possible, is adding yet more confusion to an already complex thing! 🙂
 
