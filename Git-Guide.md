@@ -175,7 +175,7 @@ To create your own Fork do the following:
 
 It is also **strongly** recommended **not** to work on the `main` branch of your forked repo. When creating a new branch you will usually branch from `main`, so once your `main` has extra changes in it, it is no longer possible (or at least easy!) to create a clean branch for other work.
 
-If you are only working on one thing at once, then using `main` in your fork may seem the quickest and easiest thing to do, but you'd be surprised how often you may want to pause that work for a bit and work on something else instead - and that's one of the advantages of using Git. For example if you are waiting on a pull request to be reviewed, you may want to work on another feature in the meantime on a fresh branch, which is completely independent of your other work. Or perhaps someone discovers an urgent, and easily fixed, bug in the code that you can quickly fix, before coming back to the current work.
+If you are only working on one thing at once, then using `main` in your fork may seem the quickest and easiest thing to do, but you'd be surprised how often you may want to pause that work for a bit and work on something else instead - and that's one of the advantages of using Git. For example if you are waiting on a pull request to be reviewed, you may want to work on another feature in the meantime on a fresh branch, which is completely independent of your other work. Or perhaps someone discovers an urgent, and easily fixed, bug in the code that you can quickly fix, before coming back to the current work. See the [Switching between branches](#switching-between-branches) section below for more info on how to switch branches.
 
 Working on a separate branch to `main` allows `main` to be kept in sync with upstream `main`, which allows new branches to be created more easily. It also allows you to merge upstream `main` into your branch periodically more easily. It also keeps your history of changes without a long history on each future pull request. Finally, it also also you to completely reset your `main` back to the same as upstream if you get it completely messed up, without losing any history in other branches.
 
@@ -294,12 +294,12 @@ git push
 ...etc.
 ```
 
-And then you want to take a break from `feature1`, in which case you should open a new branch - in most cases you want to branch from `main` again, and not from `feature1` branch so make sure you flip back to `main` again if this is the case:
+And then you want to take a break from `feature1`, in which case you should open a new branch - in most cases you want to branch from `main` again, and not from `feature1` branch so make sure you flip back to `main` again if this is the case. If working on a fork, you should also check your `main` is up to date first - see the [Resynching your main branch to upstream](#resyncing-your-main-branch-to-upstream) section above.
 
 ```
 # Check your branch is clean and everything has been committed
 git status
-# Create a new branch from main
+# Create a new branch from main (note I've not included the resyncing of main to upstream here for forks)
 git checkout main
 git pull
 git checkout -b feature2
@@ -320,20 +320,20 @@ And then switch back to `feature2` later:
 git checkout feature2
 ```
 
-The main concern with multiple branches like this is getting yourself confused! Using `git status` here is your friend to double check you're on the correct branch and all outstanding changes have been committed.
+The primary concern with multiple branches like this is getting yourself confused! Using `git status` here is your friend to double check you're on the correct branch and all outstanding changes have been committed.
 
-As with lots of things in Git, there are many ways to handle branches (including the `git branch` command), but I'd encourage you to stick with few commands and use `git checkout`, `git commit`, `git push`, `git pull` and `git status` as much as possible as you can do most things with those and it's already getting confusing 🙂
+As with lots of things in Git, there are many ways to handle branches (including the `git branch` command), but I'd encourage you to stick with few commands and use `git checkout`, `git commit`, `git push`, `git pull` and `git status` as much as possible as you can do most things with those and it's already getting confusing!
 
 The other alternative is to just create a new folder and checkout the whole repo and manage it completely separately. This can be easier, safer and less confusing for those less familiar with Git if working on a limited number of branches. However it doesn't scale very well and is not the way you're gonna get the most out of Git so as soon as you go beyond a second branch I'd strongly encourage you get used to checking out between branches.
 
-I do encourage separate folders however if you have different repos (e.g. your do some of the main work on the HTTPArchive repo, and some work on your own fork) as switching repo that a folder points to, while also possible, is adding yet more confusion to the pile! 🙂
+I do encourage separate folders however if you have different repos (e.g. your do some of the main work on the HTTPArchive repo, and some work on your own fork) as switching repo that a folder points to, while also possible, is adding yet more confusion to an already complex thing! 🙂
 
 ### Opening a Pull Request
 
 Once you are finished making changes, you should take the following steps to open a pull request back to the original repo to accept your code into the Web Almanac:
 
 1. Merge in any changes that happened to the Web Almanac code since you branches (see above).
-2. Run all the automated tests if making code changes - `pytest` if changing Python code and `npm run test` to test every page on the website.
+2. Run all the automated tests if making website code changes - `pytest` if changing Python code and `npm run test` to test every page on the website (note you don't need to do this to make SQL or chapter edits as GitHub will run these tests for you).
 3. Make sure all your changes are pushed to GitHub.
 4. Open a pull request in GitHub.
 5. If the pull request closes an issue then you can add "Close #123" or "Fixes #123" in the first comment and GitHub will automatically close issue #123 when the pull request is merged. If it doesn't fully close the issue, then you should instead say something like "Makes progress on #123" which will create a link on original issue but not close it.
@@ -365,7 +365,7 @@ And then opening the `Lint Code Base` line will show the full details.
 
 ![Lint Action Results](https://user-images.githubusercontent.com/10931297/89307520-17f40680-d669-11ea-8297-70ac7b84d403.png)
 
-In this case the README.md file must begin with a heading and not launch straight into the text. Fix the problem, commit and push to resolve the issue.
+In this case the `README.md` file must begin with a heading and not launch straight into the text. Fix the problem (e.g. by adding a header in this case), commit and push to rerun the tests and resolve the issue.
 
 Some of the linting suggestions may come across as pedantic but they are important as they ensure a sense of consistency across our code base and reduce the chance of errors or misunderstandings.
 
