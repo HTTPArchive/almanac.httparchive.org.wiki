@@ -68,7 +68,7 @@ If not, then for Windows I recommend installing and using [Git Bash](https://git
 
 ### Git Repos
 
-A Git *Repository* or *Repo* is a collection on all the code that makes up a project. Well that's not strictly true as a project may also depend on other programs and libraries, but typically they are not stored in the project repo - only the code specific to this project is stored in the repo along with config files that are used to install any necessary libraries to run the code and instead installed (e.g. using a command like `npm install` for node modules).
+A Git *Repository* or *Repo* is a collection of all the code that makes up a project. Well that's not strictly true as a project may also depend on other programs and libraries, but typically they are not stored in the project repo - only the code specific to this project is stored in the repo along with config files that are used to install any necessary libraries to run the code and instead installed (e.g. using a command like `npm install` for node modules).
 
 The Web Almanac repo is available on GitHub at: https://github.com/HTTPArchive/almanac.httparchive.org However, some of the analyst may also be working on one of the other HTTP Archive repos for example to implement [custom metrics](https://github.com/HTTPArchive/legacy.httparchive.org/tree/master/custom_metrics) to gather extra information during the crawl that we will use for analysis.
 
@@ -322,9 +322,9 @@ git checkout feature2
 
 The main concern with multiple branches like this is getting yourself confused! Using `git status` here is your friend to double check you're on the correct branch and all outstanding changes have been committed.
 
-As with lots of things in git, there are many ways to handle branches (including the `git branch` command), but I'd encourage you to stick with few commands and use `git checkout`, `git commit`, `git push`, `git pull` and `git status` as much as possible as you can do most things with those and it's already getting confusing 🙂
+As with lots of things in Git, there are many ways to handle branches (including the `git branch` command), but I'd encourage you to stick with few commands and use `git checkout`, `git commit`, `git push`, `git pull` and `git status` as much as possible as you can do most things with those and it's already getting confusing 🙂
 
-The other alternative is to just create a new folder and checkout the whole repo and manage it completely separately. This can be easier, safer and less confusing for those less familiar with git if working on a limited number of branches. However it doesn't scale very well and is not the way you're gonna get the most out of git so as soon as you go beyond a second branch I'd strongly encourage you get used to checking out between branches.
+The other alternative is to just create a new folder and checkout the whole repo and manage it completely separately. This can be easier, safer and less confusing for those less familiar with Git if working on a limited number of branches. However it doesn't scale very well and is not the way you're gonna get the most out of Git so as soon as you go beyond a second branch I'd strongly encourage you get used to checking out between branches.
 
 I do encourage separate folders however if you have different repos (e.g. your do some of the main work on the HTTPArchive repo, and some work on your own fork) as switching repo that a folder points to, while also possible, is adding yet more confusion to the pile! 🙂
 
