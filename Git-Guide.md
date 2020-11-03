@@ -266,7 +266,7 @@ So, in summary `vi` method is preferred but can be more complicated to those not
 
 It is also recommended to merge any changes that have happened to the Web Almanac code (in its `main` branch) into your branch periodically in case it affects your code, and particularly important to do this just before opening a PR.
 
-To merge changes from upstream main do the following:
+To merge changes into a forked repo from upstream `main` do the following:
 
 1. Commit any changes in the branch you are working on.
 2. Update you local copy of `upstream` - `git fetch upstream`
@@ -274,6 +274,13 @@ To merge changes from upstream main do the following:
 4. Commit the merge - `git commit -a`
 5. Push all your changes up to GitHub - `git push`
 
+Or to merge from a branch on the main repo do the following:
+
+1. Commit any changes in the branch you are working on.
+2. Update you local copy of `main` - `git fetch main`
+3. Merge the changes from upstream main into your branch - `git merge main`
+4. Commit the merge - `git commit -a`
+5. Push all your changes up to GitHub - `git push`
 
 #### Switching between branches
 
