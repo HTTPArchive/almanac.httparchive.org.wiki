@@ -277,7 +277,7 @@ To merge changes into a forked repo from upstream `main` do the following:
 Or to merge from a branch on the main repo do the following:
 
 1. Commit any changes in the branch you are working on.
-2. Update you local copy of `main` - `git fetch main`
+2. Update you local copy of `main` - `git fetch origin main`
 3. Merge the changes from upstream main into your branch - `git merge main`
 4. Commit the merge - `git commit -a`
 5. Push all your changes up to GitHub - `git push`
