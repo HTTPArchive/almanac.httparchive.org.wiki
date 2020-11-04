@@ -19,6 +19,7 @@ We want well-presented figures that are consistent throughout the chapters and a
   - [Writing good figure Captions](#writing-good-figure-captions)
   - [Writing good figure Descriptions](#writing-good-figure-descriptions)
 - [How to embed figures in the chapters](#how-to-embed-figures-in-the-chapters)
+  - [Publishing interactive charts](#publishing-interactive-charts)
   - [Charts, Images and Callout Figures examples](#charts-images-and-callout-figures-examples)
     - [Embedded Google Sheets examples](#embedded-google-sheets-examples)
       - [Standard size embed making use of defaults](#standard-size-embed-making-use-of-defaults-example)
@@ -106,6 +107,20 @@ For more detailed graphs where listing all the data points is not feasible (or e
 ## How to embed figures in the chapters
 
 Jinja2 macros have been created to make it as easy as possible to embed figures in a consistent fashion, while avoiding complex markup or repetitive coding. This will also automatically handle figure numbering, creating anchor links and adding "Show Description" buttons. In future we hope to expand on this [with direct links to query data and SQL](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1138) so are asking for that information to be included in the markup.
+
+### Publishing interactive charts
+
+Charts embedded in chapters may be made interactive by referencing a URL provided by Google Sheets. This URL is referenced by the figure attribute named `chart_url` (more info on these attributes in the section below). Each chart must be manually "published" to generate the corresponding interactive URL:
+
+1. Navigate to the results sheet containing the chart
+2. Click on the three-dot menu in the top right corner of the chart
+3. Select "Publish chart"
+4. Click "Publish"
+5. Use the URL in the "Link" tab as the value of the `chart_url` attribute
+
+![Screenshot of a published chart in Sheets](https://user-images.githubusercontent.com/1120896/98178695-31585900-1ecb-11eb-877f-e599a5c067d8.png)
+
+You will need edit access to the sheet to be able to publish a chart. Request edit access and ping rviscomi@ if you need urgent access.
 
 ### Charts, Images and Callout Figures examples
 
