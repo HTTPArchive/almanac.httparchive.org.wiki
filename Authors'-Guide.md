@@ -55,3 +55,74 @@ The [Google Developer Documentation Style Guide](https://developers.google.com/s
 - [writing inclusive documentation](https://developers.google.com/style/inclusive-documentation)
 
 If all chapter authors and reviewers follow these guidelines, the Almanac will have a consistent style and unified voice.
+
+## Submitting your chapter
+
+Once you've written your chapter you should submit the chapter in a pull request. Each chapter is written in Markdown ([GitHub flavor](https://guides.github.com/features/mastering-markdown/))
+
+### Metadata to add at the top of your chapters.
+
+The first few lines are a set of metadata about the chapter, in `metadata: value` format. The Example for the 2019 HTTP/2 chapter is shown below:
+
+```yml
+---
+part_number: IV
+chapter_number: 20
+title: HTTP/2
+description: HTTP/2 chapter of the 2019 Web Almanac covering adoption and impact of HTTP/2, HTTP/2 Push, HTTP/2 Issues, and HTTP/3.
+authors: [bazzadp]
+reviewers: [bagder, rmarx, dotjs]
+analysts: [paulcalvano]
+translators: []
+discuss: 1775
+results: https://docs.google.com/spreadsheets/d/1z1gdS3YVpe8J9K3g2UdrtdSPhRywVQRBz5kgBeqCnbw/
+queries: 20_HTTP_2
+featured_quote: HTTP/2 was the first major update to the main transport protocol of the web in nearly 20 years. It arrived with a wealth of expectations&colon; it promised a free performance boost with no downsides. More than that, we could stop doing all the hacks and work arounds that HTTP/1.1 forced us into, due to its inefficiencies. Bundling, spriting, inlining, and even sharding domains would all become anti-patterns in an HTTP/2 world, as improved performance would be provided by default. This chapter examines how this relatively new technology has fared in the real world.
+featured_stat_1: 95%
+featured_stat_label_1: Users who can use HTTP/2
+featured_stat_2: 27.83%
+featured_stat_label_2: Requests with HTTP/2 prioritisation issues
+featured_stat_3: 8.38%
+featured_stat_label_3: Sites supporting QUIC
+published: 2019-11-11T00:00:00.000Z
+last_updated: 2020-11-04T00:00:00.000Z
+---
+
+## Introduction
+HTTP/2 was the first major updat
+```
+
+This meta data is used to generate the chapter and also display the featured chapter section for this chapter on the Web Almanac Home Page. Please include a short bio for each author as shown. Reviewers, analysts and translators don't get bios (sorry!).
+
+### Formatting information for your chapter
+
+After the metadata your chapter should start with in the Introduction heading as shown above. There is no need to include the Chapter Title, Hero Image nor Table of Contents - these will automatically be generated.
+
+Please include paragraphs on single lines and do not format to 80-character widths. This makes tracking edits more difficult and leads to different line numbers in translations. The web almanac can deal with very long lines 😀
+
+Good example
+```
+## Introduction
+This is sentence. So this this. And this.
+
+This is a new paragraph.
+```
+
+Bad example
+```
+## Introduction
+This is sentence.
+So this this.
+And this.
+
+This is a new paragraph that
+has been formatted into fixed
+widths.
+```
+
+### Images, Figures and Tables
+
+Please see our [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide) as to how to markup figures and images.
+
+Images should be included in the repo in the `src/static/images/{year}/` folder and each image should be given a meaningful name (e.g. `durable-storage-estimate-usage.png` rather than `13_01.png`).
+
