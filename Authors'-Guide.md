@@ -95,6 +95,26 @@ HTTP/2 was the first major updat
 
 This meta data is used to generate the chapter and also display the featured chapter section for this chapter on the Web Almanac Home Page. Please include a short bio for each author as shown. Reviewers, analysts and translators don't get bios (sorry!).
 
+#### Metadata field descriptions
+
+`part_number`: Part "I", "II", "III", or "IV" corresponding to your chapter issue. For example, the heading of the [Page Weight issue](https://github.com/HTTPArchive/almanac.httparchive.org/issues/919) specifies that the chapter is in part IV.
+`chapter_number `: The sequential chapter number. Also listed in the chapter issue and assigned by the project leads.
+`title`: The title of the chapter. This will be used in the H1 of the page, document title, and social metadata. Also listed in the chapter issue.
+`description`: A short description of the chapter for SEO and social sharing. Try to keep it to 50-160 characters.
+`authors`: Contributor IDs for each author. Authors should be listed in order of their contributions, starting with the lead author. Authors who write/contribute more to the chapter should be listed before those who contribute less as a courtesy. If authors other than the lead roughly contribute equally, list authors alphabetically by last name. Contributor IDs are the property names in the `contributors` field of the annual config file, for example `rviscomi` in [2020.json](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/src/config/2020.json).
+`reviewers`: Similar to the `authors` field, list reviewers in order of contributions or alphabetically.
+`analysts`: Similarly, list analysts in order of their contributions or alphabetically.
+`translators`: You get the idea.
+`discuss`: This is the discussion topic ID for the chapter. Discussion topics are created by the project leads and live in the [HTTP Archive forum](https://discuss.httparchive.org/c/web-almanac/web-almanac-2020/15). Feel free to leave this blank if you don't know your topic ID. For example, the 2020 CSS chapter URL is https://discuss.httparchive.org/t/chapter-1-css/2037, which has a topic ID of `2037`.
+`results`: This is the public spreadsheet containing all of the results for your chapter's analysis. This is listed in the chapter issue.
+`queries`: This is the GitHub repository directory name in which your SQL files are stored. All SQL files live under the `sql/<year>/<chapter>` path and only the `<chapter>` part is required here, for example `01_CSS`.
+`<author_id>_bio`: Bio for each author in the `authors` field. Your bio is useful to help readers understand why you're qualified to write this chapter, so focus on your professional experiences but feel free to personalize it. Markup is supported for links but be aware that all of your social URLs are also displayed here based on your contributor file metadata, so no need to repeat it. This is shown at the bottom of the chapter.
+`featured_quote`: Pick a line from the chapter (lightly edited is ok) that really captures its essence. This is used on the home page to feature the chapter and draw readers in, so make it hooky and interesting. Try to limit it to 200 characters so it will fit in a tweet with a link. We may explore options to actually make it easier to tweet it from within the chapter.
+`featured_stat_[1,2,3]`: A numeric value that will be shown in large font on the home page to draw readers in. For example if the stat is "99% of pages include the color blue" this value should only be `99%`. Up to 3 featured stats supported.
+`featured_stat_label_[1,2,3]`: The corresponding description to be down with the stat value above. In the example given, the value label should be `Pages that include the color blue`.
+`published`: The datestamp when the chapter was first released. This is mostly used for SEO. Use YYYY-MM-DD format and append `T00:00:00.000Z`, the exact time isn't important.
+`last_updated`: The datestamp when the chapter was last modified. This is used to help get content updated in search engines. Same format as `published`.
+
 ### Formatting information for your chapter
 
 After the metadata your chapter should start with in the Introduction heading as shown above. There is no need to include the Chapter Title, Hero Image nor Table of Contents - these will automatically be generated.
