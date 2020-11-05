@@ -113,7 +113,7 @@ This meta data is used to generate the chapter and also display the featured cha
 - `featured_stat_[1,2,3]`: A numeric value that will be shown in large font on the home page to draw readers in. For example if the stat is "99% of pages include the color blue" this value should only be `99%`. Up to 3 featured stats supported.
 - `featured_stat_label_[1,2,3]`: The corresponding description to be down with the stat value above. In the example given, the value label should be `Pages that include the color blue`.
 - `published`: The datestamp when the chapter was first released. This is mostly used for SEO. Use YYYY-MM-DD format and append `T00:00:00.000Z`, the exact time isn't important.
-- `last_updated`: The datestamp when the chapter was last modified. This is used to help get content updated in search engines. Same format as `published`.
+- `last_updated`: The datestamp when the chapter was last modified. This is used to help get content updated in search engines. Same format as `published`. Set it the same date initially and it will automatically be updated after edits are accepted in GitHub.
 
 ### Formatting information for your chapter
 
