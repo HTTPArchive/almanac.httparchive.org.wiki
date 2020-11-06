@@ -86,4 +86,5 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Ensure there are no inline styles (`<p style="...">`) - use classes instead to abide by our [Content Security Policy](https://github.com/HTTPArchive/almanac.httparchive.org/issues/984).
 * Submit a PR with the author as a reviewer
 * Handle any linting or generation errors automatically run on the PR.
+* Use a Jinja comment starting with `TODO` so it's annotated in the markdown file, easily discoverable, and not included in the HTML output. For example: `{# TODO: Link directly to the relevant Accessibility section. #}`.
 
