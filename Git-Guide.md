@@ -422,7 +422,7 @@ We discourage the negative ones though (thumbs down 👎, or confused 😕). Bet
 
 ## GitHub Desktop
 
-GitHub Desktop ia a Windows and MacOS app that provides a visual interface to GitHub. It reduces the need to use and understand Git via the command line.
+GitHub Desktop is a Windows and MacOS app that provides a visual interface to GitHub. It reduces the need to use and understand Git via the command line.
 
 This section will provide some tips on performing some common tasks via the GitHub Desktop
 
@@ -440,7 +440,7 @@ If you have not done already, you will want to clone a copy of the [almanac.http
 
 ### Navigating GitHub Desktop
 
-Once you have cloned repositiories you will be able to select them via the "Current repository" toolbar button, just under the menu on the left. By default the sidebar will show you what edits have been made to the repository, and the main section shows actions you may want to perform.
+Once you have cloned repositories you will be able to select them via the "Current repository" toolbar button, just under the menu on the left. By default the sidebar will show you what edits have been made to the repository, and the main section shows actions you may want to perform.
 
 ![current repository](https://user-images.githubusercontent.com/4947018/98428030-9b514800-20ef-11eb-84cf-3736fe4b867f.png)
 
@@ -452,19 +452,49 @@ Over time the original repository will get updated and your copy will become out
 
 ### Making your own edits (creating a branch)
 
-You want to create your own branch before you start to change the HTTP Archive repository. You do not have permission to edit the 'main' branch. A branch is a way for you to group your own edits so you can later submit (push) then for review. Then, when they are approved, they will get merged back into the main branch.
+You want to create your own branch before you start to change the HTTP Archive repository as you do not have permission to edit the 'main' branch. A branch is a way for you to group your own edits so you can later submit (push) them for review. Then, when they are approved, they will get merged back into the main branch.
 
-Before creating a branch, make sure your repository is up to date (see above).
+Before creating a branch, make sure your currently on the 'main' branch and it is up to date (see above).
 
-If you click on the "Current branch" tab in the toolbar you will see all the public branches in play. To create your own branch, enter a new name in the textbox at the top and click "New branch". I'd recomend following the naming style used be the existing branches. In my case I used the chapter name, year, then reason. e.g. 'seo-2020-demo'
+If you click on the "Current branch" tab in the toolbar you will see all the public branches in play. To create your own branch, enter a new name in the textbox at the top and click the "Create new branch" button. I'd recommend following the naming style used be the existing branches. In my case I used the chapter name, year, then reason. e.g. 'seo-2020-demo'
 
 ![create branch](https://user-images.githubusercontent.com/4947018/98428181-31856e00-20f0-11eb-910a-1fa0c6b57d18.png)
 
-### Committing your edits
+### Publishing your branch
 
-Every once in a while you want to store and document your changes. This can help you or others in the future. You also have to commit before you can share your changes with anyone. You can quickly commit your current edits via the form to the bottom left. 
+At the moment your branch is only known to you. If you want others to see it, then you need to publish it. GitHub Desktop will prompt you to do that.
 
-### Publishing your edits (creating a branch)
+![publish](https://user-images.githubusercontent.com/4947018/98428481-98efed80-20f1-11eb-9fc1-ec0abfb214b3.png)
+
+Once published you and others can select your branch on the GitHub website.
+
+![branch website](https://user-images.githubusercontent.com/4947018/98428559-ff750b80-20f1-11eb-9321-ed013b73b9b0.png)
+
+### Editing your branch
+
+You can edit the repository using your favourite editor. As you edit, GitHub Desktop will show you what changes you have made.
+
+![edits](https://user-images.githubusercontent.com/4947018/98428720-bbced180-20f2-11eb-93cd-3872dd38ff8e.png)
+
+Note that you can change branches at any time, but I suggest you commit and push any edits before you switch as things can get confusing (see next). If you are working with multiple branches, always keep an eye out to make sure your on the right one when working.
+
+### Committing and pushing your edits to the web
+
+Every once in a while you want to store and document your changes. This can help you or others in the future. You also have to commit before you can share (push) your changes with anyone. You can quickly commit your current edits via the form to the bottom left. 
+
+![commit](https://user-images.githubusercontent.com/4947018/98428832-49122600-20f3-11eb-8c46-450f4ac8a752.png)
+
+Once you have commits you will be prompted to push those commits to GitHub. I typically do this straight after committing. 
+
+![push to web](https://user-images.githubusercontent.com/4947018/98428942-c178e700-20f3-11eb-9e0c-f742deb844fc.png)
+
+### Getting your changes accepted
+
+At this point you have a branch with edits committed and everything pushed to GitHub. Once you are happy with your work, you want it to be reviewed, approved and merged back into the main repository.
+
+At this point I switch back to the website, as it is there you will be communicating with reviewers. Th get this stage started you need to create a pull request. On the website, make sure your branch is selected, then click the Pull request link and follow the instructions. This will notify the reviewers who will help you to get your changes live.
+
+![pull web](https://user-images.githubusercontent.com/4947018/98429145-e6218e80-20f4-11eb-9a43-d7fc44534fa7.png)
 
 ## Glossary of terms
 
