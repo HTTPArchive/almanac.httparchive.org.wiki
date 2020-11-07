@@ -432,7 +432,7 @@ First make sure you have Git installed. See our section on [Installing Git](#ins
 
 You can then download the install file from [GitHub Desktop](https://desktop.github.com/), with further instructions from their [Installing and configuring GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/installing-and-configuring-github-desktop) document. Your main tasks  will be to [Authenticate with GitHub](https://docs.github.com/en/free-pro-team@latest/desktop/installing-and-configuring-github-desktop/authenticating-to-github) and [Configuring Git for GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/installing-and-configuring-github-desktop/configuring-git-for-github-desktop) so that the systems know who you are.
 
-### Cloaning the HTTP Archive 
+### Cloning the HTTP Archive 
 
 If you have not done already, you will want to cloan a copy of the [almanac.httparchive.org](https://github.com/HTTPArchive/almanac.httparchive.org) into your computer. The simplest way is to follow [Cloning a repository from GitHub to GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/contributing-and-collaborating-using-github-desktop/cloning-a-repository-from-github-to-github-desktop) where you go to the repository on the website and select "Open with GitHub Desktop". This will open a window where you can click "Clone" and the job will be done.
 
@@ -445,6 +445,8 @@ Once you have cloaned repositiories you will be able to select them via the "Cur
 
 Over time the original repository will get updated and your copy will become out of date. GitHub Desktop will highlight if your repository is out of date, with an option to pull any changes from the origin so that you have the latest versions.  
 
+![pull origin](https://user-images.githubusercontent.com/4947018/98427731-32b59b80-20ee-11eb-8003-61077c87ed0e.png)
+
 ### Making your own edits (creating a branch)
 
 You want to create your own branch before you start to change the HTTP Archive repository. You do not have permission to edit the 'main' branch. A branch is a way for you to group your own edits so you can later submit (push) then for review. Then, when they are approved, they will get merged back into the main branch.
@@ -453,7 +455,7 @@ Before creating a branch, make sure your repository is up to date (see above).
 
 If you click on the "Current branch" tab in the toolbar you will see all the public branches in play. To create your own branch, enter a new name in the textbox at the top and click "New branch". I'd recomend following the naming style used be the existing branches. In my case I used the chapter name, year, then reason. e.g. 'seo_2020_canonical_queries'
 
-### Commiting your edits
+### Committing your edits
 
 Every once in a while you want to store and document your changes. This can help you or others in the future. You also have to commit before you can share your changes with anyone. You can quickly commit your current edits via the form to the bottom left. 
 
