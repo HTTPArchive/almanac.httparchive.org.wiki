@@ -464,7 +464,7 @@ Over time the original repository will get updated and your copy will become out
 
 You want to create your own branch before you start to change the HTTP Archive repository as you do not have permission to edit the 'main' branch. A branch is a way for you to group your own edits so you can later submit (push) them for review. Then, when they are approved, they will get merged back into the main branch.
 
-Before creating a branch, make sure your currently on the 'main' branch and it is up to date (see above).
+Before creating a branch, make sure you're currently on the 'main' branch and it is up to date (see above).
 
 If you click on the "Current branch" tab in the toolbar you will see all the public branches in play. To create your own branch, enter a new name in the textbox at the top and click the "Create new branch" button. I'd recommend following the naming style used be the existing branches. In my case I used the chapter name, year, then reason. e.g. 'seo-2020-demo'
 
@@ -486,7 +486,7 @@ You can edit the repository using your favourite editor. As you edit, GitHub Des
 
 ![edits](https://user-images.githubusercontent.com/4947018/98428720-bbced180-20f2-11eb-93cd-3872dd38ff8e.png)
 
-Note that you can change branches at any time, but I suggest you commit and push any edits before you switch as things can get confusing (see next). If you are working with multiple branches, always keep an eye out to make sure your on the right one when working.
+Note that you can change branches at any time, but I suggest you commit and push any edits (see next) before you switch as things can get confusing. If you are working with multiple branches, always keep an eye out to make sure you're on the right one when working.
 
 ### Committing and pushing your edits to the web
 
@@ -502,7 +502,7 @@ Once you have commits you will be prompted to push those commits to GitHub. I ty
 
 At this point you have a branch with edits committed and everything pushed to GitHub. Once you are happy with your work, you want it to be reviewed, approved and merged back into the main repository.
 
-At this point I switch back to the website, as it is there you will be communicating with reviewers. Th get this stage started you need to create a pull request. On the website, make sure your branch is selected, then click the Pull request link and follow the instructions. This will notify the reviewers who will help you to get your changes live.
+For this I switch back to the website, as it is there you will be communicating with reviewers. To get this stage started you need to create a pull request. Go to the [repository on the GitHub website](https://github.com/HTTPArchive/almanac.httparchive.org), make sure your branch is selected, then click the Pull request link and follow the instructions. This will notify the reviewers who will help you to get your changes live.
 
 ![pull web](https://user-images.githubusercontent.com/4947018/98429145-e6218e80-20f4-11eb-9a43-d7fc44534fa7.png)
 
