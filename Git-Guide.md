@@ -434,12 +434,15 @@ You can then download the install file from [GitHub Desktop](https://desktop.git
 
 ### Cloning the HTTP Archive 
 
-If you have not done already, you will want to cloan a copy of the [almanac.httparchive.org](https://github.com/HTTPArchive/almanac.httparchive.org) into your computer. The simplest way is to follow [Cloning a repository from GitHub to GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/contributing-and-collaborating-using-github-desktop/cloning-a-repository-from-github-to-github-desktop) where you go to the repository on the website and select "Open with GitHub Desktop". This will open a window where you can click "Clone" and the job will be done.
+If you have not done already, you will want to clone a copy of the [almanac.httparchive.org](https://github.com/HTTPArchive/almanac.httparchive.org) into your computer. The simplest way is to follow [Cloning a repository from GitHub to GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/contributing-and-collaborating-using-github-desktop/cloning-a-repository-from-github-to-github-desktop) where you go to the repository on the website and select "Open with GitHub Desktop". This will open a window where you can click "Clone" and the job will be done.
 
+![clone web](https://user-images.githubusercontent.com/4947018/98427862-e3bc3600-20ee-11eb-9e90-70ab8e6407ad.png)
 
 ### Navigating GitHub Desktop
 
-Once you have cloaned repositiories you will be able to select them via the "Current repository" toolbar button, just under the menu on the left. By default the sidebar will show you what edits have been made to the repository, and the main section shows actions you may want to perform.
+Once you have cloned repositiories you will be able to select them via the "Current repository" toolbar button, just under the menu on the left. By default the sidebar will show you what edits have been made to the repository, and the main section shows actions you may want to perform.
+
+![current repository](https://user-images.githubusercontent.com/4947018/98428030-9b514800-20ef-11eb-84cf-3736fe4b867f.png)
 
 ### Updating your repository (Pull origin)
 
@@ -453,7 +456,9 @@ You want to create your own branch before you start to change the HTTP Archive r
 
 Before creating a branch, make sure your repository is up to date (see above).
 
-If you click on the "Current branch" tab in the toolbar you will see all the public branches in play. To create your own branch, enter a new name in the textbox at the top and click "New branch". I'd recomend following the naming style used be the existing branches. In my case I used the chapter name, year, then reason. e.g. 'seo_2020_canonical_queries'
+If you click on the "Current branch" tab in the toolbar you will see all the public branches in play. To create your own branch, enter a new name in the textbox at the top and click "New branch". I'd recomend following the naming style used be the existing branches. In my case I used the chapter name, year, then reason. e.g. 'seo-2020-demo'
+
+![create branch](https://user-images.githubusercontent.com/4947018/98428181-31856e00-20f0-11eb-910a-1fa0c6b57d18.png)
 
 ### Committing your edits
 
