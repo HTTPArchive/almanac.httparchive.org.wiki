@@ -29,6 +29,16 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
     - [Code review feedback](#code-review-feedback)
   - [Draft pull requests](#draft-pull-requests)
   - [Reviewing pull requests](#reviewing-pull-requests)
+- [GitHub Desktop](#github-desktop)  
+  - [Installing GitHub Desktop](#installing-github-desktop)
+  - [Cloning the HTTP Archive](#cloning-the-http-archive)  
+  - [Navigating GitHub Desktop](#navigating-github-desktop)
+  - [Updating your repository (Pull origin)](#updating-your-repository-pull-origin)
+  - [Making your own edits (creating a branch)](#making-your-own-edits-creating-a-branch)
+  - [Publishing your branch](#publishing-your-branch)
+  - [Editing your branch](#editing-your-branch)
+  - [Committing and pushing your edits to the web](#committing-and-pushing-your-edits-to-the-web)
+  - [Getting your changes accepted](#getting-your-changes-accepted)
 - [Glossary of terms](#glossary-of-terms)
 
 
