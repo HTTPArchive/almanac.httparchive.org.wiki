@@ -60,7 +60,7 @@ GitHub is not Git, but it is one of the most commonly used instances of Git and 
 
 In this Wiki I've tried to differentiate between Git concepts and commands and those specific to GitHub. Other instances of Git that you might be familiar with, or use in work or other projects, include GitLab and BitBucket. They have many of the same features as GitHub.
 
-GitHub also have a graphical front end tool called [GitHub Desktop](https://desktop.github.com/) for working on on Git locally and syncing it back to GitHub. At the moment that is not covered in this guide (though we would love to add it if any user of it feels like writing it up!).
+GitHub also have a graphical front end tool called [GitHub Desktop](https://desktop.github.com/) for working on on Git locally and syncing it back to GitHub. Check out the [GitHub Desktop](#github-desktop) section for tips on how to use it.
 
 The Web Almanac makes extensive use of GitHub to help us manage the project and allow all the many disparate contributors to collaborate easily.
 
