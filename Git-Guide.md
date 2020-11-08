@@ -509,7 +509,7 @@ For this I switch back to the website, as it is there you will be communicating 
 
 ### Working with the Web Almanac
 
-You will have to use the Web Almanac if you want to make changes to things like the custom metrices which are run during the monthly crawl. Using this repository is a bit more complex as you have to fork it to your own account, make a branch on your fork, make edits, then push your branch back to the original.
+You will have to use the Web Almanac if you want to make changes to things like the custom metrics which are run during the monthly crawl. Using this repository is a bit more complex as you have to fork it to your own account, make a branch on your fork, make edits, then push your branch back to the original.
 
 #### Forking the Web Almanac
 
