@@ -39,6 +39,7 @@ Many of the contributors may not be familiar with Git and it can be a confusing 
   - [Editing your branch](#editing-your-branch)
   - [Committing and pushing your edits to the web](#committing-and-pushing-your-edits-to-the-web)
   - [Getting your changes accepted](#getting-your-changes-accepted)
+  - [Working with the Web Almanac](#working-with-the-web-almanac)
 - [Glossary of terms](#glossary-of-terms)
 
 
@@ -505,6 +506,44 @@ At this point you have a branch with edits committed and everything pushed to Gi
 For this I switch back to the website, as it is there you will be communicating with reviewers. To get this stage started you need to create a pull request. Go to the [repository on the GitHub website](https://github.com/HTTPArchive/almanac.httparchive.org), make sure your branch is selected, then click the Pull request link and follow the instructions. This will notify the reviewers who will help you to get your changes live.
 
 ![pull web](https://user-images.githubusercontent.com/4947018/98429145-e6218e80-20f4-11eb-9a43-d7fc44534fa7.png)
+
+### Working with the Web Almanac
+
+You will have to use the Web Almanac if you want to make changes to things like the custom metrices which are run during the monthly crawl. Using this repository is a bit more complex as you have to fork it to your own account, make a branch on your fork, make edits, then push your branch back to the original.
+
+#### Forking the Web Almanac
+
+You should only need to do this once. It creates a connected copy of the repository in your account. Go to the [Web Almanac web page](https://github.com/HTTPArchive/legacy.httparchive.org) and click on the Fork button (top right) to start the process.
+
+![fork](https://user-images.githubusercontent.com/4947018/98453664-b4b7ca00-21ab-11eb-9fea-43c81fe5a497.png)
+
+Once completed you will see a copy of the repository in your own repository list.
+
+#### Cloning the Web Almanac
+
+Once you have the forked repository you can clone it to your machine. This is done in the same way as [before](#cloning-the-http-archive), the difference is you clone from the repository in your account. 
+
+![clone fork](https://user-images.githubusercontent.com/4947018/98453867-ddd95a00-21ad-11eb-8853-92c0bd3555b2.png)
+
+#### Keeping the forked repository up to date
+
+The main/master branch of your fork should be kept in sync with the original repository (rebased). Especially before you create any branches to make edits. Details on how to do this are in the [Resyncing your main branch to upstream](#resyncing-your-main-branch-to-upstream) section. Note that this repository uses 'master' and not 'main'. It involves opening a cmd prompt and running commands. These are the commands I ended up using to rebase my repository:
+
+```
+cd C:\Users\tony\Documents\GitHub\legacy.httparchive.org
+
+#git remote add upstream /url/to/original/repo
+git fetch upstream
+git checkout master
+git reset --hard upstream/master  
+git push origin master --force 
+```
+
+#### Making your own edits
+
+This is done in the exact same way as [before](#making-your-own-edits-creating-a-branch). Create a branch from your master (make sure master is up to date using the above process), publish the branch, edit the files in the branch, commit your edits, push back to GitHub. 
+
+With a forked repository the process to get your edits accepted is about the same as [before](#getting-your-changes-accepted). Go to the web page for your copy of the repository and create a pull request.
 
 ## Glossary of terms
 
