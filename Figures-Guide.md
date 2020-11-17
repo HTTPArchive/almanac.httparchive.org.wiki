@@ -67,7 +67,7 @@ Note: We do not insist on tables for all graphs (as some publications might for 
 
 ### Images / Video
 
-Other images or videos which are not made of our data, or which are created outside of Google Sheets (e.g. complex graphs that sheets can’t handle or other HTTP archive stats), may also be included. Images should be added to the chapter directory, so they are hosted on our website. Credit and sources should be given, and authors should ensure they have permission to use the images. Videos should be hosted from YouTube where possible and a fallback image should be created for our ebook.
+[Other images](https://almanac.httparchive.org/en/2019/mobile-web#fig-3) or [videos](https://almanac.httparchive.org/en/2019/mobile-web#fig-2) which are not made of our data, or which are created outside of Google Sheets (e.g. complex graphs that sheets can’t handle or other [HTTP archive stats](https://almanac.httparchive.org/en/2019/http2#fig-2)), may also be included. Images should be added to the chapter directory, so they are hosted on our website. Credit and sources should be given, and authors should ensure they have permission to use the images. Videos should be hosted from YouTube where possible and a fallback image should be created for our ebook.
 
 ### Call-out figures
 
@@ -87,7 +87,7 @@ These are important for general readability, accessibility and SEO issues so aut
 
 ### Writing good figure Captions
 
-The **caption** is the title of the figure, and also is used as the Alt-text (though it's possible to have different alt text too). The caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML for `<code>` elements or source links (in which case a plain-text Alt attribute should be included too). Captions should be short - a sentence or two.
+The **caption** is the title of the figure, and also is used as the `alt` text (though it's possible to have different `alt` text too). The caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML or Markdown for `<code>` elements or source links (in which case a plain-text `alt` attribute should be included too). Captions should be short - a sentence or two.
 
 ### Writing good figure Descriptions
 
