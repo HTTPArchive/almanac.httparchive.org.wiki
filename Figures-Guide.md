@@ -55,15 +55,15 @@ We've a few different options for embedding figures (and [there are code samples
 
 ### Google Sheets
 
-As of this writing we use Google Sheets to gather the results of our analysis. We then make iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where Sheets graphs are not loaded depending on network and device capabilities. Additional information is provided in tables (see below).
+As of this writing we use Google Sheets to gather the results of our analysis. We then make iframes embeds of the graphs it produces to give interactive visuals on hover ([example](https://almanac.httparchive.org/en/2019/css#fig-1)). These are supplemented by fallback images where Sheets graphs are not loaded depending on network and device capabilities (e.g. on mobile we use the fallback images). Additional information can be provided in tables (see below).
 
-Analysts are encouraged to present the data in the most readable and interesting way and a [Data Visualization Template Sheet](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit?ouid=100913442712895572649&usp=sheets_home&ths=true) has been created with various examples in the Web Almanac style (note annoyingly you need Edit access to this sheet to be able to copy these template layouts into your own Sheet - please request this if needed). On top of this @rviscomi has created [a video to show you how to apply these to your data](https://youtu.be/U970L69sd0w?t=78) (about the 1min 20 seconds mark for chart example). See also examples from the 2019 Web Almanac for [column bar charts](https://almanac.httparchive.org/en/2019/css#fig-1), [pie charts](https://almanac.httparchive.org/en/2019/css#fig-2), [scatter charts](https://almanac.httparchive.org/en/2019/css#fig-21), [percentage stacked bar chart](https://almanac.httparchive.org/en/2019/caching#fig-21) and more [complex bar charts with lots of data](https://almanac.httparchive.org/en/2019/performance#fig-1).
+Analysts are encouraged to present the data in the most readable and interesting way and a [Data Visualization Template Sheet](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit?ouid=100913442712895572649&usp=sheets_home&ths=true) has been created with various examples in the Web Almanac style (note annoyingly you need Edit access to this sheet to be able to copy these template layouts into your own Sheet - please request this if needed). On top of this [@rviscomi](https://github.com/rviscomi) has created [a video to show you how to apply these to your data](https://youtu.be/U970L69sd0w?t=78) (about the 1min 20 seconds mark for chart example). See also examples from the 2019 Web Almanac for [column bar charts](https://almanac.httparchive.org/en/2019/css#fig-1), [pie charts](https://almanac.httparchive.org/en/2019/css#fig-2), [scatter charts](https://almanac.httparchive.org/en/2019/css#fig-21), [percentage stacked bar chart](https://almanac.httparchive.org/en/2019/caching#fig-21) and more [complex bar charts with lots of data](https://almanac.httparchive.org/en/2019/performance#fig-1).
 
 ### Tables
 
 Raw table data is also an option, either as an alternative to a graph, or as an additional figure to provide ease of access to the underlying statistics that make up a graph.
 
-Note: We do not insist on tables for all graphs (as some publications might for accessibility reasons), as the data sheets themselves are made available and linked from the chapters. Instead, accessibility is handled with descriptive `alt` attributes, ARIA labels and ARIA descriptions which are given in the chapters the the figure markup.
+Note: We do not insist on tables for all graphs (as some publications might for accessibility reasons), as the data sheets themselves are made available and linked from the chapters. Instead, accessibility is handled with descriptive `alt` attributes, ARIA labels and ARIA descriptions which are given in the chapters in the figure markup.
 
 ### Images / Video
 
@@ -87,7 +87,7 @@ These are important for general readability, accessibility and SEO issues so aut
 
 ### Writing good figure Captions
 
-The **caption** is the title of the figure, and also is used as the `alt` text (though it's possible to have different `alt` text too). The caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML or Markdown for `<code>` elements or source links (in which case a plain-text `alt` attribute should be included too). Captions should be short - a sentence or two.
+The **caption** is the title of the figure, and also is used as the `alt` text (though it's possible to have different `alt` text too). The caption should explain what the figure is (e.g. "HTTP version usage for home pages."). It can include HTML or Markdown for `<code>` elements or source links (in which case a plain-text `alt` attribute should be included too as there's some question as to whether `alt` attributes should include HTML so we choose not to). Captions should be short - a sentence or two.
 
 ### Writing good figure Descriptions
 
@@ -120,7 +120,7 @@ Charts embedded in chapters may be made interactive by referencing a URL provide
 
 ![Screenshot of a published chart in Sheets](https://user-images.githubusercontent.com/1120896/98178695-31585900-1ecb-11eb-877f-e599a5c067d8.png)
 
-You will need edit access to the sheet to be able to publish a chart. Request edit access and ping rviscomi@ if you need urgent access.
+You will need edit access to the sheet to be able to publish a chart. Request edit access and ping [@rviscomi](https://github.com/rviscomi) if you need urgent access.
 
 ### Charts, Images and Callout Figures examples
 
@@ -128,8 +128,8 @@ These can be created with the `figure_markup` macro (see examples below), which 
 
 Attribute    |Default value|Notes
 -------------|-------------|---------------------------------------------------
-image        |             | The filename of the fallback image in the chapter directory.
-link         | image       | Where to go when the image is clicked - by default this will be the image itself, but it is possible to override if you want to link somewhere else.
+image        |             | The filename of the fallback image in the chapter directory. A fallback image for any Google Embeds must be provided for mobile.
+link         | image       | Where to go when the image is clicked - by default this will be the image itself, but it is possible to override if you want to link somewhere else. See [example of why you might do this below](#image-with-different-link-example).
 video        |             | The full URL of any video (in which case the image becomes the fallback image for print).
 caption      |             | A short caption for the figure explaining the key points (see [above](#writing-good-figure-captions)).
 alt          | caption     | By default this uses the `caption` value, but an explicit `alt` attribute can be provided to remove HTML tags for example.
@@ -143,8 +143,8 @@ video_width  | width       | The width of the video - defaults to same as image 
 video_height | height      | The height of the video - defaults to same as image height.
 data_width   | width       | The width of the chart - defaults to same as image width.
 data_height  | height      | The height of the chart - defaults to same as image height.
-content      |             | The content for the call-out figures.
-classes      |             | Additional classes to be provided to the callout figure (e.g. `big-number` or `really-big-number`).
+content      |             | The content for [call-out figures](#call-out-figures) - not required for Google Sheet images, videos or images.
+classes      |             | Additional classes to be provided to the callout figure (e.g. `big-number` or `really-big-number`)  - not required for Google Sheet images, videos or images.
 
 Be mindful to escape quotes (or switch between single and double quotes so you don't have to do this).
 
@@ -161,7 +161,7 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
   description="Bar chart showing the popularity of direction values ltr and rtl. ltr is used by 32% of desktop pages and 40% of mobile pages. rtl is used by 32% of desktop pages and 36% of mobile pages.",
   chart_url="https://docs.google.com/spreadsheets/d/e/2PACX-1vQO5CabwLwQ5Lj1_9bbEFnFM1qEqCorymaBHrcaNiMSJ7sYDKHUI5iish5VAS-SxN447UTW-1-5-OjE/pubchart?oid=136847988&format=interactive",
   sheets_gid="693111191",
-  sql_file="02_12.sql"
+  sql_file="direction-popularity.sql"
   )
 }}
 ```
@@ -181,7 +181,7 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
   width=600,
   height=415,
   sheets_gid="1987870596",
-  sql_file="02_06b.sql"
+  sql_file="color-usage.sql"
   )
 }}
 ```
@@ -204,7 +204,7 @@ See [how this looks in the 2019 JavaScript chapter](https://almanac.httparchive.
 }}
 ```
 
-Note the use of single quotes in the `caption` value to allow use of double quotes in the text.
+Note the use of single quotes in the `caption` value to allow use of double quotes in the text, and note the shorter `alt` attribute without the link to the source.
 
 #### Image with different link example
 
@@ -303,7 +303,7 @@ See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/
 
 #### Complex HTML Table example
 
-Headings should use `<th>` elements (except when empty when `<td></td>` should be used) and should be given `scope="colgroup"` or `scope="rowgroup">` attributes. `colspan` and `rowspan` can be used as appropriate.
+Headings should use `<th>` elements (except when empty when `<td></td>` should be used as `<th></th>` is invalid HTML) and should be given `scope="colgroup"` or `scope="rowgroup">` attributes. `colspan` and `rowspan` can be used as appropriate.
 
 Again the `figure_link` macro should be used to create figures names and other links in the caption.
 
@@ -349,13 +349,13 @@ See [how this looks in the 2019 Security chapter](https://almanac.httparchive.or
 
 ## How to take screenshots of Google Sheet graphics
 
-We need still graphics of all the Google Sheets for devices where the embeds will not show (e.g. Mobile Devices). I find the easiest way is to use the newly added [Capture node Screenshot](https://developers.google.com/web/updates/2020/08/devtools#capture-node-screenshot) in Chrome Dev Tools (Chrome 86 so in Chrome Canary at this time of writing). Only issue with this is that Sheets disables right click so you have to hunt for the chart in Element tab of Dev tools - searching for the chart title works. You want the inner element with a width and height style:
+We need still graphics of all the Google Sheets for devices where the embeds will not show (e.g. Mobile Devices). I find the easiest way is to use [Capture node Screenshot](https://developers.google.com/web/updates/2020/08/devtools#capture-node-screenshot) functionality in Chrome Dev Tools (Chrome 86 at least needed). Only issue with this is that Sheets disables right click so you have to hunt for the chart in Element tab of Dev tools - searching for the chart title works. You want the inner element with a width and height style:
 
 ![Chrome Dev Tools Google Sheets Graphic Element](https://user-images.githubusercontent.com/10931297/94041621-66e52f00-fdc2-11ea-95df-0876d1c7c6c7.png)
 
 Alternatively you can also use any browser extension that takes element screenshots like [HTML Elements Screenshot](https://chrome.google.com/webstore/detail/html-elements-screenshot/mckfdaahjhmnchjihljdiakamamondld?hl=en).
 
-Do not take screenshots manually as they typically are lower resolution and the dimensions will be off. Resolution is also poor in Google Sheets download options unfortunately so it should also not be used.
+Do not take screenshots manually as they typically are lower resolution and the dimensions will be off. Resolution is also poor in Google Sheets download options unfortunately, so it should also not be used.
 
 Please run all screenshots through [TinyPNG.com](https://tinypng.com/) (which handles PNG and JPEG despite its name). We have a Calibre GitHub Action to automatically compress images raised in a Pull Request, but I find TinyPNG does a better compression job and images can be dragged on to it and downloaded in bulk to make this easy.
 
