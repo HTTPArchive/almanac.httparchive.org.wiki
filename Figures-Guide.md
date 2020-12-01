@@ -359,4 +359,4 @@ Do not take screenshots manually as they typically are lower resolution and the 
 
 Please run all screenshots through [TinyPNG.com](https://tinypng.com/) (which handles PNG and JPEG despite its name). We have a Calibre GitHub Action to automatically compress images raised in a Pull Request, but I find TinyPNG does a better compression job and images can be dragged on to it and downloaded in bulk to make this easy.
 
-Images should be given description names, and not `fig1.png` (note this was used for some chapters last year, but trying to give more descriptive names this year).
+Images should be given description names, and not `fig1.png` (note this was used for some chapters last year, but trying to give more descriptive names this year). We used `chapterslug-descriptive-name.png` file names using dashes rather than underscores (e.g `seo-canonical-implementation-method.png` or `http2-h2-usage.png`)
