@@ -89,4 +89,5 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Use a Jinja comment starting with `TODO` so it's annotated in the markdown file, easily discoverable, and not included in the HTML output. For example: `{# TODO: Link directly to the relevant Accessibility section. #}`.
 * Check previous years chapters table of contents and flag to authors if any messing pieces, to ensure they didn't accidentally leave out an important section
 * Check print version (add `?print` to URL) to ensure all images load (check for console errors is the easiest way of checking this).
+* Convert tables of numbers from markdown to markup with `<td class="numeric">` to ensure that the numbers are right-aligned for legibility
 
