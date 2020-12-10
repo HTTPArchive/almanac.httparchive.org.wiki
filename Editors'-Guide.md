@@ -60,7 +60,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * You can edit for conciseness, but be conscious that authors have spent considerably time on this and will likely question any large cuts. That's not to say they shouldn't be edited down.
 * If in doubt on how a word is written, check out the [word list](https://developers.google.com/style/word-list).
 * Acronyms should be written out in full first time they are used and be conscious of the table of contents generated for the chapter if it's full of acronyms, as that may be the first thing the reader sees.
-* Check for common typos: javascript should be JavaScript, webpage should be web page, webserver should be web server.
+* Check for common typos: javascript should be JavaScript, webpage should be web page, webserver should be web server, Brotli should be with capital B, Gzip should be capital G when talking aboutn the formar, lowercase g when talking about the verb (to gzip something), the file format and the program.
 * Check for proper hyphenation of [third-party](https://github.com/HTTPArchive/almanac.httparchive.org/issues/339) and first-party: with hyphen for adjective (e.g. third-party performance, third-party assets) and without for noun ("The biggest third party...").
 * Ensure the required meta data is at the top (check a 2019 chapter for what that is)
 * Check headings - should start with an H2 introduction (`## Introduction`, and not `## Intro`), as the chapter generator will add the H1 chapter title. All other headings should be H2 - H6. Look at the table of contents in generated version to ensure the headings are at correct level.
