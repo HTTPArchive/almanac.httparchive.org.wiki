@@ -11,7 +11,7 @@ Third Parties  | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   
 SEO            | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 Accessibility  | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 Performance    | ✓ |   |   |   |   |   |   |   |   | ✓ |   |   |   |   |   |
-Privacy        | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+Privacy        | ✓ |   |   |   |   |   |   |   | ✓ |   |   |   |   |   |   |
 Security       | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 Mobile Web     | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 Capabilities   | ✓ |   |   | ✓ |   | ✓ |   |   | ✓ |   |   |   |   |   |   |
