@@ -10,45 +10,7 @@ The total commitment is approximately **20 hours of work** over 6 months.
 
 ### How to join
 
-Using the list below, simply choose a chapter in which you're experienced and interested, and leave a comment asking to join. Issues marked with the [Help Wanted: Reviewers](https://github.com/HTTPArchive/almanac.httparchive.org/labels/help%20wanted%3A%20reviewers) label are actively looking for new contributors, so don't be shy!
-
-#### Page Content
-
-- [JavaScript](https://github.com/HTTPArchive/almanac.httparchive.org/issues/897)
-- [CSS](https://github.com/HTTPArchive/almanac.httparchive.org/issues/898)
-- [Markup](https://github.com/HTTPArchive/almanac.httparchive.org/issues/899)
-- [Media](https://github.com/HTTPArchive/almanac.httparchive.org/issues/900)
-- [Third Parties](https://github.com/HTTPArchive/almanac.httparchive.org/issues/901)
-- [Fonts](https://github.com/HTTPArchive/almanac.httparchive.org/issues/902)
-- [Cookies  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/903)
-- [WebAssembly  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/877)
-- [JAMstack  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/878)
-
-#### User Experience
-
-- [Performance](https://github.com/HTTPArchive/almanac.httparchive.org/issues/905)
-- [Security](https://github.com/HTTPArchive/almanac.httparchive.org/issues/906)
-- [Accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/issues/907)
-- [SEO](https://github.com/HTTPArchive/almanac.httparchive.org/issues/908)
-- [PWA](https://github.com/HTTPArchive/almanac.httparchive.org/issues/909)
-- [Mobile Web](https://github.com/HTTPArchive/almanac.httparchive.org/issues/910)
-- [Design  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/911)
-- [Capabilities 🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/912)
-- [Privacy  🆕](https://github.com/HTTPArchive/almanac.httparchive.org/issues/913)
-
-#### Content Publishing
-
-- [Ecommerce](https://github.com/HTTPArchive/almanac.httparchive.org/issues/914)
-- [CMS](https://github.com/HTTPArchive/almanac.httparchive.org/issues/915)
-
-#### Content Distribution
-
-- [Compression](https://github.com/HTTPArchive/almanac.httparchive.org/issues/916)
-- [Caching](https://github.com/HTTPArchive/almanac.httparchive.org/issues/917)
-- [CDN](https://github.com/HTTPArchive/almanac.httparchive.org/issues/918)
-- [Page Weight](https://github.com/HTTPArchive/almanac.httparchive.org/issues/919)
-- [Resource Hints](https://github.com/HTTPArchive/almanac.httparchive.org/issues/920)
-- [HTTP/2](https://github.com/HTTPArchive/almanac.httparchive.org/issues/921)
+Fill out the [2021 interest form](https://forms.gle/VRBFegGAP7d99Bhp7) and select "Reviewer" as your team of interest. We'll be reaching out to everyone in mid-2021 when it's time to start planning the next edition.
 
 ## Resources
 
