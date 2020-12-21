@@ -8,7 +8,7 @@ Analysts are responsible for researching the stats and trends used throughout th
 - Data validation: about 6 hours finalizing queries, running them against the dataset, and building a spreadsheet of results for the rest of the content team to review. This phase typically occurs in July-September.
 - Content writing: about 2 hours reviewing the drafts to ensure that the results are being interpreted correctly. This phase typically occurs in September-October.
 
-The total commitment is approximately **12 hours of work** per chapter, spread over 6 months.
+The total commitment is approximately **30 hours of work** per chapter, spread over 6 months.
 
 ### How to join
 
