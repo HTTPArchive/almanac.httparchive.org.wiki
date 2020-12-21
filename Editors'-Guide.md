@@ -10,7 +10,7 @@ There are 20+ chapters and, depending on their length, editing may take up to **
 
 ### How to join
 
-Leave a comment on the [Call for Editors](https://github.com/HTTPArchive/almanac.httparchive.org/issues/922) issue.
+Editing for the 2020 edition is still ongoing. Leave a comment on the [Call for Editors](https://github.com/HTTPArchive/almanac.httparchive.org/issues/922) issue to join the team. If you'd like to participate as an editor in 2021, fill out the [2021 interest form](https://forms.gle/VRBFegGAP7d99Bhp7) and select "Editor" as your team of interest. We'll be reaching out to everyone in mid-2021 when it's time to start planning the next edition.
 
 ## Copyediting
 
