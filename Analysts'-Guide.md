@@ -12,7 +12,7 @@ The total commitment is approximately **30 hours of work** per chapter, spread o
 
 ### How to join
 
-Browse the chapters tagged with the [Help Wanted: Analysts](https://github.com/HTTPArchive/almanac.httparchive.org/labels/help%20wanted%3A%20analysts) label and if any topics seem especially interesting to you, simply leave a comment in the issue to be added to the team. Issues marked with this label are actively looking for new contributors, so don't be shy!
+Fill out the [2021 interest form](https://forms.gle/VRBFegGAP7d99Bhp7) and select "Analyst" as your team of interest. We'll be reaching out to everyone in mid-2021 when it's time to start planning the next edition.
 
 ## Expensing queries
 
