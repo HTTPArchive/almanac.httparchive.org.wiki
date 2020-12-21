@@ -10,8 +10,8 @@ Media          |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
 Third Parties  | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 SEO            | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 Accessibility  | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-Performance    | ✓ |   |   |   |   |   |   |   |   | ✓ |   |   |   |   |   |
-Privacy        | ✓ |   |   |   |   | ✓ |   |   |   |   |   |   |   |   |   |
+Performance    | ✓ |   |   |   |   | ✓ |   |   |   | ✓ |   |   |   |   |   |
+Privacy        | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 Security       | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 Mobile Web     | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
 Capabilities   | ✓ |   |   | ✓ |   | ✓ |   |   | ✓ |   |   |   |   |   |   |
