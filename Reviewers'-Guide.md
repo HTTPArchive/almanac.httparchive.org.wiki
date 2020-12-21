@@ -6,7 +6,7 @@ If you're considering becoming a peer reviewer of a Web Almanac chapter, you're 
 - Data validation: about 1 hour working with authors and data analysts to validate that the results pulled from the dataset align with your expectations. This phase is meant to catch analysis bugs early so we can rerun queries and ensure that your chapter is methodologically valid. This phase typically occurs in August-September.
 - Content writing: about 7 hours working with authors to revise the contents of the chapter for technical correctness. This phase typically occurs in October-November.
 
-The total commitment is approximately **10 hours of work** over 6 months.
+The total commitment is approximately **20 hours of work** over 6 months.
 
 ### How to join
 
