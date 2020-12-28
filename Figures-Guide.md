@@ -301,6 +301,8 @@ See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/
 </figure>
 ```
 
+Note there needs to be a blank line between the table markdown and the figcaption (so that the markdown convertor knows the table has finished)
+
 #### Complex HTML Table example
 
 Headings should use `<th>` elements (except when empty when `<td></td>` should be used as `<th></th>` is invalid HTML) and should be given `scope="colgroup"` or `scope="rowgroup">` attributes. `colspan` and `rowspan` can be used as appropriate.
@@ -331,21 +333,23 @@ See [how this looks in the 2019 Security chapter](https://almanac.httparchive.or
         <td><code>__Secure-</code></td>
         <td>640</td>
         <td>628</td>
-        <td>0.01%</td>
-        <td>0.01%</td>
+        <td class="numeric" >0.01%</td>
+        <td class="numeric" >0.01%</td>
       </tr>
       <tr>
         <td><code>__Host-</code></td>
         <td>154</td>
         <td>157</td>
-        <td>0.00%</td>
-        <td>0.00%</td>
+        <td class="numeric">0.00%</td>
+        <td class="numeric" >0.00%</td>
       </tr>
     </tbody>
   </table>
 <figcaption>{{ figure_link(caption="Cookie prefix usage.", sheets_gid="1184654637", sql_file="08_38.sql") }}</figcaption>
 </figure>
 ```
+
+Note there does not need to be a blank line between the table and the figcaption for complex tables.
 
 ## How to take screenshots of Google Sheet graphics
 
