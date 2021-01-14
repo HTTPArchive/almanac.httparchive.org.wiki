@@ -50,7 +50,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Copy and paste the body of the chapter into Word.
 * Select the whole text and set Language to US English.
 * Run a spell and grammar check, and make any necessary changes in Markdown.
-* Do a global search any change smart quote to standard quotes for consistency (“ -> ", ” -> ", ‘ -> ', ’ -> ').
+* Do a global search any change smart quote to standard quotes for consistency (“ -> ", ” -> ", ‘ -> ', ’ -> ') - see [point Authors to #1485 for any discussion on this](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1485)
 * Check all instances of "it's" to ensure they mean "it is", and if not it should be "its" without apostrophe. In fact I find it better to explicitly change this to "it is" where appropriate.
 * Actually read the chapter now and make the edits.
 * Split up large paragraphs.
@@ -67,6 +67,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Ensure the required meta data is at the top (check a 2019 chapter for what that is)
 * Check headings - should start with an H2 introduction (`## Introduction`, and not `## Intro`), as the chapter generator will add the H1 chapter title. All other headings should be H2 - H6. Look at the table of contents in generated version to ensure the headings are at correct level.
 * Headings should be sentence case, that is only have first word, proper nouns and acronyms capitalized (e.g. `## How do cache TTLs compare to resource age?`).
+* Headings should have at least one sentence and not be empty (so called ["Stacked headings"](https://pressbooks.bccampus.ca/technicalwriting/chapter/headings/), which are used to group headings but don't have any content themselves). "A heading is like a chapter title; it must have at least a sentence of information below it.  Stacked headings can indicate inefficient organization of information."
 * Ensure there is a Conclusion (`## Conclusion`) and ask Author for one if not, for consistency.
 * Check internal links. They should be of the form `[JavaScript](./javascript) chapter` with a `./` reference, and the link should be on the chapter text itself but not the word "chapter". It is also acceptable to link related text (e.g. `It is important for your website not to be [slow](./performance)`). Make sure no trailing slashed in chapter text (e.g. `./performance/`). Cross year links should be of the form `in the [2019 JavaScript chapter](../2019/javascript)`
 * Check if more internal links could be added - it is good to reference the other Almanac pages.
