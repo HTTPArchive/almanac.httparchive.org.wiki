@@ -50,7 +50,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Copy and paste the body of the chapter into Word.
 * Select the whole text and set Language to US English.
 * Run a spell and grammar check, and make any necessary changes in Markdown.
-* Do a global search any change smart quote to standard quotes for consistency (“ -> ", ” -> ", ‘ -> ', ’ -> ') - see [point Authors to #1485 for any discussion on this](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1485)
+* Do a global search any change smart quote to standard quotes for consistency (“ -> ", ” -> ", ‘ -> ', ’ -> ') - these will automatically be converted again on the site build [point Authors to #1485 for any discussion on this](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1485)
 * Check all instances of "it's" to ensure they mean "it is", and if not it should be "its" without apostrophe. In fact I find it better to explicitly change this to "it is" where appropriate.
 * Actually read the chapter now and make the edits.
 * Split up large paragraphs.
