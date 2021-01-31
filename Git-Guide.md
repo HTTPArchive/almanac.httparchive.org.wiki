@@ -207,7 +207,7 @@ You can use the below commands to reset your local fork to upsteam and then push
 
 Check if upstream already exists:
 ```
-git remove -v
+git remote -v
 ```
 
 Add an upstream remote, if not already added previously:
