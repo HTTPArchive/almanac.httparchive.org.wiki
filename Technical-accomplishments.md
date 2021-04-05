@@ -26,7 +26,7 @@ It also brings UX and testing challenges as the different languages will have [d
 
 In line with our ethos, we do not assume that all our readers will be running the latest browsers and have access to all the most recently released features that we use on this site. This means that, although we encourage use of new features in JavaScript and CSS, we ensure the site is useable and content is readable even on browsers and devices that do not support these.
 
-At the end of the day, the content is what is most important about this website and that should be easily rendered by even the most basic browser. Any nice features, for either out users, or to make development easier for ourselves on top of that, is secondary to that. So we encourage latest features, 
+At the end of the day, the content is what is most important about the website and that should be easily rendered by even the most basic browser. Any nice features, for either our users, or to make development easier for ourselves on top of that, is secondary to that. So we encourage making use of the latest features, but not to be dependent on them.
 
 At present the site works well on any of the currently commonly used browsers, right back to Internet Explorer 11 - though those browsers may miss out on some of the nicer features like our Fonts, our [fancy index sidebars](https://github.com/HTTPArchive/almanac.httparchive.org/issues/454), or our [contributor filters](https://almanac.httparchive.org/en/2019/contributors?teams=developers). Some of these would be possible to add even in older browsers, but we feel are not essential and this increases complexity and risk of errors. The important point is the main site and content is available.
 
