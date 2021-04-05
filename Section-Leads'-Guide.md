@@ -8,6 +8,20 @@ The level of effort may vary for section leads depending on the number and compl
 
 The total commitment is approximately **40 hours of work** over 6 months.
 
+### Responsibilities
+
+#### Chapter staffing
+
+- Recruiting contributors (authors, reviewers, analysts, editors) to staff each chapter
+- Selecting lead authors
+- Setting expectations on due dates and milestones
+
+#### Content development
+
+- Meeting regularly with content teams to keep on schedule
+- Ensuring chapter outlines are appropriately scoped
+- Reviewing chapter drafts for content quality
+
 ### How to join
 
 Fill out the [2021 interest form](https://forms.gle/VRBFegGAP7d99Bhp7) and select "Project Manager" as your team of interest. We'll be reaching out to everyone in mid-2021 when it's time to start planning the next edition.
