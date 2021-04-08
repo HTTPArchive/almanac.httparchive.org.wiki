@@ -72,6 +72,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Check internal links. They should be of the form `[JavaScript](./javascript) chapter` with a `./` reference, and the link should be on the chapter text itself but not the word "chapter". It is also acceptable to link related text (e.g. `It is important for your website not to be [slow](./performance)`). Make sure no trailing slashed in chapter text (e.g. `./performance/`). Cross year links should be of the form `in the [2019 JavaScript chapter](../2019/javascript)`
 * Check if more internal links could be added - it is good to reference the other Almanac pages.
 * Check all external links work.
+* Change all external links (except Wikipedia, MDN and Twitter) links to HTML format with hreflang (`<a hreflang="en" href="https://...">...</a>`) which then give styling on translations to show they are in English (Wikipedia and MDN are automaitcally handled based on URL, and Twitter offers auto translation so doesn't require this). 
 * Add links to specifications, blog posts, wikipedia for terms, complex subjects or where more reading can be done.
 * Check Graphics look good.
 * Consider adding some [callout quote figures](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#call-out-figure-examples) to break up long periods of text without graphics
@@ -87,10 +88,9 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Code format code and technical items (e.g. HTTP Header names - for example "The `cache-control` header...")
 * Regenerate the chapter and repeat the Word SpellCheck above (in a new Word document so any ignores are not ignored a second time).
 * Ensure there are no inline styles (`<p style="...">`) - use classes instead to abide by our [Content Security Policy](https://github.com/HTTPArchive/almanac.httparchive.org/issues/984).
-* Submit a PR with the author as a reviewer
-* Handle any linting or generation errors automatically run on the PR.
 * Use a Jinja comment starting with `TODO` so it's annotated in the markdown file, easily discoverable, and not included in the HTML output. For example: `{# TODO: Link directly to the relevant Accessibility section. #}`.
 * Check previous years chapters table of contents and flag to authors if any messing pieces, to ensure they didn't accidentally leave out an important section
 * Check print version (add `?print` to URL) to ensure all images load (check for console errors is the easiest way of checking this).
 * Convert tables of numbers from markdown to markup with `<td class="numeric">` to ensure that the numbers are right-aligned for legibility
-
+* Submit a PR with the author as a reviewer
+* Handle any linting or generation errors automatically run on the PR.
