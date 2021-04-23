@@ -4,12 +4,11 @@ This doc describes the end-to-end process of a Web Almanac chapter, from plannin
 
 0. [Create content team](#0-create-content-team) (project owners)
     - create tracking issues for the chapter
+    - assign content team lead
     - assign [authors](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Authors'-Guide)
-        - put out a call for nominations for authors
-        - vet the nominees and gauge interest
-        - select authors for the chapter
     - assign [peer reviewers](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Reviewers'-Guide)
     - assign [data analysts](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide)
+    - assign [editors](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Editors'-Guide)
 1. [Plan content](#1-plan-content) (content team)
     - decide on the scope of the chapter
     - decide on what metrics would be needed/feasible
