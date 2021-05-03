@@ -10,7 +10,7 @@ The amount of time you put in is up to you, but developers typically give about 
 
 ### How to join and contribute
 
-Leave a comment in the [Call for Developers](https://github.com/HTTPArchive/almanac.httparchive.org/issues/924) issue.
+Leave a comment in the [Call for Developers](https://github.com/HTTPArchive/almanac.httparchive.org/issues/2172) issue.
 
 Browse issues with the [Development](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3ADevelopment) label.
 
