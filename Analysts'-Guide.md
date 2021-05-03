@@ -12,7 +12,7 @@ The total commitment is approximately **30 hours of work** per chapter, spread o
 
 ### How to join
 
-Fill out the [2021 interest form](https://forms.gle/VRBFegGAP7d99Bhp7) and select "Analyst" as your team of interest. We'll be reaching out to everyone in mid-2021 when it's time to start planning the next edition.
+The 2021 project is underway and we're actively looking for analysts! Browse the [list of open chapters](https://github.com/HTTPArchive/almanac.httparchive.org/issues/2167) and comment in any chapter-specific issues that interest you.
 
 ## Expensing queries
 
