@@ -1,6 +1,6 @@
-# Section Leads' Guide
+# Section Coordinators' Guide
 
-Section Leads are project managers who are responsible for the progress of all chapters in each of the four main sections of the report: page content, user experience, content publishing, and content delivery. Section Leads work closely with [Authors](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Authors'-Guide) and specifically the content team leads to help guide them through the process and ensure that their chapters are progressing on schedule.
+Section Coordinators are project managers who are responsible for the progress of all chapters in each of the four main sections of the report: page content, user experience, content publishing, and content delivery. Section Leads work closely with [Authors](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Authors'-Guide) and specifically the content team leads to help guide them through the process and ensure that their chapters are progressing on schedule.
 
 ## Commitment summary
 
