@@ -10,7 +10,7 @@ The total commitment is approximately **20 hours of work** over 6 months.
 
 ### How to join
 
-Fill out the [2021 interest form](https://forms.gle/VRBFegGAP7d99Bhp7) and select "Reviewer" as your team of interest. We'll be reaching out to everyone in mid-2021 when it's time to start planning the next edition.
+The 2021 project is underway and we're actively looking for reviewers! Browse the [list of open chapters](https://github.com/HTTPArchive/almanac.httparchive.org/issues/2167) and comment in any chapter-specific issues that interest you.
 
 ## Resources
 
