@@ -24,4 +24,4 @@ The total commitment is approximately **40 hours of work** over 6 months.
 
 ### How to join
 
-Fill out the [2021 interest form](https://forms.gle/VRBFegGAP7d99Bhp7) and select "Project Manager" as your team of interest. We'll be reaching out to everyone in mid-2021 when it's time to start planning the next edition.
+Reach out to rick@httparchive.org if you're interested!
