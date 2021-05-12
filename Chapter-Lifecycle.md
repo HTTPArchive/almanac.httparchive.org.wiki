@@ -87,23 +87,21 @@ Authors and reviewers should review the results for comprehension and correctnes
 
 ## 4. Draft content
 
-Once authors have a clear picture of the data for their chapter, they can start writing the content. Authors and reviewers may find it convenient to collaborate on the draft in a Google Doc.
+Once authors have a clear picture of the data for their chapter, they can start writing the content. Authors, reviewers, and editors may find it convenient to collaborate on the draft in a Google Doc.
 
 Chapters may have figures to help visualize the results. Analysts can create charts in Google Sheets, which they or the authors can paste into the Google Doc. All visualizations _must_ have accessible descriptions for the visually impaired. There is a style guide for data visualizations (color, font, size, etc) but it's ok to prototype this for drafting purposes. See the [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide) for detailed documentation on adding figures to a chapter.
 
 Peer reviewers should be iteratively giving technical feedback on the draft to ensure that the facts are correct and clearly communicated.
 
-When the draft is ready to be published, it should be converted to markdown. Each markdown file will also have a yaml section at the top for metadata like chapter number, title, description, authors, reviewers, and translators. The authors will create a pull request including the markdown file and any assets to have it reviewed by editors.
+When the draft is ready to be published, it will need to be converted to markdown. Editors and authors can work together on the markdown formatting. Each markdown file will also have a yaml section at the top for metadata like chapter number, title, description, authors, reviewers, and translators. The content team lead (or their delegate) will create a pull request including the markdown file and any assets.
 
 ## 5. Publication
 
 Editors will review the chapter carefully for things like minor typos and wording of entire paragraphs. The editors' goal is to ensure that the writing quality is high and consistent across chapters, so that it reads as one cohesive unit despite having dozens of authors.
 
-Editors may either give feedback directly to authors by way of a code review in the chapter draft's pull request, or give all of their edit suggestions to the authors in another branch. Either way, authors should be kept aware of how their words are being changed and have a chance to offer alternatives.
-
 In parts where a chapter references a topic covered in another chapter, editors will also add an internal link so readers can go between chapters as needed. The URLs for these chapters may not be clear during drafting, so authors may omit links or leave them as placeholders.
 
-To help get a chapter ready for publication, the team of web developers will also go through the markdown file to ensure that the data visualizations are embedded correctly and accessibly, figures are numbered sequentially, and fix any markup generation issues.
+The best time for editors to make their changes/suggestions is when authors have a rough draft in the draft Google Doc. At this early stage editors don't necessarily need to focus on fixing every typo or sentence structure because things may still change between then and the final draft, but it's a good time to set expectations for writing conventions.
 
 ## 6. Translation
 
