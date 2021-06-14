@@ -105,7 +105,7 @@ I think we’ve great automated testing coverage but always keen to hear more su
 
 ### Releasing
 
-The site is released periodically by the core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)) by merging `main` to `production`, carrying out some extra checks, and then uploading to Google Cloud Platform. We won't release on every merge (especially if there are a few PRs in the pipeline that look nearly done), but at the same time not afraid to release if a good bit of functionality, or an important bug fix is merged.
+The site is released periodically by the core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/tunetheweb)) by merging `main` to `production`, carrying out some extra checks, and then uploading to Google Cloud Platform. We won't release on every merge (especially if there are a few PRs in the pipeline that look nearly done), but at the same time not afraid to release if a good bit of functionality, or an important bug fix is merged.
 
 ### Best practices
 
