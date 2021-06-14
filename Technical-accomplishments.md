@@ -54,7 +54,7 @@ And despite being a static site, we still follow best security practices, includ
 
 ## Ebook
 
-The Web Almanac is available as both as [an online website](https://almanac.httparchive.org) but is also available to download as an Ebook: [2019 English Ebook](https://almanac.httparchive.org/static/pdfs/web_almanac_2019_en.pdf). Or course it is also available in any other completed translations too: [2019 Japanese Ebook](https://almanac.httparchive.org/static/pdfs/web_almanac_2019_ja.pdf).
+The Web Almanac is available as both as [an online website](https://almanac.httparchive.org) but is also available to download as an Ebook: [2019 English Ebook](https://almanac.httparchive.org/static/pdfs/web_almanac_2019_en.pdf) and [2020 English Ebook](https://almanac.httparchive.org/static/pdfs/web_almanac_2019_en.pdf). Or course it is also available in any other completed translations too: [2019 Japanese Ebook](https://almanac.httparchive.org/static/pdfs/web_almanac_2019_ja.pdf).
 
 The Ebook is generated via the website using the [CSS Paged Media Module](https://www.w3.org/TR/css-page-3/). This is not yet well supported in standard browsers, but specialist tools exist which allow you to [generate a PDF from the HTML, CSS and JavaScript we all know and love](https://www.smashingmagazine.com/2015/01/designing-for-print-with-css/).
 
@@ -76,7 +76,7 @@ These are just some of the newer APIs, or more advanced techniques that we use o
 - [Web Vitals](https://github.com/HTTPArchive/almanac.httparchive.org/pull/952) to measure performance.
 - [Canvas](https://github.com/HTTPArchive/almanac.httparchive.org/blob/5c90285d41cfa83602447a375b40e7b97ffaea4c/src/static/js/chapter.js#L92)
 - [CSS Paged Media Module](https://github.com/HTTPArchive/almanac.httparchive.org/blob/5c90285d41cfa83602447a375b40e7b97ffaea4c/src/static/css/ebook.css#L212)
-- [`font-display: swap` and `unicode-ranges`](https://github.com/HTTPArchive/almanac.httparchive.org/blob/5c90285d41cfa83602447a375b40e7b97ffaea4c/src/static/css/2019.css#L3) for best font performance.
+- [Subsetting and using `unicode-ranges`](https://github.com/HTTPArchive/almanac.httparchive.org/blob/5c90285d41cfa83602447a375b40e7b97ffaea4c/src/static/css/2019.css#L3) for best font performance.
 - [`<picture>`](https://github.com/HTTPArchive/almanac.httparchive.org/pull/603) element to serve larger image sizes on higher resolution screen, and WebP format to those that support it.
 - [Embedded SVGs icon system](https://github.com/HTTPArchive/almanac.httparchive.org/pull/781)
 
