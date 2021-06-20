@@ -4,9 +4,9 @@ Translators are a group of fluent multilingual technical writers who make the in
 
 ## Commitment summary
 
-The 2020 translation process can start as early as October, when the website copy and chapter drafts are finalized. However, it's best to wait until everything is published in November to avoid last-minute content churn. Translations can be an iterative process in which one chapter gets translated at a time over the course of several months.
+The 2021 translation process can start as early as October, when the website copy and chapter drafts are finalized. However, it's best to wait until everything is published in November to avoid last-minute content churn. Translations can be an iterative process in which one chapter gets translated at a time over the course of several months.
 
-We are also still taking translations for 2019, either for the unfinished translations (French, Portuguese, Spanish and Simplified Chinese), to review the finished Japanese translation, or to start translating into a new language. This makes the 2019 content available to more and gets you familiar with the translation process setting you up to hit the ground running when the 2020 content is available to translate.
+We are also still taking translations for 2020 and 2019, either for the unfinished translations in currently supported languages, or to start translating into a new language. This makes the content available to more and gets you familiar with the translation process setting you up to hit the ground running when the 2021 content is available to translate.
 
 The time commitment per chapter is about **4 hours** per chapter to translate and address feedback.
 
