@@ -18,11 +18,11 @@ This doc describes the end-to-end process of a Web Almanac chapter, from plannin
     - prepare for testing
         - instrument custom metrics to assist analysis
         - write queries
-    - run test on HTTP Archive
+    - run tests on HTTP Archive
+3. [Validate results](#3-validate-results) (content team)
     - analyze HTTP Archive dataset
         - run queries
         - save data to a spreadsheet
-3. [Validate results](#3-validate-results) (content team)
     - review data for comprehension
     - resolve bad data
 4. [Draft content](#4-draft-content) (content team)
