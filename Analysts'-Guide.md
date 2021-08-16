@@ -105,7 +105,7 @@ This states that:
 
 The list of rules can be found in [the SQLFLuff documentation](https://docs.sqlfluff.com/en/stable/rules.html) though we have turned a few of them off and configured others for our style (see the [our .sqlfluff file if curious](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/sql/.sqlfluff)).
 
-If you see any "unparseable" or PRS errors, then this is either an error in your code, or perhaps you've discovered a bug. Reach out to [Barry - @tunetheweb](https://github.com/tunetheweb) for help if stuck.
+If you see any "unparseable" or PRS errors, then this is either an error in your code, or perhaps you've discovered a bug. Reach out to [Barry (@tunetheweb)](https://github.com/tunetheweb) for help if stuck.
 
 To attempt to autofix the errors you can use the `fix` command, instead of `lint`:
 
