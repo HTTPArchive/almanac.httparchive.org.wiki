@@ -14,7 +14,7 @@ Leave a comment in the [Call for Developers](https://github.com/HTTPArchive/alma
 
 Browse issues with the [Development](https://github.com/HTTPArchive/almanac.httparchive.org/issues?q=is%3Aissue+is%3Aopen+label%3ADevelopment) label.
 
-Casual contributors should fork the repo into their own GitHub and submit pull requests. Frequent developers can work from the main repo in separate branches, which may be easier for collaboration. Only core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/bazzadp)) are able to merge PRs into the `main` and `production` branches and everyone must submit PRs to `main` for them to be reviewed and merged.
+Casual contributors should fork the repo into their own GitHub and submit pull requests. Frequent developers can work from the main repo in separate branches, which may be easier for collaboration. Only core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/tunetheweb)) are able to merge PRs into the `main` and `production` branches and everyone must submit PRs to `main` for them to be reviewed and merged.
 
 For 2020 [we moved our main branch to `main`](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) so those involved in 2019 with their own fork may need to follow the steps in [issue #880](https://github.com/HTTPArchive/almanac.httparchive.org/issues/880) to migrate their own fork.
 
