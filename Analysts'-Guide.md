@@ -57,6 +57,75 @@ GROUP BY
 7. Filenames should have a .sql extension for syntax highlighting in GitHub and other editors.
 8. Filenames should not have spaces in them to make them easier to reference from the web.
 
+### SQL Linting
+
+Most of the above standards will be enforced by the linter (SQLFluff) when you open a Pull Request and the linting will fail if you deviate from these standards.
+
+You can run the linter locally if you have a python environment set up, which can be set up with the following commands if using Virtual Env:
+
+```
+cd src
+virtualenv --python python3.8 .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Or for those on Windows:
+
+```
+cd src
+virtualenv --python python3 .venv
+.venv\Scripts\activate.bat
+pip install -r requirements.txt
+```
+
+The environment will need to be activated each time but the virtual env should only need set up once and the requirements only need to be installed again if you want new versions.
+
+To lint the 2020 resource-hints SQL files, for example, install the python environment as per above, and then issue the following command:
+
+```
+sqlfluff lint ../sql/2020/resource-hints
+```
+
+This will return errors like the following:
+
+```
+% sqlfluff lint ../sql/2020/resource-hints
+== [../sql/2020/resource-hints/adoption_service_workers.sql] FAIL
+L:  25 | P:  26 | L010 | Inconsistent capitalisation of keywords.
+L:  26 | P:  37 | L010 | Inconsistent capitalisation of keywords.
+L:  34 | P:  63 | L038 | Trailing comma in select statement forbidden
+All Finished 📜 🎉!
+```
+
+This states that:
+- on line 25, in position 26 you are using lowercase for keywords (e.g. `as` instead of `AS`).
+- similarly on line 26, position 37
+- and on line 34, position 63 you have an unnecessary comma (e.g. `SELECT a,b, FROM table`). Remove the extra comma.
+
+To attempt to autofix the errors you can use the `fix` command, instead of `lint`:
+
+```
+sqlfluff fix ../sql/2020/resource-hints
+```
+
+Which will produce similar output but with an offer to fix the issues it thinks it can fix:
+
+```
+% sqlfluff fix ../sql/2020/resource-hints
+==== finding fixable violations ====
+== [../sql/2020/resource-hints/adoption_service_workers.sql] FAIL
+L:  25 | P:  26 | L010 | Inconsistent capitalisation of keywords.
+L:  26 | P:  37 | L010 | Inconsistent capitalisation of keywords.
+L:  34 | P:  63 | L038 | Trailing comma in select statement forbidden
+==== fixing violations ====
+3 fixable linting violations found
+Are you sure you wish to attempt to fix these? [Y/n]
+```
+
+If you lint again you should see most of the errors are fixed. Note that not all errors can be autofixed and some will require manual intervention but autofixing is useful for the simple errors. So while it's generally OK to run the `fix` command, do run the `lint` command when all clean to make sure the `fix` command didn't miss any issues.
+
+
 ## Formatting results
 Results with decimal places should be rounded to the nearest hundreth.
 
