@@ -59,7 +59,7 @@ GROUP BY
 
 ### SQL Linting
 
-Most of the above standards will be enforced by the linter (SQLFluff) when you open a Pull Request and the linting will fail if you deviate from these standards.
+Most of the above standards will be enforced by the linter ([SQLFluff](https://www.sqlfluff.com/)) when you open a Pull Request and the linting will fail if you deviate from these standards.
 
 You can run the linter locally if you have a python environment set up, which can be set up with the following commands if using Virtual Env:
 
