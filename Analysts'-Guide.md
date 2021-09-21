@@ -237,8 +237,8 @@ Or you can use a [windowing clause](https://cloud.google.com/bigquery/docs/refer
 SELECT
   _TABLE_SUFFIX AS client,
   COUNTIF(...) AS freq,
-  COUNT(DISTINCT url) OVER (PARTITION BY client) AS total
-  COUNT(0) / COUNT(DISTINCT url) OVER (PARTITION BY client) AS pct
+  SUM(COUNT(DISTINCT url)) OVER (PARTITION BY client) AS total
+  COUNT(0) / SUM(COUNT(DISTINCT url)) OVER (PARTITION BY client) AS pct
 FROM
   `httparchive.pages.2021_07_01_*`
 GROUP BY
