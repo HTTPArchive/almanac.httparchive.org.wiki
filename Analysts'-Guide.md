@@ -54,7 +54,7 @@ GROUP BY
 4. Fields are descriptively named in `snake_case` (lowercase and underscore-delimited)
 5. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
 6. Separate the desktop and mobile results by grouping by client. When using a wildcard, this will be the `_TABLE_SUFFIX` special value.
-7. Filenames should have a .sql extension for syntax highlighting in GitHub and other editors.
+7. Filenames should have a `.sql` extension for syntax highlighting in GitHub and other editors, and also allow them to be recognised by the linter (see below).
 8. Filenames should not have spaces in them to make them easier to reference from the web.
 
 ### SQL Linting
@@ -164,6 +164,97 @@ ORDER BY
   pct DESC,
   client
 ```
+
+## A warning on totals
+
+We generally want to present stats as a percentage of pages. The HTTP Archive data set changes month by month (based on the latest available CrUX data) and has been growing over time. Therefore presenting absolute values can make it difficult to understand the scale, and to do year on year comparison. So as much as possible we want data presented as percentages.
+
+To do this we need to take the absolute frequency of stats and divide by the total number. This means you need a `total` number. There are a number of ways of getting this.
+
+You can use CTE (Common Table Expression):
+
+```sql
+WITH totals AS (
+  SELECT
+    _TABLE_SUFFIX AS _TABLE_SUFFIX,
+    COUNT(0) AS total
+  FROM
+    `httparchive.pages.2021_07_01_*`
+  GROUP BY
+    _TABLE_SUFFIX
+)
+
+SELECT
+  _TABLE_SUFFIX AS client
+  COUNT(0) AS freq,
+  total,
+  COUNT(0) / total AS pct
+FROM
+  `httparchive.pages.2021_07_01_*`
+JOIN
+  totals
+USING (_TABLE_SUFFIX)
+WHERE
+  ...
+GROUP BY
+  client
+ORDER BY
+  pct DESC
+```
+
+You can use a subquery:
+
+```sql
+SELECT
+  _TABLE_SUFFIX AS client,
+  COUNT(0) AS freq,
+  total,
+  COUNT(0) / total AS pct
+FROM
+  `httparchive.pages.2021_07_01_*`
+JOIN
+  (
+    SELECT
+      _TABLE_SUFFIX AS _TABLE_SUFFIX,
+      COUNT(0) AS total
+    FROM
+      `httparchive.pages.2021_07_01_*`
+    GROUP BY
+      _TABLE_SUFFIX
+  )
+USING (__TABLE_SUFFIX)
+WHERE
+  ...
+GROUP BY
+  client
+ORDER BY
+  pct DESC
+```
+
+Or you can use a [windowing clause](https://cloud.google.com/bigquery/docs/reference/standard-sql/analytic-function-concepts) using `OVER`:
+
+```sql
+SELECT
+  _TABLE_SUFFIX AS client,
+  COUNTIF(...) AS freq,
+  COUNT(DISTINCT url) OVER (PARTITION BY client) AS total
+  COUNT(0) / COUNT(DISTINCT url) OVER (PARTITION BY client) AS pct
+FROM
+  `httparchive.pages.2021_07_01_*`
+GROUP BY
+  client
+ORDER BY
+  pct DESC
+```
+
+The last looks the simplest and is a very handy way of not having to do another join. However care must be taken with this, as it's easy to get the wrong total with this. In particular:
+- `UNNEST` queries change the totals and even using `DISTINCT url` or similar will not remove this as you are doing a `SUM` of those `DISTINCT url`'s rather than a `DISTINCT` of the `SUM`. This often leads to a total much LARGER than expected.
+- `WHERE` clauses are applied before the windowing function, so your total may already be being filter. This often leads to a total SMALLER than expected.
+- `HAVING` clauses are applied before the windowing function, so your total may already be being filter. This often leads to a total SMALLER than expected. You can use the `QUALIFY` option instead which is basically the same as `HAVING` but is applied after.
+
+So for simple functions with no joins, and no filters (using `WHERE` or `HAVING`) by all means use the windowing option, but be aware of it's limitations.
+
+It is always best to include the total in your exports so you can validate the numbers - why is this out of 500 million URLs? I though our crawl was 7 million URLs?
 
 ## Almanac custom metrics and UDFs
 In the `pages` dataset, there is a payload property of `_almanac` containing an object with several custom metrics. See https://github.com/HTTPArchive/legacy.httparchive.org/blob/master/custom_metrics/almanac.js for the definitions of each metric.
