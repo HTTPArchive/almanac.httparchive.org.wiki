@@ -249,8 +249,8 @@ ORDER BY
 
 The last looks the simplest and is a very handy way of not having to do another join. However care must be taken with this, as it's easy to get the wrong total with this. In particular:
 - `UNNEST` queries change the totals and even using `DISTINCT url` or similar will not remove this as you are doing a `SUM` of those `DISTINCT url`'s rather than a `DISTINCT` of the `SUM`. This often leads to a total much LARGER than expected.
-- `WHERE` clauses are applied before the windowing function, so your total may already be being filter. This often leads to a total SMALLER than expected.
-- `HAVING` clauses are applied before the windowing function, so your total may already be being filter. This often leads to a total SMALLER than expected. You can use the `QUALIFY` option instead which is basically the same as `HAVING` but is applied after.
+- `WHERE` clauses are applied before the windowing function, so your total may already be being filtered. This often leads to a total SMALLER than expected.
+- `HAVING` clauses are applied before the windowing function, so your total may already be being filtered. This often leads to a total SMALLER than expected. You can use the `QUALIFY` option instead which is basically the same as `HAVING` but is applied after.
 
 So for simple functions with no joins, and no filters (using `WHERE` or `HAVING`) by all means use the windowing option, but be aware of its limitations.
 
