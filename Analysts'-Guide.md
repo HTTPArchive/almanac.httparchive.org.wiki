@@ -131,8 +131,6 @@ If you lint again you should see most of the errors are fixed. Note that not all
 
 
 ## Formatting results
-Results with decimal places should be rounded to the nearest hundreth.
-
 When returning a percent value, ensure that the number is between 0 and 1, not 0 and 100 (we used 0 to 100 in 2019 but switched in 2020 to allow easier formatting in Sheets).
 
 ```sql
@@ -140,14 +138,14 @@ When returning a percent value, ensure that the number is between 0 and 1, not 0
 # Take the average percent of external stylesheets over all requests.
 SELECT
   _TABLE_SUFFIX AS client,
-  ROUND(COUNTIF(type = 'css') / COUNT(0), 2) AS pct_stylesheets
+ COUNTIF(type = 'css') / COUNT(0) AS pct_stylesheets
 FROM
   `httparchive.summary_requests.2020_08_01_*`
 GROUP BY
   client
 ```
 
-*Note*: If you sort by the rounded percent, also be sure to specify a secondary sort field (like the numerator) or more specifically the unrounded percentage. Otherwise you may get [unexpected results](https://docs.google.com/a/httparchive.org/spreadsheets/d/1WnDKLar_0Btlt9UgT53Giy2229bpV4IM2D_v6OM_WzA/edit?disco=AAAADZh4CYY) due to the loss of granularity. For example:
+Usually you would sort by `pct` in `DESC`ing order. Try to reuse the column names rather than reimplement the percentage formula in the `ORDER BY` clause too.
 
 ```sql
  SELECT
@@ -155,7 +153,7 @@ GROUP BY
   element,
   COUNT(DISTINCT url) AS pages,
   total,
-  ROUND(COUNT(DISTINCT url) / total, 2) AS pct
+ COUNT(DISTINCT url) / total, 2 AS pct
 FROM
   `some_dataset`
 GROUP BY
@@ -163,8 +161,7 @@ GROUP BY
   total,
   element
 ORDER BY
-  # Sorting by the quotient of pages/total. This value is _not_ rounded.
-  pages / total DESC,
+  pct DESC,
   client
 ```
 
@@ -189,7 +186,7 @@ RETURNS BOOLEAN LANGUAGE js AS '''
 SELECT
   _TABLE_SUFFIX AS client,
   COUNTIF(hasModulePreload(payload)) AS num_pages,
-  ROUND(COUNTIF(hasModulePreload(payload)) * 100 / COUNT(0), 2) AS pct_modulepreload
+  COUNTIF(hasModulePreload(payload)) / COUNT(0) AS pct_modulepreload
 FROM
   `httparchive.pages.2019_07_01_*`
 GROUP BY
