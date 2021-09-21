@@ -252,9 +252,9 @@ The last looks the simplest and is a very handy way of not having to do another 
 - `WHERE` clauses are applied before the windowing function, so your total may already be being filter. This often leads to a total SMALLER than expected.
 - `HAVING` clauses are applied before the windowing function, so your total may already be being filter. This often leads to a total SMALLER than expected. You can use the `QUALIFY` option instead which is basically the same as `HAVING` but is applied after.
 
-So for simple functions with no joins, and no filters (using `WHERE` or `HAVING`) by all means use the windowing option, but be aware of it's limitations.
+So for simple functions with no joins, and no filters (using `WHERE` or `HAVING`) by all means use the windowing option, but be aware of its limitations.
 
-It is always best to include the total in your exports so you can validate the numbers - why is this out of 500 million URLs? I though our crawl was 7 million URLs?
+It is always best to include the total in your exports so you can validate the numbers - why is this out of 500 million URLs? I thought our crawl was 7 million URLs?
 
 ## Almanac custom metrics and UDFs
 In the `pages` dataset, there is a payload property of `_almanac` containing an object with several custom metrics. See https://github.com/HTTPArchive/legacy.httparchive.org/blob/master/custom_metrics/almanac.js for the definitions of each metric.
