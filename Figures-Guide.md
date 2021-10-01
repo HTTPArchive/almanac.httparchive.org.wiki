@@ -173,7 +173,7 @@ If your images are not 600 by 371 then you need to provide height and width attr
 See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/2019/css#fig-14)
 
 ```
-{ figure_markup(
+{{ figure_markup(
   image="top-named-colors.png",
   caption="Top named colors.",
   description="Pie chart showing the most popular named colors. White is the most popular at 40%, then black at 22%, red 11%, and blue 5%.",
