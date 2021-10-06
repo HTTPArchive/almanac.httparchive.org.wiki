@@ -312,3 +312,34 @@ GROUP BY
 Note that `summary_response_bodies` is an 18 TB table, but thanks to the clustering, this query is limited to _only_ the response bodies that are marked as `firstHtml`. So the query actually completes in ~13 seconds and consumes only 850 GB.
 
 ![image](https://user-images.githubusercontent.com/1120896/62316499-9241e780-b465-11e9-9083-5c493c5c1a63.png)
+
+## Rank
+
+Since the June 2021 crawl, rank data is taken from the CrUX report allowing queries on the top 1k origins, top 10k, top 100k, top 1M...etc. The `rank` field is available in the `httparchive.summary_pages.*` tables and will contain the values `1000`, `10000`, `100000`, `1000000` and `10000000` representing the rank for each `url` crawled.
+
+Note that the ranks are exclusive, meaning that a URL may only have one rank. For example, the 100000 rank contains 99,000 URLs because the top 1,000 is its own exclusive segment. To include all URLs you may combine the different ranks as follows:
+
+```sql
+SELECT 
+  client,
+  rank,
+  COUNT(0) AS total
+FROM (
+  SELECT 
+    _TABLE_SUFFIX AS client,
+    rank AS _rank,
+  FROM
+    `httparchive.summary_pages.2021_07_01_*`
+  ),
+UNNEST([1000, 10000, 100000, 1000000, 10000000]) AS rank
+WHERE
+  _rank <= rank
+GROUP BY 
+  client,
+  rank
+ORDER BY
+  client,
+  rank
+```
+
+When running the above query, you may notice that the `total` does not perfectly match the number of expected URLs, i.e. less than 1000 URLs for the top 1000 rank. Since the CrUX rank for each origin is shared between desktop & mobile, it may be possible that an origin which features on CrUX for on one device type, does not feature for the other. As a result, for the 1000 rank, the list of URLs to crawl may contain a _maximum_ of 1,000 URLs - if all URLs feature on both desktop and mobile - but likely to contain a subset.
