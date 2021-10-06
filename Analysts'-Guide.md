@@ -317,7 +317,7 @@ Note that `summary_response_bodies` is an 18 TB table, but thanks to the cluster
 
 Since the June 2021 crawl, rank data is taken from the CrUX report allowing queries on the top 1k origins, top 10k, top 100k, top 1M...etc. The `rank` field is available in the `httparchive.summary_pages.*` tables and will contain the values `1000`, `10000`, `100000`, `1000000` and `10000000` representing the rank for each `url` crawled.
 
-Note that the ranks are exclusive, meaning that a URL may only have one rank. For example, the 100,000 rank contains 99,000 URLs because the top 1,000 is its own exclusive segment. To include all URLs you may combine the different ranks as follows:
+Note that the ranks are exclusive, meaning that a URL may only have one rank. For example, the `100000` rank contains 99,000 URLs because the top 1,000 is its own exclusive segment. To include all URLs you may combine the different ranks as follows:
 
 ```sql
 SELECT 
