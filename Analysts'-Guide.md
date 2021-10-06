@@ -317,29 +317,29 @@ Note that `summary_response_bodies` is an 18 TB table, but thanks to the cluster
 
 Since the June 2021 crawl, rank data is taken from the CrUX report allowing queries on the top 1k origins, top 10k, top 100k, top 1M...etc. The `rank` field is available in the `httparchive.summary_pages.*` tables and will contain the values `1000`, `10000`, `100000`, `1000000` and `10000000` representing the rank for each `url` crawled.
 
-Note that the ranks are exclusive, meaning that a URL may only have one rank. For example, the 100000 rank contains 99,000 URLs because the top 1,000 is its own exclusive segment. To include all URLs you may combine the different ranks as follows:
+Note that the ranks are exclusive, meaning that a URL may only have one rank. For example, the 100,000 rank contains 99,000 URLs because the top 1,000 is its own exclusive segment. To include all URLs you may combine the different ranks as follows:
 
 ```sql
 SELECT 
   client,
-  rank,
+  rank_grouping,
   COUNT(0) AS total
 FROM (
   SELECT 
     _TABLE_SUFFIX AS client,
-    rank AS _rank,
+    rank,
   FROM
     `httparchive.summary_pages.2021_07_01_*`
   ),
-UNNEST([1000, 10000, 100000, 1000000, 10000000]) AS rank
+UNNEST([1000, 10000, 100000, 1000000, 10000000]) AS rank_grouping
 WHERE
-  _rank <= rank
+  rank <= rank_grouping
 GROUP BY 
   client,
-  rank
+  rank_grouping
 ORDER BY
   client,
-  rank
+  rank_grouping
 ```
 
-When running the above query, you may notice that the `total` does not perfectly match the number of expected URLs, i.e. less than 1000 URLs for the top 1000 rank. Since the CrUX rank for each origin is shared between desktop & mobile, it may be possible that an origin which features on CrUX for on one device type, does not feature for the other. As a result, for the 1000 rank, the list of URLs to crawl may contain a _maximum_ of 1,000 URLs - if all URLs feature on both desktop and mobile - but likely to contain a subset.
+When running the above query, you may notice that the `total` does not perfectly match the number of expected URLs, i.e. less than 1,000 URLs for the top `1000` rank. Since the CrUX rank for each origin is shared between desktop & mobile, it may be possible that an origin which features on CrUX for on one device type, does not feature for the other (e.g. m.example.com may not appear in desktop CrUX data). As a result, for the `1000` rank, the list of URLs to crawl may contain a _maximum_ of 1,000 URLs - if all URLs feature on both desktop and mobile - but likely to contain a subset.
