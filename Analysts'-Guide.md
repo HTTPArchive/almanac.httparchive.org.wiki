@@ -1,5 +1,3 @@
-# Analysts' Guide
-
 Analysts are responsible for researching the stats and trends used throughout the Almanac. Analysts work closely with authors and reviewers during the planning phase to give direction on the types of stats that are possible from the dataset, and during the analyzing/writing phases to ensure that the stats are used correctly.
 
 ## Table of Contents
