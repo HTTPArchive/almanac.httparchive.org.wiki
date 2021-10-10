@@ -52,7 +52,7 @@ GROUP BY
 2. The next line(s) should be a comment describing what the query is analyzing and the metric ID(s) if relevant
 3. Use uppercase for all SQL keywords (SELECT, COUNT, AS, FROM, etc)
 4. Fields, and tables, are descriptively named in `snake_case` (lowercase and underscore-delimited)
-4. Function names are descriptively named in `camelCase` (lowercase in general with uppercase letter indicating new word) to differentiate them from fields and tables.
+4. Function names are descriptively named in `camelCase` (lowercase in general with uppercase letter indicating new word) to differentiate them from fields and tables. Do not reuse the exact same function name for different purposes in different queries. See below for [more information on user defined functions](#almanac-custom-metrics-and-udfs).
 5. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
 6. Separate the desktop and mobile results by grouping by client. When using a wildcard, this will be the `_TABLE_SUFFIX` special value.
 7. Filenames should have a `.sql` extension for syntax highlighting in GitHub and other editors, and also allow them to be recognised by the linter (see below).
@@ -270,7 +270,7 @@ It is always best to include the total in your exports so you can validate the n
 ## Almanac custom metrics and UDFs
 In the `pages` dataset, there is a payload property of `_almanac` containing an object with several custom metrics. See https://github.com/HTTPArchive/legacy.httparchive.org/blob/master/custom_metrics/almanac.js for the definitions of each metric.
 
-Sometimes the values in a custom metric are too complex to process using the `JSON_EXTRACT` functions in BigQuery, so you can do more complex analysis with a user-defined function (UDF). In the example below, the UDF parses both the payload JSON and the JSON-encoded `_almanac` custom metric. As per the example function names should be written in camelCase (`hasModulePreload`) rather than snake_case (`has_module_preload`) to help differentiate them from table names:
+Sometimes the values in a custom metric are too complex to process using the `JSON_EXTRACT` functions in BigQuery, so you can do more complex analysis with a user-defined function (UDF). In the example below, the UDF parses both the payload JSON and the JSON-encoded `_almanac` custom metric:
 
 ```sql
 #standardSQL
@@ -296,6 +296,10 @@ FROM
 GROUP BY
   client
 ```
+
+As per the example function names should be written in camelCase (`hasModulePreload`) rather than snake_case (`has_module_preload`) to help differentiate them from table names.
+
+Additionally we have had reports that reusing the same function name in different queries being run at the same time (e.g. two tabs in your browser) in the same session, can mix up the results! Sounds like a BigQuery bug if this is the case, but either way it's easily avoided but not reusing the same function name for different functions across queries within the same set of chapter queries.
 
 
 ## Almanac dataset
