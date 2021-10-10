@@ -1,6 +1,20 @@
-# Authors' Guide
-
 Web Almanac authors are subject matter experts from the web community who write about the state of the web within the scope of the chapter.
+
+## Table of contents
+
+- [Commitment summary](#commitment-summary)
+  * [How to join](#how-to-join)
+- [Principles](#principles)
+- [Writing the chapter](#writing-the-chapter)
+  * [Narrating the results](#narrating-the-results)
+  * [Show and tell: visualizing data](#show-and-tell--visualizing-data)
+  * [Explaining the research methodology](#explaining-the-research-methodology)
+  * [General principles for technical writing](#general-principles-for-technical-writing)
+- [Submitting your chapter](#submitting-your-chapter)
+  * [Metadata to add at the top of your chapters.](#metadata-to-add-at-the-top-of-your-chapters)
+    + [Metadata field descriptions](#metadata-field-descriptions)
+  * [Formatting information for your chapter](#formatting-information-for-your-chapter)
+  * [Images, Figures and Tables](#images--figures-and-tables)
 
 ## Commitment summary
 
