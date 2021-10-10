@@ -1,9 +1,10 @@
-Translators are a group of fluent multilingual technical writers who make the insights of the Web Almanac accessible to new audiences worldwide by translating the contents of the 20+ chapters.
+Translators are a group of fluent multilingual technical writers who make the insights of the Web Almanac accessible to new audiences worldwide by translating the contents of the 20+ chapters. We welcome all translation submissions.
 
 ## Table of contents
 
 - [Commitment summary](#commitment-summary)
   * [How to join](#how-to-join)
+- [The translation process](#the-translation-process)
 
 ## Commitment summary
 
@@ -19,9 +20,7 @@ There are also fluent translation reviewers who look over the translated pull re
 
 Leave a comment in the [Call for Translators](https://github.com/HTTPArchive/almanac.httparchive.org/issues/923) issue.
 
-----
-
-We welcome all translation submissions.
+## The translation process
 
 All translation related work is marked with the [Translation](https://github.com/HTTPArchive/almanac.httparchive.org/labels/Translation) label so check if an issue already exists for any language you want to help with. We also track the language issues and status in the [2019 Translation Progress](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2019-Translation) and [2020 Translation Progress](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2019-Translation) wiki pages.
 
