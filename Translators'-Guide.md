@@ -1,6 +1,9 @@
-# Translators' Guide
-
 Translators are a group of fluent multilingual technical writers who make the insights of the Web Almanac accessible to new audiences worldwide by translating the contents of the 20+ chapters.
+
+## Table of contents
+
+- [Commitment summary](#commitment-summary)
+  * [How to join](#how-to-join)
 
 ## Commitment summary
 
