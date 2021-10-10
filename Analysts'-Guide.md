@@ -51,11 +51,22 @@ GROUP BY
 1. The first line should be `#standardSQL` so the query is interpreted as [Standard SQL](https://cloud.google.com/bigquery/docs/reference/standard-sql/enabling-standard-sql) syntax
 2. The next line(s) should be a comment describing what the query is analyzing and the metric ID(s) if relevant
 3. Use uppercase for all SQL keywords (SELECT, COUNT, AS, FROM, etc)
-4. Fields are descriptively named in `snake_case` (lowercase and underscore-delimited)
+4. Fields, and tables, are descriptively named in `snake_case` (lowercase and underscore-delimited)
+4. Function names are descriptively named in `camelCase` (lowercase in general with uppercase letter indicating new word) to differentiate them from fields and tables.
 5. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
 6. Separate the desktop and mobile results by grouping by client. When using a wildcard, this will be the `_TABLE_SUFFIX` special value.
 7. Filenames should have a `.sql` extension for syntax highlighting in GitHub and other editors, and also allow them to be recognised by the linter (see below).
 8. Filenames should not have spaces in them to make them easier to reference from the web.
+
+### Mobile or Desktop or Both?
+
+In general we would like both data sets queried. It is tempting for some stats to only run one, whether there should not be any difference between the two (e.g. HTTP version supported, or looking at robots.txt), but that makes the assumption that we tests the same sites on both! There is a huge overlap alright, but not exactly the same because we base our crawl on CrUX's list which is based on usage. So https://m.facebook.com might appear on mobile but not on desktop. And maybe facebook forgot to add a robots.txt (or added a really weird one!) to their mobile site?
+
+Most stats are available to both, the big exception being Lighthouse which currently is only available for the mobile crawl (due primarily to capacity constraints but something we are working on!).
+
+We've also been surprised before when we wouldn't expect there to be much difference, so unless there's a very good reason (e.g. Lighthouse tests are only run on mobile, or it's for the mobile chapter), we recommend to include both - you might be surprised in the differences which makes interesting information to report on! That's not to say that the author needs to include both stats if they are repetitive, but let's at least run the data so they can make that call.
+
+If we really do only need to run (or report on) only one, we generally prefer mobile over desktop because 1) We only have certain stats (Lighthouse) for mobile, 2) we've a bigger dataset for mobile and 3) we live in a mobile first world!
 
 ### SQL Linting
 
@@ -259,6 +270,8 @@ It is always best to include the total in your exports so you can validate the n
 ## Almanac custom metrics and UDFs
 In the `pages` dataset, there is a payload property of `_almanac` containing an object with several custom metrics. See https://github.com/HTTPArchive/legacy.httparchive.org/blob/master/custom_metrics/almanac.js for the definitions of each metric.
 
+Sometimes the values in a custom metric are too complex to process using the `JSON_EXTRACT` functions in BigQuery, so you can do more complex analysis with a user-defined function (UDF). In the example below, the UDF parses both the payload JSON and the JSON-encoded `_almanac` custom metric. As per the example function names should be written in camelCase (`hasModulePreload`) rather than snake_case (`has_module_preload`) to help differentiate them from table names:
+
 ```sql
 #standardSQL
 # 01_15: Percent of pages that include link[rel=modulepreload]
@@ -284,7 +297,6 @@ GROUP BY
   client
 ```
 
-Sometimes the values in a custom metric are too complex to process using the `JSON_EXTRACT` functions in BigQuery, so you can do more complex analysis with a user-defined function (UDF). In the example above, the UDF parses both the payload JSON and the JSON-encoded `_almanac` custom metric.
 
 ## Almanac dataset
 `httparchive.almanac` is a dataset containing 1k subset tables for all standard datasets (lighthouse, pages, requests, response_bodies, summary_pages, summary_requests, technologies)
