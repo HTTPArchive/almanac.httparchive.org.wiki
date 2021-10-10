@@ -1,5 +1,7 @@
 Reviewers are responsible for reading over authors' chapters and providing technical feedback on the contents of the reports as well as ensuring that the writing style conforms to these general principles. We also encourage reviewers to get involved earlier to review the scope of the chapter and metrics involved so important analysis is not identified after it is too late to be included.
 
+Note, while reviewers will naturally pick up and point out some readability issues (and that's good!), their focus should be on the technical accuracy of the report. We have a separate [Editor's role](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Editors%27-Guide/) which will review the report for readability and consistency across the Web Almanac. We'd prefer the Authors and Reviewers concentrated on the writing, rather than worrying about these aspects initially. 
+
 ## Table of contents
 
 - [Commitment](#commitment)
