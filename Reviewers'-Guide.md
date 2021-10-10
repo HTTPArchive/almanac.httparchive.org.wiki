@@ -1,6 +1,6 @@
 Reviewers are responsible for reading over authors' chapters and providing technical feedback on the contents of the reports as well as ensuring that the writing style conforms to these general principles. We also encourage reviewers to get involved earlier to review the scope of the chapter and metrics involved so important analysis is not identified after it is too late to be included.
 
-## Table of Contents
+## Table of contents
 
 - [Commitment](#commitment)
   * [How to join](#how-to-join)
