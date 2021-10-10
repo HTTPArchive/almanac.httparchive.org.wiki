@@ -1,3 +1,12 @@
+Reviewers are responsible for reading over authors' chapters and providing technical feedback on the contents of the reports as well as ensuring that the writing style conforms to these general principles. We also encourage reviewers to get involved earlier to review the scope of the chapter and metrics involved so important analysis is not identified after it is too late to be included.
+
+## Table of Contents
+
+- [Commitment](#commitment)
+  * [How to join](#how-to-join)
+- [Resources](#resources)
+
+
 ## Commitment
 
 If you're considering becoming a peer reviewer of a Web Almanac chapter, you're probably wondering what the level of commitment is. Reviewers' responsibilities may vary depending on the complexity of the topic and the total number of reviewers. Generally though, you should expect to spend your time in the following way:
@@ -22,4 +31,4 @@ The [Google Developer Documentation Style Guide](https://developers.google.com/s
 - [writing for a global audience](https://developers.google.com/style/translation)
 - [writing inclusive documentation](https://developers.google.com/style/inclusive-documentation)
 
-As reviewers, you're responsible for reading over authors' chapters and providing technical feedback on the contents of the reports as well as ensuring that the writing style conforms to these general principles. If all chapter authors and reviewers follow these guidelines, the Almanac will have a consistent style and unified voice.
+If all chapter authors and reviewers follow these guidelines, the Almanac will have a consistent style and unified voice.
