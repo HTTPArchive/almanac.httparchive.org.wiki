@@ -1,5 +1,3 @@
-# Chapter Lifecycle
-
 This doc describes the end-to-end process of a Web Almanac chapter, from planning to publishing. Contributors should refer to this doc to understand how the process works and what the deliverables are for each step.
 
 0. [Create content team](#0-create-content-team) (project owners)
