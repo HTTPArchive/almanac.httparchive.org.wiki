@@ -1,5 +1,3 @@
-# Web Almanac Figures
-
 The Web Almanac is about combining the raw stats and trends of the HTTP Archive with the expertise of the web community. As such presenting the data in the chapters in various figures is critical to the aims and success of the project.
 
 ![Example Images from Web Almanac](https://user-images.githubusercontent.com/10931297/93780494-264db000-fc20-11ea-90d4-95e3beb73bbf.png)
