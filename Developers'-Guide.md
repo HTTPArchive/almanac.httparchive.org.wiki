@@ -1,6 +1,28 @@
-# Developers' Guide
-
 Developers are responsible for the technical infrastructure of the website and solve complex problems about accessibility, performance, internationalization, SEO, and more. 
+
+We aim for this site to be as available and inclusive as possible and follow all best practices for creating a website – especially as we are calling out the usage of such best practices on the web!
+
+As such the site needs to be built with high quality code (including code reuse rather than duplication, readability and maintainability) and be [performant](https://github.com/HTTPArchive/almanac.httparchive.org/labels/performance) (many of use involved in the Almanac are web performance evangelists!).
+
+Inclusion and [accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/labels/accessibility) is very important to us and we publish a comprehensive [Accessibility Statement](https://almanac.httparchive.org/en/accessibility-statement) to abide by and keep up to date. On a similar note internationalisation is very important. At the time of writing the Web Almanac is available in [English](https://almanac.httparchive.org/en/) and 12 additional languages and counting! The tech stack is built with multi-lingual and multi-year support but additional [translations](https://github.com/HTTPArchive/almanac.httparchive.org/labels/translation) may require additional development to support language-specific features or other localisation needs.
+
+[SEO](https://github.com/HTTPArchive/almanac.httparchive.org/labels/SEO) is an important consideration for any site and we have spent a lot of time optimising the site for SEO so must consider that too.
+
+# Table of contents
+
+- [Commitment summary](#commitment-summary)
+  * [How to join and contribute](#how-to-join-and-contribute)
+- [Tech Stack](#tech-stack)
+  * [NodeJS Scripts](#nodejs-scripts)
+  * [Jinja2/EJS Templates](#jinja2-ejs-templates)
+  * [Python code](#python-code)
+  * [Static files](#static-files)
+  * [JSON Config](#json-config)
+  * [SQL folder](#sql-folder)
+- [Automated Testing](#automated-testing)
+- [Releasing](#releasing)
+- [Best practices](#best-practices)
+- [Goals for 2021 edition](#goals-for-2021-edition)
 
 ## Commitment summary
 
@@ -22,7 +44,7 @@ Developers should assign Issues to themselves so other developers are aware they
 
 Developers should also help review other developers code to help the core maintainers, improve the code quality of merged code, and familiarise themselves with changes to the code.
 
-### Tech Stack
+## Tech Stack
 
 The Web Almanac website is built using vanilla CSS and JS, hosted on Google Cloud Platform, through a Python-based Flask application server, serving Jinja2 templates. Wow that's a lot of technical terms!
 
@@ -38,14 +60,14 @@ These are discussed in more detail below and are all available in the [`src`](ht
 
 This tech stack has served us pretty well, but we are always up for changing this if there are good reasons to and general consensus too. There's probably a bit too much technology in there, some overlap between EJS and Jinja2, possible too many layers of hierarchy for the Jinja2 templates and we've even [discussed in the past whether it should just be a static site](https://github.com/HTTPArchive/almanac.httparchive.org/issues/634)! But that's what we have for now. Raise an issue if you want to discuss the tech stack further, but suggest you familiarise yourself with it first to see advantages and disadvantages of it.
 
-#### NodeJS Scripts
+### NodeJS Scripts
 
 The scripts in the [`src/tools/generate`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/tools/generate) folder are Node/JavaScript files which are used to convert the chapters (written in Markdown in the [`content`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/content) folder), into Jinja2/HTML templates. They use some EJS templates (very like Jinaj2 in functionality but with slight syntax differences). This is run automatically on commit to `main` using a GitHub Action to test any changes are good to merge, but can also be run manually to build and run the site locally. Run `npm install` from [`src`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src) directory to be able to run the `npm run generate` command.
 
 There are also further commands (`npm run ebooks`) to generate the ebooks using [princexml](https://www.princexml.com/) but that only needs to be done on release (usually from a GitHub Action) so core maintainers can take care of that mostly.
 
 
-#### Jinja2/EJS Templates
+### Jinja2/EJS Templates
 
 The Jinja2 and EJS templates in the [`templates`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates) folder allow us to avoid duplicating code for all the pages, and support multiple languages and years. The templates in the [`base`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/base) folders are the majority of the HTML, and the language-specific templates mostly just contain translations of various phrases and paragraphs. The individual chapter's HTML should never need be edited directly as it is overwritten with the `npm run generate` process described above (and so there’s generated files are not committed to git).
 
@@ -65,7 +87,7 @@ As you can see it's a little convoluted, but does allow support of multiple year
 The non-chapters (e.g. the [Home Page](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/index.html) , [Methodology](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/methodology.html) , [Table of Contents](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/templates/en/2019/table_of_contents.html) ...etc. pages) follow a similar route but these do not have their content written in Markdown and are written directly in HTML/Jinja2 as they are normally written by the development team who have the skills and ability to write directly in those, whereas we want chapter authors to concentrate on the content.
 
 
-#### Python code
+### Python code
 
 Python scripts in the main [`src/server`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/server)  folder are the webserver code, including mapping of URL routes, to templates and various functions made available to the Jinja2 templates. You need to install the dependencies as detailed in the [`src/README.md`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/README.md) file and then run the webserver with `python main.py` so you can browse the site locally at `http://127.0.0.1:8080/` using the built-in [Werkzeug](https://werkzeug.palletsprojects.com/en/1.0.x/) development server.
 
@@ -74,20 +96,20 @@ The Python files are launched by the [`src/main.py`](https://github.com/HTTPArch
 We have 100% code coverage of the python in pytest unit tests and are looking to keep it that way! Each pull request runs these tests and also checks we’re still at 100% code coverage.
 
 
-#### Static files
+### Static files
 
 The [`static`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/static/) folder contains CSS, JS, Images, Fonts and other "static" files, that can be served directly by Google Cloud Platform without going through Python application server. Developers will mostly be editing the CSS and JS files. Some CSS and JS are inlined into the templates, but we try to keep that to a minimum and for code that is shared across many pages (e.g. the core CSS, or the chapter JS) they are separated out into static files to allow caching reuse.
 
 
-#### JSON Config
+### JSON Config
 
 The [config](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/src/config) folder contains a JSON config per year. This allows common config to avoid being hardcoded and using JSON allows the config to be share between the node/JS generate scripts and also the Python/Jinja2 site.
 
-#### SQL folder
+### SQL folder
 
 Note the top-level [`sql`](https://github.com/HTTPArchive/almanac.httparchive.org/tree/main/sql) folder is a collection of the HTTP Archive SQL queries used to get the stats. It is not used on the site (though there is a link to this from chapters to explore). So mostly developers can ignore this folder and leave it for the [https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide](Analysts) to manage. They will also create the figure images for each chapter.
 
-### Automated Testing
+## Automated Testing
 
 As the 2020 Web Almanac was built heavily around the hard work used to create the site for the inaugural 2019 edition, we spent a lot of that year adding automated testing call for every pull requests, including:
 
@@ -103,21 +125,11 @@ As the 2020 Web Almanac was built heavily around the hard work used to create th
 
 I think we’ve great automated testing coverage but always keen to hear more suggestions here!
 
-### Releasing
+## Releasing
 
 The site is released periodically by the core maintainers (currently [Rick](https://github.com/rviscomi) and [Barry](https://github.com/tunetheweb)) by merging `main` to `production`, carrying out some extra checks, and then uploading to Google Cloud Platform. We won't release on every merge (especially if there are a few PRs in the pipeline that look nearly done), but at the same time not afraid to release if a good bit of functionality, or an important bug fix is merged.
 
-### Best practices
-
-We aim for this site to be as available and inclusive as possible and follow all best practices for creating a website – especially as we are calling out the usage of such best practices on the web!
-
-As such the site needs to be built with high quality code (including code reuse rather than duplication, readability and maintainability) and be [performant](https://github.com/HTTPArchive/almanac.httparchive.org/labels/performance) (many of use involved in the Almanac are web performance evangelists!).
-
-Inclusion and [accessibility](https://github.com/HTTPArchive/almanac.httparchive.org/labels/accessibility) is very important to us and we publish a comprehensive [Accessibility Statement](https://almanac.httparchive.org/en/accessibility-statement) to abide by and keep up to date. On a similar note internationalisation is very important. At the time of writing the Web Almanac is available in [English](https://almanac.httparchive.org/en/) and 12 additional languages and counting! The tech stack is built with multi-lingual and multi-year support but additional [translations](https://github.com/HTTPArchive/almanac.httparchive.org/labels/translation) may require additional development to support language-specific features or other localisation needs.
-
-[SEO](https://github.com/HTTPArchive/almanac.httparchive.org/labels/SEO) is an important consideration for any site and we have spent a lot of time optimising the site for SEO so must consider that too.
-
-### Goals for 2021 edition
+## Goals for 2021 edition
 
 Some of the things I'd love to tackle in this year as well as launching the new edition of course, includes:
 
