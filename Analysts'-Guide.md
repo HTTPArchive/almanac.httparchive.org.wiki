@@ -2,6 +2,21 @@
 
 Analysts are responsible for researching the stats and trends used throughout the Almanac. Analysts work closely with authors and reviewers during the planning phase to give direction on the types of stats that are possible from the dataset, and during the analyzing/writing phases to ensure that the stats are used correctly.
 
+## Table of Contents
+
+  * [Commitment summary](#commitment-summary)
+    + [How to join](#how-to-join)
+  * [Expensing queries](#expensing-queries)
+  * [Analysis workflow](#analysis-workflow)
+  * [Query conventions](#query-conventions)
+    + [Mobile or Desktop or Both?](#mobile-or-desktop-or-both-)
+    + [SQL Linting](#sql-linting)
+  * [Formatting results](#formatting-results)
+  * [A warning on totals](#a-warning-on-totals)
+  * [Almanac custom metrics and UDFs](#almanac-custom-metrics-and-udfs)
+  * [Almanac dataset](#almanac-dataset)
+  * [Rank](#rank)
+
 ## Commitment summary
 
 - Content planning: about 4 hours working with the [content team](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Chapter-Lifecycle#0-create-content-team) to identify metrics from the HTTP Archive that could be used to support the chapter. This time is also spent preparing queries and augmenting the testing infrastructure as needed (custom metrics). This phase typically occurs in June-July.
