@@ -1,6 +1,12 @@
-# Editors' Guide
+Web Almanac editors are technical writers with a keen eye for content quality who help authors polish their final draft. Editors are tasked with ensuring readability and consistency across the Web Almanac rather than being subject matter experts in a particular topic. Those interested in reviewing for technical points should consider the [Reviewer role](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Reviewers%27-Guide/) instead.
 
-Web Almanac editors are technical writers with a keen eye for content quality who help authors polish their final draft.
+- [Commitment summary](#commitment-summary)
+  * [How to join](#how-to-join)
+- [Copyediting](#copyediting)
+  * [Meta](#meta)
+  * [Non-technical](#non-technical)
+  * [Technical](#technical)
+  * [Suggested Process](#suggested-process)
 
 ## Commitment summary
 
