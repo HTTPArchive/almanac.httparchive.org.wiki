@@ -166,7 +166,11 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 
 ##### Non-standard size embed example
 
-If your images are not 600 by 371 then you need to provide height and width attributes.
+If your images are not 600 by 371 then you need to provide height and width attributes. However as much as possible try to keep to this size if your figure fits in this, for consistency, and to ensure the chart is readable on mobile, and in the ebook. Some charts are taller and that's OK but then should stick with the 600 width.
+
+Google Sheets doesn't always have the best formatting options but increasing the size should be considered a last resort and try instead to drop the secondary label (the greeny colour isn't that easy to read in text anyway), or reducing the decimal precision, or lowering the font-size - but not too much!). By using the standard size you'll easily see if this makes the chart difficult to read at that size, which can often be hidden bu blowing it up to a larger size, without realising they will be a lot smaller in some formats.
+
+Anyway if you have to go with non standard sizes, then it is possible.
 
 See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/2019/css#fig-14)
 
