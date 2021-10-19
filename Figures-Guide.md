@@ -64,10 +64,12 @@ Please keep the following in mind when creating visuals in Sheets:
 - We have two colours - desktop is in light green, mobile in grey.
 - Grey is preferred primary colour as easier to read. Be conscious when using just the green colour as data labels are difficult to read.
 - It's good to drop secondary (green) data labels if chart is too crowded.
-- Use reasonably number of decimal places - usually two max, but often one will suffic.
+- Try to include both desktop and mobile, even if similar. It's good to show we've looked at both.
+- If really do only want ton show one, then prefer mobile as: we're in a mobile first world nowadays, we have more mobile sites, and some stats (e.g. lighthouse) is only available for mobile.
 - Label Lighthouse and other mobile-only pages as such in the subtitle ([example](https://almanac.httparchive.org/static/images/2020/performance/performance-lighthouse-score-distributions-yoy.png)).
 - Label CrUX as such in the subtitle ((example)[https://almanac.httparchive.org/static/images/2020/performance/performance-lcp-by-device.png])
 - Label other third-party data sources in a similar manner.
+- Use reasonably number of decimal places - usually two max, but often one will suffice.
 
 ### Tables
 
