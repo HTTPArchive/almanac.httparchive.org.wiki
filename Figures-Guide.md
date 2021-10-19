@@ -69,7 +69,7 @@ Please keep the following in mind when creating visuals in Sheets:
 - Try to include both desktop and mobile, even if similar. It's good to show we've looked at both.
 - If really do only want ton show one, then prefer mobile as: we're in a mobile first world nowadays, we have more mobile sites, and some stats (e.g. lighthouse) is only available for mobile.
 - Label Lighthouse and other mobile-only pages as such in the subtitle ([example](https://almanac.httparchive.org/static/images/2020/performance/performance-lighthouse-score-distributions-yoy.png)).
-- Label CrUX as such in the subtitle ((example)[https://almanac.httparchive.org/static/images/2020/performance/performance-lcp-by-device.png])
+- Label CrUX as such in the subtitle ([example](https://almanac.httparchive.org/static/images/2020/performance/performance-lcp-by-device.png))
 - Label other third-party data sources in a similar manner.
 - Use reasonably number of decimal places - usually two max, but often one will suffice.
 
