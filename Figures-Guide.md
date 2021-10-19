@@ -57,6 +57,18 @@ As of this writing we use Google Sheets to gather the results of our analysis. W
 
 Analysts are encouraged to present the data in the most readable and interesting way and a [Data Visualization Template Sheet](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit?ouid=100913442712895572649&usp=sheets_home&ths=true) has been created with various examples in the Web Almanac style (note annoyingly you need Edit access to this sheet to be able to copy these template layouts into your own Sheet - please request this if needed). On top of this [@rviscomi](https://github.com/rviscomi) has created [a video to show you how to apply these to your data](https://youtu.be/U970L69sd0w?t=78) (about the 1min 20 seconds mark for chart example). See also examples from the 2019 Web Almanac for [column bar charts](https://almanac.httparchive.org/en/2019/css#fig-1), [pie charts](https://almanac.httparchive.org/en/2019/css#fig-2), [scatter charts](https://almanac.httparchive.org/en/2019/css#fig-21), [percentage stacked bar chart](https://almanac.httparchive.org/en/2019/caching#fig-21) and more [complex bar charts with lots of data](https://almanac.httparchive.org/en/2019/performance#fig-1).
 
+Please keep the following in mind when creating visuals in Sheets:
+- Use sentence case (first word starts with capital letter, the rest start with lowercase, except for acronyms or proper nouns) for chart titles and also axis titles.
+- Keep to standard charts sizes (600 x 371) as much as possible - [see note below](#non-standard-size-embed-example).
+- We measure "websites" for labelling charts and axis, not "sites", nor "pages".
+- We have two colours - desktop is in light green, mobile in grey.
+- Grey is preferred primary colour as easier to read. Be conscious when using just the green colour as data labels are difficult to read.
+- It's good to drop secondary (green) data labels if chart is too crowded.
+- Use reasonably number of decimal places - usually two max, but often one will suffic.
+- Label Lighthouse and other mobile-only pages as such in the subtitle ([example](https://almanac.httparchive.org/static/images/2020/performance/performance-lighthouse-score-distributions-yoy.png)).
+- Label CrUX as such in the subtitle ((example)[https://almanac.httparchive.org/static/images/2020/performance/performance-lcp-by-device.png])
+- Label other third-party data sources in a similar manner.
+
 ### Tables
 
 Raw table data is also an option, either as an alternative to a graph, or as an additional figure to provide ease of access to the underlying statistics that make up a graph.
