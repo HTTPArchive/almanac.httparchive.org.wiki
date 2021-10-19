@@ -62,7 +62,7 @@ Analysts are encouraged to present the data in the most readable and interesting
 Please keep the following in mind when creating visuals in Sheets:
 - Use sentence case (first word starts with capital letter, the rest start with lowercase, except for acronyms or proper nouns) for chart titles and also axis titles.
 - Keep to standard charts sizes (600 x 371) as much as possible - [see note below](#non-standard-size-embed-example).
-- We measure "websites" for labelling charts and axis, not "sites", nor "pages", and also not "web sites".
+- Consider the label to use. Are your stats site wide (e.g. HTTP/2)? If so use "websites" for labelling charts and axis, not "sites", nor "pages", and also not "web sites". However if it's markup on the page (e.g. "median web page uses 43 `h1` elements), then "pages" makes more sense than "websites".
 - We have two colours - desktop is in light green, mobile in grey.
 - Grey is preferred primary colour as easier to read. Be conscious when using just the green colour as data labels are difficult to read.
 - It's good to drop secondary (green) data labels if chart is too crowded.
