@@ -76,7 +76,7 @@ However, those style guides are usually used for writing tutorials and how-to gu
 
 Which makes perfect sense in explain how to do something ("If you're deleting multiple entries at a time ..."), but less so for us, where we are speaking based on our, collective research ("we have analyzed...").
 
-It may also be relevant to use "I" or "this author" to indicate a personal (particularly controversial) opinion that is not necessarily backed by data ("...despite this often being the recommended approach, this author believes something completely different due to the fact that...").
+It may also be relevant to use "I" or "this author" to indicate a personal (particularly controversial) opinion that is not backed by the data from the Web Almanac ("...despite this often being the recommended approach, this author believes something completely different due to the fact that...").
 
 ## Submitting your chapter
 
