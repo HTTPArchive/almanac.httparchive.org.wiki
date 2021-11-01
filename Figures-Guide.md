@@ -6,6 +6,7 @@ We want well-presented figures that are consistent throughout the chapters and a
 
 ## Table of contents
 
+- [Why use figures?](#why-use-figures)
 - [Who is responsible for creating figures?](#who-is-responsible-for-creating-figures)
 - [Types of visuals in the Web Almanac](#types-of-visuals-in-the-web-almanac)
   - [Google Sheets](#google-sheets)
@@ -33,6 +34,26 @@ We want well-presented figures that are consistent throughout the chapters and a
     - [Simple Markdown Table example](#simple-markdown-table-example)
     - [Complex HTML Table example](#complex-html-table-example)
 - [How to take screenshots of Google Sheet graphics](#how-to-take-screenshots-of-google-sheet-graphics)
+
+## Why use figures?
+
+Without figures, we would simply be discussing stats directly in text. This can still get the point across to readers, but it's not very engaging. Figures serve a few purposes:
+
+- Figures call attention to the data points worth discussing
+- Figures break up monotonous blocks of text and make chapters easier to read
+- Readers can more easily grasp the magnitude of the data and compare data points based on size
+
+Figures are also treated as landmarks within the chapter. Each figure has an ID that can be deep-linked and referenced later in the chapter, for example `"Recall from [Figure 21](#fig-21)"`.
+
+Figures are treated as portals into our methodology. We annotate every figure with metadata to enable readers to dive into different layers of the analysis. Readers can drill into a figure to see how the data was queried and view the raw results in the spreadsheet. This kind of access is important to the openness and transparency of the Web Almanac methodology, and something that sets us apart from other "state of the web" research.
+
+![image](https://user-images.githubusercontent.com/1120896/139740013-c1efdafc-c274-4859-9a73-ca672a5bc665.png)
+
+![image](https://user-images.githubusercontent.com/1120896/139739874-24894e51-4b86-4483-9baa-a9b3a5aaa724.png)
+
+**Note:** these deeper layers of the methodology should be available to readers who are explicitly looking for it, but should not typically be treated as top-level parts of our content. That is to say that readers should give some indication that they want to dig deeper before we present them with links to queries or spreadsheets. The standard way readers do this is by clicking into the three-dot menu in the corner of the figure. At the bottom of each chapter we also provide "View results" and "View queries" buttons in the context of other chapter-level meta actions. We should avoid linking directly to specific queries or spreadsheets in the text. If the results are worth discussing, use a figure!
+
+Given their visual nature, figures also have accessibility challenges. We've created primitives to address some of these challenges and help chapter authors ensure that the results conveyed visually are also described textually. Figures have a written description that can be toggled in the UI as well as `alt` and `aria` attributes for users with assistive technologies and even SEO. The written descriptions are also particularly useful for people who may not necessarily have trouble _seeing_ the figures, but they do have trouble _understanding_ the figures. We consider accessibility to be an unresolved issue and we're constantly looking for ways to improve it.
 
 ## Who is responsible for creating figures?
 
