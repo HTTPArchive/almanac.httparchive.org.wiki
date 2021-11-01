@@ -70,6 +70,14 @@ The [Google Developer Documentation Style Guide](https://developers.google.com/s
 
 If all chapter authors and reviewers follow these guidelines, the Almanac will have a consistent style and unified voice.
 
+However, those style guides are usually used for writing tutorials and how-to guides, so not all the suggestions may be relevant for us. For example they advise:
+
+> Use second person: "you" rather than "we."
+
+Which makes perfect sense in explain how to do something ("If you're deleting multiple entries at a time ..."), but less so for us, where we are speaking based on our research ("we have analyzed...").
+
+It may also be relevant to use "I" or "this author" to indicate a personal (particularly controversial) opinion that is not necessarily backed by data ("...despite this often being the recommended approach, this author believes something completely different due to the fact that...").
+
 ## Submitting your chapter
 
 Once you've written your chapter you should submit the chapter in a pull request. Each chapter is written in Markdown ([GitHub flavor](https://guides.github.com/features/mastering-markdown/))
