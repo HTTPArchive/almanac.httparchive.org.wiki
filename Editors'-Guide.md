@@ -39,6 +39,8 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 
 * Prefer EN-US spelling throughout: "**color**" not "colour"
 * Prefer oxford comma: "**a, b, and c**" not "a, b and c"
+* Prefer past tense when referring to the analysis work: "we **found** that 25% of pages..."
+* Prefer present tense when referring to the current state of the web: "...25% of pages **make use of** XYZ"
 
 ### Technical
 
