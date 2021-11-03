@@ -147,7 +147,7 @@ After the metadata your chapter should start with in the Introduction heading as
 
 #### Paragraphs
 
-Please include paragraphs on single lines and do not format to 80-character widths. This makes tracking edits more difficult and leads to different line numbers in translations. The web almanac can deal with very long lines 😀
+Please include paragraphs on single lines and do not format to 80-character widths. This makes tracking edits more difficult and leads to different line numbers in translations. The Web Almanac can deal with very long lines 😀
 
 Good example
 ```
