@@ -48,7 +48,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Thousands are written as "10k" (lowercase for kilo and no space as part of number)
 * Use two words for "**web page**" as opposed to "webpage", unless used in WebPageTest
 * Use two words for "**web server**" as opposed to "webserver"
-* Use one words for "**website**" as opposed to "web site"
+* Use one word for "**website**" as opposed to "web site"
 * Use lowercase "**web**" and "**internet**", avoid "World Wide Web"
 * It’s [Jamstack](https://github.com/jamstack/jamstack.org/issues/279) not JAMstack, JAMStack or JAM stack
 * [Filename extensions should be avoided](https://developers.google.com/style/filenames#file-type-names)
