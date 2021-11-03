@@ -137,7 +137,9 @@ This meta data is used to generate the chapter and also display the featured cha
 
 ### Formatting information for your chapter
 
-We write the chapter in markdown and then have a tool to convert to HTML. Below are some tips and tricks for the markdown:
+We write the chapter in markdown and then have to convert to HTML. Personally I've had little success with using tooling to do this and have converted manually. Though rumour has it Google has an internal conversion tool if you know any Googlers!
+
+Below are some tips and tricks for the markdown:
 
 #### Headings 
 
@@ -196,6 +198,8 @@ Unfortunately markdown does not allow you to add attributes so we cannot use tha
 Note that there are some exceptions:
 - Links with `/en/` or `/en-US/` or `https://en.` links (e.g. MDN and Wikipedia) have the `(en)` symbol added even without the attribute so can continue to use Markdown links for them.
 - Internal links to other parts of the Web Almanac do not need the `hreflang="en"` attribute, as we aim to have translations. As this is a volunteer effort not all chapters are translated to every language, but more are added all the time, so we live in (perhaps overly optimistic!) hope that they will be eventually!
+
+We can help auto-convert Markdown links to HTML links with a bit of magic regex, so don't worry about this one too much. But thought worth explaining in case you were confused looking at any existing chapters.
 
 #### Images, Figures and Tables
 
