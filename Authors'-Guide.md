@@ -132,7 +132,13 @@ This meta data is used to generate the chapter and also display the featured cha
 
 ### Formatting information for your chapter
 
-After the metadata your chapter should start with in the Introduction heading as shown above. There is no need to include the Chapter Title, Hero Image nor Table of Contents - these will automatically be generated.
+We write the chapter in markdown and then have a tool to convert to HTML. Below are some tips and tricks for the markdown:
+
+#### Headings 
+
+After the metadata your chapter should start with in the Introduction heading as a second level heading (`## Introduction`). There is no need to include the Chapter Title, Hero Image nor Table of Contents - these will automatically be generated.
+
+#### Paragraphs
 
 Please include paragraphs on single lines and do not format to 80-character widths. This makes tracking edits more difficult and leads to different line numbers in translations. The web almanac can deal with very long lines 😀
 
@@ -158,7 +164,31 @@ has been formatted into fixed
 widths.
 ```
 
-### Images, Figures and Tables
+#### Asides or note
+
+Use `<p class="note">...</p>` for notes and asides. These are currently written in italics.
+
+#### Links
+
+Markdown has a special link syntax (`[link text](https://www.example.com)`), but can also use HMTL (`<a href="https://www.example.com">link text</a>`). Confusingly we use both! But there is a good reason, I promise.
+
+We have translators who translate the chapters. One way we try to highlight external links that are in English with an `(en)` symbol.
+
+![Translated text with an external link highlighted with an (en) to show the linked resource is in English](https://user-images.githubusercontent.com/10931297/140179497-2f029055-2cae-48f8-a30a-26a75394a6ed.png)
+
+To do this external links should be written in HTML with a `hreflang="en"` attribute.
+
+```html
+<a hreflang="en" href="https://web.dev/granular-chunking-nextjs/">archivos individuales y más pequeños</a>
+```
+
+Unfortunately markdown does not allow you to add attributes so we cannot use that, hence why we need to revert to HTML links for those external links.
+
+Note that there are some exceptions:
+- Links with `/en/` or `/en-US/` or `https://en.` links (e.g. MDN and Wikipedia) have the `(en)` symbol added even without the attribute so can continue to use Markdown links for them.
+- Internal links to other parts of the Web Almanac do not need the `hreflang="en"` attribute, as we aim to have translations. As this is a volunteer effort not all chapters are translated to every language, but more are added all the time, so we live in (perhaps overly optimistic!) hope that they will be eventually!
+
+#### Images, Figures and Tables
 
 Please see our [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide) as to how to markup figures and images.
 
