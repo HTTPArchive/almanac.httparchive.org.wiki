@@ -16,6 +16,7 @@ Web Almanac authors are subject matter experts from the web community who write 
   * [Formatting information for your chapter](#formatting-information-for-your-chapter)
     + [Headings](#headings)
     + [Paragraphs](#paragraphs)
+    + [Quotes](#quotes)
     + [Asides or note](#asides-or-note)
     + [Links](#links)
     + [Images, Figures and Tables](#images--figures-and-tables)
@@ -167,6 +168,10 @@ This is a new paragraph that
 has been formatted into fixed
 widths.
 ```
+
+#### Quotes
+
+Please use plain quote marks: `'`, `"`. Typographic or "curly" quotes (“like these”) are automatically applied by our build process. If you've already used them, then please do a search and replace to replace them with plain quote marks. They're easy to manage in code editors and GitHub. For the type fanatics, we promise they will be converted! 😀
 
 #### Asides or note
 
