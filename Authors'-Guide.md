@@ -14,7 +14,11 @@ Web Almanac authors are subject matter experts from the web community who write 
   * [Metadata to add at the top of your chapters.](#metadata-to-add-at-the-top-of-your-chapters)
     + [Metadata field descriptions](#metadata-field-descriptions)
   * [Formatting information for your chapter](#formatting-information-for-your-chapter)
-  * [Images, Figures and Tables](#images--figures-and-tables)
+    + [Headings](#headings)
+    + [Paragraphs](#paragraphs)
+    + [Asides or note](#asides-or-note)
+    + [Links](#links)
+    + [Images, Figures and Tables](#images--figures-and-tables)
 
 ## Commitment summary
 
