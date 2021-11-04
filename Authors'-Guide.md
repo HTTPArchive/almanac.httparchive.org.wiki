@@ -181,7 +181,7 @@ Use `<p class="note">...</p>` for notes and asides. These are currently written 
 
 #### Links
 
-Markdown has a special link syntax (`[link text](https://www.example.com)`), but can also use HMTL (`<a href="https://www.example.com">link text</a>`). Confusingly we use both! But there is a good reason, I promise.
+Markdown has a special link syntax (`[link text](https://www.example.com)`), but can also use HTML (`<a href="https://www.example.com">link text</a>`). Confusingly we use both! But there is a good reason, I promise.
 
 We have translators who translate the chapters. One way we try to highlight external links that are in English with an `(en)` symbol.
 
