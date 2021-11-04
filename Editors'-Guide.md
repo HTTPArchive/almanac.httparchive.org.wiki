@@ -52,6 +52,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Use lowercase "**web**" and "**internet**", avoid "World Wide Web"
 * It’s [Jamstack](https://github.com/jamstack/jamstack.org/issues/279) not JAMstack, JAMStack or JAM stack
 * [Filename extensions should be avoided](https://developers.google.com/style/filenames#file-type-names)
+* Use one word for "**dataset**" as opposed to "data set"
 
 ### Suggested Process
 
