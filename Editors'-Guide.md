@@ -89,7 +89,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Consider adding some [callout quote figures](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#call-out-figure-examples) to break up long periods of text without graphics
 * Check graphic numbering is correct in generated HTML
 * Images should have descriptive names rather than fig5.png for example for SEO benefits and to allow for easier renumbering.
-* Images and graphs should have figure markup as discussed in the [Figures Guide].(https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide)
+* Images and graphs should have figure markup as discussed in the [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide).
 * Figures should have very descriptive captions and descriptions, with optional plain text alt attributes.
 * Captions should be in sentence case and end with a period or other punctuation mark like a question mark.
 * Google Sheet gids and SQL links should be provided.
