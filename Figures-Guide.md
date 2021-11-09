@@ -34,6 +34,7 @@ We want well-presented figures that are consistent throughout the chapters and a
     - [Simple Markdown Table example](#simple-markdown-table-example)
     - [Complex HTML Table example](#complex-html-table-example)
 - [How to take screenshots of Google Sheet graphics](#how-to-take-screenshots-of-google-sheet-graphics)
+- [Tips and advice](#tips-and-advice)
 
 ## Why use figures?
 
@@ -405,3 +406,20 @@ Do not take screenshots manually as they typically are lower resolution and the 
 Please run all screenshots through [TinyPNG.com](https://tinypng.com/) (which handles PNG and JPEG despite its name). We have a Calibre GitHub Action to automatically compress images raised in a Pull Request, but I find TinyPNG does a better compression job and images can be dragged on to it and downloaded in bulk to make this easy.
 
 Images should be given description names, and not `fig1.png` (note this was used for some chapters last year, but trying to give more descriptive names this year). We used `chapterslug-descriptive-name.png` file names using dashes rather than underscores (e.g `seo-canonical-implementation-method.png` or `http2-h2-usage.png`)
+
+## Tips and advice
+
+Here's some tips and advice to make the most of your figures:
+- Use the [Figures Template Sheet](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit#gid=0), rather than trying to create your own charts for the standard ones. They are made with the Web Almanac style, fonts and colours. Of course if you think you can come up with a different visual then we love to see that (see the image at the top of this wiki) - but take guidance from the "standard" charts in terms of style and colour.
+- The first colour is the pale green colour, but we normally concentrate on mobile, which is usually shown in the darker grey colour (it's the second colour as most stats are ordered and desktop shown before mobile). Beyond these two colours there are a few more but they are used less.
+- Be aware that the green has colour contrast issues. We're [aware of this](https://github.com/HTTPArchive/almanac.httparchive.org/issues/2217) and aim to fix it in the future. There are [lots of mitigations](https://github.com/HTTPArchive/almanac.httparchive.org/issues/2217#issuecomment-851928492) so we still believe our figures are accessible, but it's not ideal. As I say, we will look to address in the future.
+- Given that, try to avoid using green as the only colour, of when doing that ensure the labels are switch to the dark grey colour to be readable.
+- Drop labels on green bars if too squashed. There is lots of precedent with this in Web Almanac (plus given the colour contrast issue I kind look for an excuse to drop them, truth be told).
+- There are other colours (Red, Yellow, Green) for [Distribution Charts](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit#gid=482643166). In many (but not all!) places in the world they hold special meaning so try to avoid giving Red to good (e.g. latest TLS) and Green to bad. It is true this is far from universal, but is the case in many case and is also what CrUX uses.
+- Titles, legends and axis titles should be in sentence case, except for proper nouns (e.g. "Distribution of desktop FCP performance")
+- Make it clear if desktop is desktop or mobile if it doesn't include both. We like to put "(mobile)" after the chapter name subtitle ([example](https://almanac.httparchive.org/en/2020/css#fig-26)).
+- Include both desktop and mobile if no reason not to and fits on same chart. At same reason no need to include two charts, if it doesn't fit on one chart and it's near identical data (many chapters like to have a comment at the top saying that for that chapter there is little difference for most data so, unless otherwise noted only the mobile data is shown - but even then the charts should be labelled as such in case the chart is presented outside of the chapter).
+- CrUX data gets it's own subtitle too [example](https://almanac.httparchive.org/en/2019/performance#fig-1).
+- Decide what decimal places to use in your chapters and be consistent throughout as much as possible. One decimal place is often enough, but for smaller and more niche numbers, more may be required. But also good to make sure they fit so even if using two, if they don't fit in the graph, then drop to one.
+- Try to avoid going smaller than the default font size of 16. If have to do that, then that raises the question of whether you are showing too much data in chart. Should you limit number of data point shown to the top 5 most used stats? Or flip to horizontal where you can fit more by increasing the height?
+- Do not increase the width beyond 600px where at all possible. It's been shown to work on mobile. Again, if you need to increase this, then it suggests you may be trying to squeeze too much information in. Ypu can (and should!) increase the height, but be aware any non default heights beyond 371 needs additional markup to be used.
