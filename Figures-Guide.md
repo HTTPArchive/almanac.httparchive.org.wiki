@@ -34,6 +34,7 @@ We want well-presented figures that are consistent throughout the chapters and a
     - [Simple Markdown Table example](#simple-markdown-table-example)
     - [Complex HTML Table example](#complex-html-table-example)
 - [How to take screenshots of Google Sheet graphics](#how-to-take-screenshots-of-google-sheet-graphics)
+  - [The old method to generate images](#the-old-method-to-generate-images)
 - [Tips and advice](#tips-and-advice)
 
 ## Why use figures?
@@ -395,7 +396,15 @@ Note there does not need to be a blank line between the table and the figcaption
 
 ## How to take screenshots of Google Sheet graphics
 
-We need still graphics of all the Google Sheets for devices where the embeds will not show (e.g. Mobile Devices). I find the easiest way is to use [Capture node Screenshot](https://developers.google.com/web/updates/2020/08/devtools#capture-node-screenshot) functionality in Chrome Dev Tools (Chrome 86 at least needed). Only issue with this is that Sheets disables right click so you have to hunt for the chart in Element tab of Dev tools - searching for the chart title works. You want the inner element with a width and height style:
+We need still graphics of all the Google Sheets for devices where the embeds will not show (e.g. Mobile Devices).
+
+We've created a [Puppeteer script](https://github.com/HTTPArchive/almanac.httparchive.org/blob/main/src/README.md#generating-chapter-images) to automate this once the markdown is created in the chapter markdown file. This is the recommended way to generate the images as it's quicker, and ensures consistency of image size and resolution.
+
+### The old method to generate images
+
+** NOTE: NOT THE RECOMMENDED METHOD ANYMORE **
+
+I find the easiest way is to use [Capture node Screenshot](https://developers.google.com/web/updates/2020/08/devtools#capture-node-screenshot) functionality in Chrome Dev Tools (Chrome 86 at least needed). Only issue with this is that Sheets disables right click so you have to hunt for the chart in Element tab of Dev tools - searching for the chart title works. You want the inner element with a width and height style:
 
 ![Chrome Dev Tools Google Sheets Graphic Element](https://user-images.githubusercontent.com/10931297/94041621-66e52f00-fdc2-11ea-95df-0876d1c7c6c7.png)
 
