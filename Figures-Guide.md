@@ -229,6 +229,8 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 }}
 ```
 
+**Tip**: To help ensure that your images are all the standard dimensions, try installing the [Resize Charts](https://workspace.google.com/marketplace/app/resize_charts/10131240662) add-on for Sheets. You could also copy a standard chart from the [data viz gallery](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit#gid=0) and snap the dimensions of your chart to a standard one.
+
 #### Images and Video examples
 
 #### Image with explicit alt attribute example
