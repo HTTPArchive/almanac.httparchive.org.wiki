@@ -137,7 +137,7 @@ This meta data is used to generate the chapter and also display the featured cha
 
 ### Formatting information for your chapter
 
-We write the chapter in markdown and then have to convert to HTML. Personally I've had little success with using automatic tooling to do this and have converted manually. Though rumour has it Rick has an internal-only conversion tool and might be willing to run your chapter through that if you ask him nicely!
+We write the chapter in markdown and then have to convert to HTML. [This extension to Google Docs](https://workspace.google.com/marketplace/app/docs_to_markdown/700168918607), apparently does a decent job of converting the Google Doc to markdown minus the figures.
 
 Below are some tips and tricks for the markdown:
 
