@@ -84,20 +84,7 @@ Analysts are encouraged to present the data in the most readable and interesting
 
 #### Tips for Google Sheets
 
-Please keep the following in mind when creating visuals in Sheets:
-- Use sentence case (first word starts with capital letter, the rest start with lowercase, except for acronyms or proper nouns) for chart titles and also axis titles.
-- Keep to standard charts sizes (600 x 371) as much as possible - [see note below](#non-standard-size-embed-example).
-- Consider the label to use. Are your stats site wide (e.g. HTTP/2)? If so use "websites" for labelling charts and axis, not "sites", nor "pages", and also not "web sites". However if it's markup on the page (e.g. "median web page uses 43 `h1` elements), then "pages" makes more sense than "websites".
-- We have two colours - desktop is in light green, mobile in grey.
-- Grey is preferred primary colour as easier to read. Be conscious when using just the green colour as data labels are difficult to read.
-- It's good to drop secondary (green) data labels if chart is too crowded.
-- Try to include both desktop and mobile, even if similar. It's good to show we've looked at both.
-- If really do only want to only show one, then prefer mobile as we're in a mobile first world nowadays, we have more mobile sites, and some stats (e.g. lighthouse) is only available for mobile.
-- Label Lighthouse and other mobile-only pages as such in the subtitle ([example](https://almanac.httparchive.org/static/images/2020/performance/performance-lighthouse-score-distributions-yoy.png)).
-- Label CrUX as such in the subtitle ([example](https://almanac.httparchive.org/static/images/2020/performance/performance-lcp-by-device.png))
-- Label other third-party data sources in a similar manner.
-- Use reasonably number of decimal places - usually two max, but often one will suffice.
-
+See [Tips and advice](#tips-and-advice) at the bottom of this Wiki for lots of advice on making the best, most consistent, figures in Web Almanac style.
 
 ### Color Scheme
 
