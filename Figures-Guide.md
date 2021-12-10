@@ -10,6 +10,8 @@ We want well-presented figures that are consistent throughout the chapters and a
 - [Who is responsible for creating figures?](#who-is-responsible-for-creating-figures)
 - [Types of visuals in the Web Almanac](#types-of-visuals-in-the-web-almanac)
   - [Google Sheets](#google-sheets)
+    - [Tips for Google Sheets](#tips-for-google-sheets)
+  - [Color scheme](#color-scheme)
   - [Tables](#tables)
   - [Images / Video](#images--video)
   - [Call-out figures](#call-out-figures)
@@ -95,6 +97,28 @@ Please keep the following in mind when creating visuals in Sheets:
 - Label CrUX as such in the subtitle ([example](https://almanac.httparchive.org/static/images/2020/performance/performance-lcp-by-device.png))
 - Label other third-party data sources in a similar manner.
 - Use reasonably number of decimal places - usually two max, but often one will suffice.
+
+
+### Color Scheme
+
+This is the color scheme uses in the Web Almanac:
+
+- Pale green - `#A8CABA` - this is first colour used for desktop stats
+- Dark grey - `#62718B` - this is the second colour used for mobile stats. I think of it more as our primary colour over the green, despite - it being the second colour in our charts as we normally highlight mobile more than desktop.
+- Brown - `#4A3244` - this one is quite dark so tend not to use it
+- Pale yellow - `#FFE599`
+- Pale blue - `#9FC5E8`
+- Pale orange - `#F6B26B`
+- Pale pink - `#EA9999`
+- Yellow - `#FFD966`
+- Blue - `#6D9EEB`
+- Green - `#93C47D`
+- Orange - `#E69138`
+- Red - `E67C73`
+- Yellow - `FEE48C`
+- Amber = `F6B26B`
+
+Some figures (e.g. CrUX) use slightly different colors in line with those brands but in general figures should be using the above colours.
 
 ### Tables
 
