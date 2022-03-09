@@ -24,7 +24,7 @@ Use this page to jot notes for content to include in the 2022 edition. This page
 ## Chapter 11: Privacy
 
 - [cqueern] Adoption of Onion-Location Header 
-  - Just learned there's an [HTTP header](https://community.torproject.org/onion-services/advanced/onion-location/) a site can use to advertise that it's got a corresponding site available as a tor project. Would be interesting to see how many times that header is found in HTTPArchive crawls over time. Optionally this functionality is also available via an HTML meta tag as well.
+  - Just learned there's an [HTTP header](https://community.torproject.org/onion-services/advanced/onion-location/) a site can use to advertise that it's got a corresponding site available as a tor onion site. Would be interesting to see how many times that header is found in HTTPArchive crawls over time. Optionally this functionality is also available via an HTML meta tag as well.
 
 # Part III. Content Publishing
 
