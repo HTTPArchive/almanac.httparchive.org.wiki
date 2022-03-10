@@ -20,6 +20,7 @@ Use this page to jot notes for content to include in the 2022 edition. This page
 - [rviscomi] Chrome's back/forward cache
   - Chrome released a change in January that made more sites eligible for bfcache, which explains the [improvement](https://twitter.com/anniesullie/status/1491399685961293828) to the percent of origins with good CLS
   - Possible new areas of exploration: how many sites are ineligible for bfcache? why? what are the most prevalent 3Ps that disqualify sites from bfcache? (see [`no-unload-listeners`](https://github.com/GoogleChrome/lighthouse/pull/11085) Lighthouse audit)
+- rviscomi: priority hints
 
 ## Chapter 11: Privacy
 
