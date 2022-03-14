@@ -13,6 +13,10 @@ Use this page to jot notes for content to include in the 2022 edition. This page
 
 - [rviscomi] Container queries
 
+## Chapter X: Interop
+
+- [bgrins] Potential new chapter, covering [Interop 2022](https://hacks.mozilla.org/2022/03/interop-2022/) along with notable web compat topics & data
+
 # Part II. User Experience
 
 ## Chapter 9: Accessibility
