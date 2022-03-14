@@ -15,21 +15,21 @@ Use this page to jot notes for content to include in the 2022 edition. This page
 
 # Part II. User Experience
 
+## Chapter 9: Accessibility
+
+- [rviscomi] inert
+
 ## Chapter 10: Performance
 
 - [rviscomi] Chrome's back/forward cache
   - Chrome released a change in January that made more sites eligible for bfcache, which explains the [improvement](https://twitter.com/anniesullie/status/1491399685961293828) to the percent of origins with good CLS
   - Possible new areas of exploration: how many sites are ineligible for bfcache? why? what are the most prevalent 3Ps that disqualify sites from bfcache? (see [`no-unload-listeners`](https://github.com/GoogleChrome/lighthouse/pull/11085) Lighthouse audit)
-- rviscomi: priority hints
+- [rviscomi] priority hints
 
 ## Chapter 11: Privacy
 
 - [cqueern] Adoption of Onion-Location Header 
   - Just learned there's an [HTTP header](https://community.torproject.org/onion-services/advanced/onion-location/) a site can use to advertise that it's got a corresponding site available as a tor onion site. Optionally this functionality is also available via an HTML meta tag as well. In any case, could be interesting to see how many times that header is found in HTTPArchive crawls over time.
-
-## Chapter XX: Accessibility
-
-- [rviscomi] inert
 
 # Part III. Content Publishing
 
