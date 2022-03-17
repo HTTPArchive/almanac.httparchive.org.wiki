@@ -17,6 +17,7 @@ Use this page to jot notes for content to include in the 2022 edition. This page
 
 - [bgrins] Potential new chapter, covering [Interop 2022](https://hacks.mozilla.org/2022/03/interop-2022/) along with notable web compat topics & data
   - [pmeenan, rviscomi] Combine Blink feature usage data with interop data to paint a picture of how well-supported the most popular web platform features are.
+  - [robnyman] Talk about milestones reached in 2022, and show score and implementation trends
 
 # Part II. User Experience
 
