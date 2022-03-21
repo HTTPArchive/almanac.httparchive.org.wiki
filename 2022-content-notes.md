@@ -12,6 +12,7 @@ Use this page to jot notes for content to include in the 2022 edition. This page
 ## Chapter 1: CSS
 
 - [rviscomi] Container queries
+- [rviscomi] `:has`
 
 ## Chapter X: Interop
 
