@@ -13,6 +13,7 @@ Use this page to jot notes for content to include in the 2022 edition. This page
 
 - [rviscomi] Container queries
 - [rviscomi] `:has`
+- [rviscomi] `accent-color`
 
 ## Chapter 3: Markup
 
