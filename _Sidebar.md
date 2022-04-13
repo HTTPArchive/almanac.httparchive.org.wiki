@@ -4,6 +4,8 @@
 
 ## Contributor Guides
 
+### [Section Coordinators' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Section-Coordinators'-Guide)
+### [Content Team Leads' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Content-Team-Leads'-Guide)
 ### [Authors' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Authors'-Guide)
 ### [Reviewers' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Reviewers'-Guide)
 ### [Analysts' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide)
@@ -14,8 +16,6 @@
 - [2019 status](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2019-Translation)
 ### [Developers' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Developers'-Guide)
 - [Technical accomplishments](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Technical-accomplishments)
-### [Content Team Leads' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Content-Team-Leads'-Guide)
-### [Section Leads' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Section-Leads'-Guide)
 
 ## [Git Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Git-Guide)
 ## [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide)
