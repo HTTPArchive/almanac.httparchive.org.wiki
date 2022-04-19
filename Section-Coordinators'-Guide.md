@@ -62,6 +62,16 @@ Before a chapter has a team lead, the coordinator should be keeping the metadata
 
 The other part of the chapter metadata is the "help wanted" labels, which signify that specific roles still need to be filled: coauthors, reviewers, or analysts. We can create a hostlist of all chapters that need a particular role filled and share that with prospective contributors to more easily find a team to join. As roles are filled, team leads should remove these labels.
 
+### Planning content
+
+### Gathering data
+
+#### Validating results
+
+### Drafting content
+
+### Publication
+
 ## How to join
 
 Reach out to rick@httparchive.org if you're interested!
