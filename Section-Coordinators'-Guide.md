@@ -44,6 +44,8 @@ As contributors leave comments to join the team, coordinators should be adding t
 
 Coordinators should be team maintainers with the ability to add new members. Team members will have a "Member" badge next to the emoji selector in their comments. Note that contributors who are returning from a previous project will still have the badge even if they're not necessarily a member of the current year's project. Add them to the team so they can still receive project broadcasts. For all other new contributors, they actually receive an invitation that they need to accept before joining. If a contributor does not accept, the invitation may expire and need to be resent. Contributors with pending invitations can accept by visiting https://github.com/HTTPArchive, where there should be a prompt to accept.
 
+Analysts need special access to the HTTP Archive project on GCP in order to query the dataset without personally incurring any costs. Coordinators should chat with each analyst to get the email address they'll use to access BigQuery and pass those off to Rick or someone with the ability to add members to the GCP project.
+
 #### Picking authors
 
 If a chapter has only one prospective author, they are the de facto content team lead. Most of the time, though, multiple people are interested in authoring the chapter, so we need to pick one to be the lead. That decision is up to the EiC, with input from the coordinator.
@@ -63,6 +65,28 @@ Before a chapter has a team lead, the coordinator should be keeping the metadata
 The other part of the chapter metadata is the "help wanted" labels, which signify that specific roles still need to be filled: coauthors, reviewers, or analysts. We can create a hostlist of all chapters that need a particular role filled and share that with prospective contributors to more easily find a team to join. As roles are filled, team leads should remove these labels.
 
 ### Planning content
+
+Generally, coordinators should look for signs of stagnation and make sure that teams have the resources they need to keep making progress.
+
+Content teams don't need to wait until the team is fully formed to start planning the content. Brainstorming can happen when there's only one contributor on the team. Teams should be brainstorming content in the chapter outline section of their shared doc. We're looking for a high-level table of contents for the chapter that sets the scope of the topics covered. It's common to start with the previous year's published TOC and iterate from there.
+
+Coordinators are the primary reviewers for chapters' outlines and content teams should have the coordinator's LGTM before marking the content planning milestone complete.
+
+Coordinators should look out for signs that the outline may not meet our content quality bar. Content should have a data-driven narrative to explore the state of the web. It's not our goal to write tutorials about how to use a particular technology, we're more interested in its adoption and how it's already being used by the community. Content should also have a sufficient amount of depth to it. If a chapter only consists of one or two metrics, that's a strong signal that it would be better off merging with another chapter or dropped entirely.
+
+While the Web Almanac is a project of the HTTP Archive, we don't necessarily need to rely solely on data from the HTTP Archive. The Chrome UX Report is commonly sourced in Web Almanac queries for real UX data. Other public data sources may be used, but we strongly prefer in-house data whenever possible. If not, the data should come from a trusted source and it would ideally have a transparent methodology of their own, in keeping with our data integrity standards.
+
+#### Preparing for analysis
+
+Authors, reviewers, and analysts should use the planning phase to enumerate each metric that they'll need to substantiate the major topics in the outline. Analysts can refer to past years' queries for inspiration, but often new queries will need to be written.
+
+In order to stay on schedule with a rapid timeline, analysts are strongly encouraged to start drafting their queries during the planning phase, rather than waiting for the Almanac crawl to finish. The project leads are responsible for generating the data needed for the `almanac` dataset on BigQuery and can populate it with sample data from an earlier crawl to facilitate earlier analysis.
+
+A significant benefit of drafting queries this early is that it exposes limitations. If a query is simply infeasible for methodological reasons, the content team can work around it accordingly. If a query requires a new custom metric, which are executed at runtime for each test, the analyst (or someone else on the content team) has time to implement it before the Almanac crawl begins.
+
+Analysis takes a long time, so starting it early should be a very high priority. Analysts should draft their queries as soon as possible. Once the Almanac crawl is completed, they can update their queries to point to that dataset, execute them, and save the results for the content team to start processing.
+
+Coordinators are expected to check in with content team leads to ensure that they're aware of this process and working with their analysts to stay on top of any necessary prep work.
 
 ### Gathering data
 
