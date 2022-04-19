@@ -6,6 +6,18 @@ Section Coordinators are project managers who are responsible for the progress o
 - [Responsibilities](#responsibilities)
   * [Chapter staffing](#chapter-staffing)
   * [Content development](#content-development)
+- [Coordination process](#coordination-process)
+  * [Forming the content team](#forming-the-content-team)
+    * [Adding contributors to the team](#user-content-adding-contributors-to-the-team)
+    * [Picking authors](#picking-authors)
+    * [Chapter metadata](#chapter-metadata)
+    * [Recruiting contributors](#recruiting-contributors)
+  * [Planning content](#planning-content)
+    * [Preparing for analysis](#preparing-for-analysis)
+  * [Gathering data](#gathering-data)
+    * [Validating results](#validating-results)
+  * [Drafting content](#drafting-content)
+  * [Publication](#publication)
 - [How to join](#how-to-join)
 
 ## Commitment summary
