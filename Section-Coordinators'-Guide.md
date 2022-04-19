@@ -80,6 +80,8 @@ The other part of the chapter metadata is the "help wanted" labels, which signif
 
 Coordinators are also liaisons between past and present content teams. Coordinators could ping previous years' content teams to make sure they're aware that the call for contributors is open and try to fill open roles. Unless they've shown interest this year, try to only ping them only once.
 
+You and/or members of the content team are also encouraged to use social media to attract new contributors. Also consider posting the opportunity in common interest groups related to the chapter, for example you can reach out to the WordPress community to staff the CMS chapter. Keep in mind that this might introduce a bias in the content team if they all represented one entity, so consider also reaching out to secondary groups.
+
 ### Planning content
 
 Generally, coordinators should look for signs of stagnation and make sure that teams have the resources they need to keep making progress.
