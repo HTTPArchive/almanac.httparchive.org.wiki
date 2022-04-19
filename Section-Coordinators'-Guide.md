@@ -64,6 +64,10 @@ Before a chapter has a team lead, the coordinator should be keeping the metadata
 
 The other part of the chapter metadata is the "help wanted" labels, which signify that specific roles still need to be filled: coauthors, reviewers, or analysts. We can create a hostlist of all chapters that need a particular role filled and share that with prospective contributors to more easily find a team to join. As roles are filled, team leads should remove these labels.
 
+#### Recruiting contributors
+
+Coordinators are also liaisons between past and present content teams. Coordinators could ping previous years' content teams to make sure they're aware that the call for contributors is open and try to fill open roles. Unless they've shown interest this year, try to only ping them only once.
+
 ### Planning content
 
 Generally, coordinators should look for signs of stagnation and make sure that teams have the resources they need to keep making progress.
