@@ -1,6 +1,8 @@
 ## How can I see last year’s queries?
 These are available at the bottom of each chapter. For example: https://almanac.httparchive.org/en/2021/third-parties#explore-results. There are links to the old results sheet and the SQL queries in our GitHub Repo.
 
+<img width="452" alt="Screenshot of Resource Links section of a Web Almanac chapter" src="https://user-images.githubusercontent.com/10931297/168100913-cdf70cad-a352-4d5a-8569-51d8e18a97d5.png">
+
 ## I don’t want all the data and queries - just a specific one - can I get that?
 We got you covered! Find the graph in the chapter, and in the top right hand corner there is a three dots menu with access to the tab of that graphs data and the actual SQL query.
 
