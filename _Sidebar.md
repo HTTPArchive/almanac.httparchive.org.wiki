@@ -1,5 +1,7 @@
 # [Web Almanac Wiki](https://github.com/HTTPArchive/almanac.httparchive.org/wiki)
 
+## [Frequently Asked Questions](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Frequently-Asked-Questions)
+
 ## [Chapter Lifecycle](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Chapter-Lifecycle)
 
 ## Contributor Guides
