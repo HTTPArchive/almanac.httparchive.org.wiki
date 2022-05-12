@@ -4,6 +4,8 @@ These are available at the bottom of each chapter. For example: https://almanac.
 ## I don’t want all the data and queries - just a specific one - can I get that?
 We got you covered! Find the graph in the chapter, and in the top right hand corner there is a three dots menu with access to the tab of that graphs data and the actual SQL query.
 
+<img width="405" alt="Screenshot of the three dots menu available for each Web Almanac Figure" src="https://user-images.githubusercontent.com/10931297/168100412-b06fcf73-2ce5-4b9e-a26e-de5826e5d572.png">
+
 ## How can I avoid duplication with another chapter?
 My advice is to ignore that for now and concentrate on what YOU want for YOUR chapter! There will inevitably be some duplication as many chapters want to cover some of the same topics. And sometimes that’s not a bad thing (as long as you’re not saying the opposite thing!). Feel free to reach out to other chapters, or nosey in on their issues/doc/slack channels (we’re all about openness and transparency here!) but at this stage every chapter is still figuring out what they want, so you don’t know if you’re duplicating work yet. As I say, worry about what you need for your chapter, and can look at this more later.
 
