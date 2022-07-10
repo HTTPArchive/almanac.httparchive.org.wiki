@@ -101,9 +101,9 @@ This is the color scheme uses in the Web Almanac:
 - Blue - `#6d9eeb`
 - Green - `#93c47d`
 - Orange - `#e69138`
-- Red - `e67c73`
-- Yellow - `fee48c`
-- Amber = `f6b26b`
+- Red - `#e67c73`
+- Yellow - `#fee48c`
+- Amber - `#f6b26b`
 
 Some figures (e.g. CrUX) use slightly different colors in line with those brands but in general figures should be using the above colours.
 
