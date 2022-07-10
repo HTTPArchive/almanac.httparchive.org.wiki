@@ -90,20 +90,20 @@ See [Tips and advice](#tips-and-advice) at the bottom of this Wiki for lots of a
 
 This is the color scheme uses in the Web Almanac:
 
-- Pale green - `#A8CABA` - this is first colour used for desktop stats
-- Dark grey - `#62718B` - this is the second colour used for mobile stats. I think of it more as our primary colour over the green, despite - it being the second colour in our charts as we normally highlight mobile more than desktop.
-- Brown - `#4A3244` - this one is quite dark so tend not to use it
-- Pale yellow - `#FFE599`
-- Pale blue - `#9FC5E8`
-- Pale orange - `#F6B26B`
-- Pale pink - `#EA9999`
-- Yellow - `#FFD966`
-- Blue - `#6D9EEB`
-- Green - `#93C47D`
-- Orange - `#E69138`
-- Red - `E67C73`
-- Yellow - `FEE48C`
-- Amber = `F6B26B`
+- Pale green - `#a8caba` - this is first colour used for desktop stats
+- Dark grey - `#62718b` - this is the second colour used for mobile stats. I think of it more as our primary colour over the green, despite - it being the second colour in our charts as we normally highlight mobile more than desktop.
+- Brown - `#4a3244` - this one is quite dark so tend not to use it
+- Pale yellow - `#ffe599`
+- Pale blue - `#9fc5e8`
+- Pale orange - `#f6b26b`
+- Pale pink - `#ea9999`
+- Yellow - `#ffd966`
+- Blue - `#6d9eeb`
+- Green - `#93c47d`
+- Orange - `#e69138`
+- Red - `e67c73`
+- Yellow - `fee48c`
+- Amber = `f6b26b`
 
 Some figures (e.g. CrUX) use slightly different colors in line with those brands but in general figures should be using the above colours.
 
