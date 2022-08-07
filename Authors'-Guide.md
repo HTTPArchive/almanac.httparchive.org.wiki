@@ -19,7 +19,7 @@ Web Almanac authors are subject matter experts from the web community who write 
     + [Quotes](#quotes)
     + [Asides or note](#asides-or-note)
     + [Links](#links)
-    + [Images, Figures and Tables](#images--figures-and-tables)
+    + [Images, Figures and Tables](#images-figures-and-tables)
 
 ## Commitment summary
 
