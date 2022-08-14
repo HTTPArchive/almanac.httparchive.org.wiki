@@ -6,6 +6,7 @@ Analysts are responsible for researching the stats and trends used throughout th
     + [How to join](#how-to-join)
   * [Expensing queries](#expensing-queries)
   * [Analysis workflow](#analysis-workflow)
+  * [Dates to use](#dates-to-use)
   * [Query conventions](#query-conventions)
     + [Mobile or Desktop or Both?](#mobile-or-desktop-or-both-)
     + [SQL Linting](#sql-linting)
@@ -46,6 +47,21 @@ There could be dozens of queries per chapter, so to help stay organized here is 
 9. To help others interpret the results, leave a comment on the top row of the results with the correct interpretation. For example: "Read as: 4.28% of mobile pages contain images larger than 10 MB".
 10. Authors and reviewers should check the results to make sure they're within expected limits, otherwise the query may need to be rewritten.
 11. When the authors have drafted the chapter, they should leave a placeholder for the data visualization. Generate a chart using the templates provided, publish it to get its embeddable HTML, and replace the placeholder.
+
+## Dates to use
+
+The Web Almanac is an annual publication and we try to enforce a common HTTP Archive run to query for consistency across the Almanac. There has been some suggestions and discussion about making it less annual, or publishing different chapters at different time of years but, for now, it's annual primarily based around the one month's dataset.
+
+We try to use the July dataset for each year, but there have been exceptions, either due to issues with that particular dataset making it less reliable (2020), or when we decided to publish earlier than usual (2022). Even within years, there are some exceptions. Below are the dates for each "Almanac Year" and the exceptions.
+
+Almanac Edition|Dataset to use|Exceptions
+---------------|--------------|-------------------------------------------------------------------------------------------
+           2019|  2019_07_01  | 
+           2020|  2020_08_01  | Lighthouse performance stats were incorrect for Aug and 2020-09-01 should be used for this.
+           2021|  2021_07_01  | WASM used 2021_09_01
+           2022|  2022_06_01  | Parsed CSS data was not available for June and July data should be used. Also 2022_06_09 contains secondary pages for those chapters wanting to use that.
+
+We have a linter to attempt to block incorrect usage when copying queries from year to year. You can prevent the linter from flagging in these edge cases by adding `--noqa: L063` to the end of the SQL line with the "incorrect" date.
 
 ## Query conventions
 
