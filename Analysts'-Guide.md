@@ -57,7 +57,7 @@ We try to use the July dataset for each year, but there have been exceptions, ei
 Almanac Edition|Dataset to use|Exceptions
 ---------------|--------------|-------------------------------------------------------------------------------------------
 2019           |  2019_07_01  | 
-2020           |  2020_08_01  | Lighthouse performance stats were incorrect for Aug and 2020-09-01 should be used for this.
+2020           |  2020_08_01  | HTTP Archive performance stats were incorrect for Aug and 2020-09-01 should be used for this (CrUX data was fine, and should really be used in preference to lab-based results anyway).
 2021           |  2021_07_01  | WASM used 2021_09_01
 2022           |  2022_06_01  | Parsed CSS data was not available for June and July data should be used. Also 2022_06_09 contains home AND secondary pages for those chapters wanting to use that (the home page match the data fro 2022_06_01 as the official run kicked off later in the month and we just marked them as 2022_06_01).
 
