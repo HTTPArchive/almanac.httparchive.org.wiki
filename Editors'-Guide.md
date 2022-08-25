@@ -86,15 +86,16 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Check all external links work.
 * Change all external links (except Wikipedia, MDN and Twitter) links to HTML format with hreflang (`<a hreflang="en" href="https://...">...</a>`) which then give styling on translations to show they are in English (Wikipedia and MDN are automatically handled based on URL, and Twitter offers auto translation so doesn't require this). 
 * Add links to specifications, blog posts, wikipedia for terms, complex subjects or where more reading can be done.
-* Check if graphics look good.
+* Check if graphics look good. Refer to the [Figures guides tip and advice](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#tips-and-advice).
 * Consider adding some [callout quote figures](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#call-out-figure-examples) to break up long periods of text without graphics
 * Check graphic numbering is correct in generated HTML
 * Images should have descriptive names rather than fig5.png for example for SEO benefits and to allow for easier renumbering.
 * Images and graphs should have figure markup as discussed in the [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide).
-* Figures should have very descriptive captions and descriptions, with optional plain text alt attributes.
+* Figures should have very descriptive captions and descriptions.
 * Captions should be in sentence case and end with a period or other punctuation mark like a question mark.
 * Google Sheet gids and SQL links should be provided.
-* If tables are written in HTML (e.g. to allow use of `colspan` and the like) then ensure headers use `th` tags, and add `scope="row"`/`scope="col"` attributes (especially for [complex tables](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#complex-html-table-example)).
+* Tables with numbers should be written in HTML (e.g. to allow use of `class="numeric"`). Make sure they match [this example](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#simple-html-table-example).
+* Pay special attention to [complex tables](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#complex-html-table-example).
 * Merge paragraphs into single lines - do not try to use newlines to format the markdown to avoid word wrap as too difficult to maintain with edits.
 * Numbers less than ten should be written ("nine" not "9") except for percentages, or when part of a sentence already using numbers (e.g. don't write "six out of 15").
 * Code format code and technical items (e.g. HTTP Header names - for example "The `cache-control` header...")
