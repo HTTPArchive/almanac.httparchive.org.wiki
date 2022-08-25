@@ -34,6 +34,7 @@ We want well-presented figures that are consistent throughout the chapters and a
       - [Really Big Number example](#really-big-number-example)
   - [Table examples](#table-examples)
     - [Simple Markdown Table example](#simple-markdown-table-example)
+    - [Simple HTML Table example](#simple-html-table-example)
     - [Complex HTML Table example](#complex-html-table-example)
 - [How to take screenshots of Google Sheet graphics](#how-to-take-screenshots-of-google-sheet-graphics)
   - [The old method to generate images](#the-old-method-to-generate-images)
@@ -336,15 +337,18 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 
 ### Table examples
 
-Tables can be written in HTML or Markdown. Complex tables should be written in HTML with appropriate `colspan`, `rowspan` and `scope` attributes, as shown below.
+Tables should be written in HTML rather than Markdown if containing numbers and the cells should be given `class="numeric"` attributes to right align them.
+
+The easiest way to generate the correct HTML is to copy from Sheets, paste into a GitHub comment (without submitting it!), which will convert to Markdown for you. Then cut and paste into to the chapter markdown and generate the chapter locally. Copy the HTML from DevTools console. Replace the Markdown in the chapter and add the appropriate `class="numeric"` attributes.
+
+Complex tables should be written in HTML with appropriate `colspan`, `rowspan` and `scope` attributes, as shown below.
 
 The `figure_link` macro should be used to create figures names and other links in the caption.
 
 #### Simple Markdown Table example
 
-See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/en/2019/http2#fig-3)
+As per above Markdown tables should only be used for non-numeric data, but may be initially used before converting to HTML later.
 
-```
 <figure markdown>
 | Protocol | Desktop | Mobile | Both   |
 | -------- | ------- | ------ | ------ |
@@ -354,6 +358,54 @@ See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/
 | HTTP/2   | 37.46%  | 35.92% | 36.61% |
 
 <figcaption>{{ figure_link(caption="HTTP version usage for home pages.", sheets_gid="1839783729", sql_file="20_01.sql") }}</figcaption>
+</figure>
+
+Note there needs to be a blank line between the table markdown and the figcaption (so that the markdown convertor knows the table has finished)
+
+
+#### Simple HTML Table example
+
+See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/en/2019/http2#fig-3)
+
+```
+<figure>
+  <table>
+    <thead>
+      <tr>
+        <th>Protocol</th>
+        <th>Desktop</th>
+        <th>Mobile</th>
+        <th>Both</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td></td>
+        <td class="numeric">0.09%</td>
+        <td class="numeric">0.08%</td>
+        <td class="numeric">0.08%</td>
+      </tr>
+      <tr>
+        <td>HTTP/1.0</td>
+        <td class="numeric">0.09%</td>
+        <td class="numeric">0.08%</td>
+        <td class="numeric">0.09%</td>
+      </tr>
+      <tr>
+        <td>HTTP/1.1</td>
+        <td class="numeric">62.36%</td>
+        <td class="numeric">63.92%</td>
+        <td class="numeric">63.22%</td>
+      </tr>
+      <tr>
+        <td>HTTP/2</td>
+        <td class="numeric">37.46%</td>
+        <td class="numeric">35.92%</td>
+        <td class="numeric">36.61%</td>
+      </tr>
+    </tbody>
+  </table>
+  <figcaption>{{ figure_link(caption="HTTP version usage for home pages.") }}</figcaption>
 </figure>
 ```
 
