@@ -360,7 +360,7 @@ As per above Markdown tables should only be used for non-numeric data, but may b
 <figcaption>{{ figure_link(caption="HTTP version usage for home pages.", sheets_gid="1839783729", sql_file="20_01.sql") }}</figcaption>
 </figure>
 
-Note there needs to be a blank line between the table markdown and the figcaption (so that the markdown convertor knows the table has finished)
+Note there needs to be a blank line between the table markdown and the figcaption (so that the markdown convertor knows the table has finished). This blank line is not needed for HTML tables.
 
 
 #### Simple HTML Table example
@@ -408,8 +408,6 @@ See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/
   <figcaption>{{ figure_link(caption="HTTP version usage for home pages.") }}</figcaption>
 </figure>
 ```
-
-Note there needs to be a blank line between the table markdown and the figcaption (so that the markdown convertor knows the table has finished)
 
 #### Complex HTML Table example
 
