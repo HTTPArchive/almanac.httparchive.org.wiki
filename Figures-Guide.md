@@ -152,6 +152,55 @@ For more detailed graphs where listing all the data points is not feasible (or e
 
 > Distribution of 1,000 desktop websites' fast, moderate, and slow FCP. The distribution of fast FCP appears to be linear from 100% to 0% with a slight bulge in the middle.
 
+Pro tip, for larger charts, you can use the following regexs in Visual Studio code to quick convert a table of data rows into roughly what you need:
+
+Find:
+```
+^([a-z ()-]+)\t([0-9.]+%)\t([0-9.]+%)
+```
+
+Replace with:
+```
+`$1` on $2 and $3, 
+```
+
+And then tweak after.
+
+For example this:
+
+data-toggle | 23% | 22%
+-- | -- | --
+data-src | 20% | 20%
+data-target | 20% | 20%
+data-id | 18% | 19%
+data-type | 15% | 15%
+data-href | 9% | 10%
+data-fbcssmodules | 10% | 10%
+data-slick-index | 10% | 9%
+data-google-container-id | 10% | 9%
+data-load-complete | 10% | 9%
+
+Will then become this:
+
+```
+`data-toggle` on 23% of desktop and 22% of mobile pages, 
+`data-src` on 20% and 20%, 
+`data-target` on 20% and 20%, 
+`data-id` on 18% and 19%, 
+`data-type` on 15% and 15%, 
+`data-href` on 9% and 10%, 
+`data-fbcssmodules` on 10% and 10%, 
+`data-slick-index` on 10% and 9%, 
+`data-google-container-id` on 10% and 9%, 
+`data-load-complete` on 10% and 9%, 
+```
+
+Which you can then manually tweak into this:
+
+```
+Barchart showing `data-toggle` is used on 23% of desktop and 22% of mobile pages, `data-src` on 20% and 20% respectively, `data-target` on 20% and 20%, `data-id` on 18% and 19%, `data-type` on 15% and 15%, `data-href` on 9% and 10%, `data-fbcssmodules` on 10% and 10%, `data-slick-index` on 10% and 9%, `data-google-container-id` on 10% and 9%, and finally `data-load-complete` is used on on 10% of mobile and 9% of desktop pages. 
+```
+
 
 ## How to embed figures in the chapters
 
