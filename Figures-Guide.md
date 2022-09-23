@@ -168,6 +168,9 @@ And then tweak after.
 
 For example this:
 
+
+name | desktop | mobile
+-- | -- | --
 data-toggle | 23% | 22%
 data-src | 20% | 20%
 data-target | 20% | 20%
@@ -182,7 +185,8 @@ data-load-complete | 10% | 9%
 Will then become this:
 
 ```
-`data-toggle` on 23% of desktop and 22% of mobile pages, 
+`data-toggle` on 23% and 22%, 
+`data-toggle` on 23% and 22%, 
 `data-src` on 20% and 20%, 
 `data-target` on 20% and 20%, 
 `data-id` on 18% and 19%, 
