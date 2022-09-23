@@ -169,7 +169,6 @@ And then tweak after.
 For example this:
 
 data-toggle | 23% | 22%
--- | -- | --
 data-src | 20% | 20%
 data-target | 20% | 20%
 data-id | 18% | 19%
