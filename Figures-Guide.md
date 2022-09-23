@@ -200,9 +200,7 @@ Will then become this:
 
 Which you can then manually tweak into this:
 
-```
-Barchart showing `data-toggle` is used on 23% of desktop and 22% of mobile pages, `data-src` on 20% and 20% respectively, `data-target` on 20% and 20%, `data-id` on 18% and 19%, `data-type` on 15% and 15%, `data-href` on 9% and 10%, `data-fbcssmodules` on 10% and 10%, `data-slick-index` on 10% and 9%, `data-google-container-id` on 10% and 9%, and finally `data-load-complete` is used on on 10% of mobile and 9% of desktop pages. 
-```
+> Bar chart showing `data-toggle` is used on 23% of desktop and 22% of mobile pages, `data-src` on 20% and 20% respectively, `data-target` on 20% and 20%, `data-id` on 18% and 19%, `data-type` on 15% and 15%, `data-href` on 9% and 10%, `data-fbcssmodules` on 10% and 10%, `data-slick-index` on 10% and 9%, `data-google-container-id` on 10% and 9%, and finally `data-load-complete` is used on on 10% of mobile and 9% of desktop pages. 
 
 My suggested tweaks—as shown in that example—are (assuming bar chart, device and pages of course):
 - some beginning text ("Bar chart showing ")
