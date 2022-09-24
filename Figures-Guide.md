@@ -156,7 +156,7 @@ Pro tip, for larger charts, you can use the following regexs in Visual Studio co
 
 Find:
 ```
-^([a-z0-9 ():_-]+)\t([0-9.]+%)\t([0-9.]+%)
+^([a-z0-9 ():_.-]+)\t([0-9.]+%?)\t([0-9.]+%?)
 ```
 
 Replace with:
