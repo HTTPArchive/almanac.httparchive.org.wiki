@@ -336,9 +336,11 @@ Additionally we have had reports that reusing the same function name in differen
 
 There are also several preprocessed tables to make querying more convenient and cost-effective:
 
-- [response_bodies](https://bigquery.cloud.google.com/table/httparchive:almanac.response_bodies): combination of desktop/mobile response bodies clustered by `client`, `page`, and `url` fields
-- [summary_requests](https://bigquery.cloud.google.com/table/httparchive:almanac.summary_requests): combination of desktop/mobile summary requests clustered by `client`, `page`, and `url` fields. Note that `page` is the URL of the corresponding `pageid` in the summary_pages table.
-- [summary_response_bodies](https://bigquery.cloud.google.com/table/httparchive:almanac.summary_response_bodies): combination of desktop/mobile response bodies and summary requests data joined by `page` and `url` fields, clustered by `client`, `firstHtml`, and `type` fields. This is the preferred table for querying response bodies of a certain type, for example:
+- [response_bodies](https://console.cloud.google.com/bigquery?ws=!1m4!1m3!3m2!1shttparchive!2sresponse_bodies): combination of desktop/mobile response bodies clustered by `client`, `page`, and `url` fields
+
+- [summary_requests](https://console.cloud.google.com/bigquery?ws=!1m4!1m3!3m2!1shttparchive!2ssummary_requests): combination of desktop/mobile summary requests clustered by `client`, `page`, and `url` fields. Note that `page` is the URL of the corresponding `pageid` in the summary_pages table.
+
+- [summary_response_bodies](https://console.cloud.google.com/bigquery?ws=!1m5!1m4!4m3!1shttparchive!2salmanac!3ssummary_response_bodies): combination of desktop/mobile response bodies and summary requests data joined by `page` and `url` fields, clustered by `client`, `firstHtml`, and `type` fields. This is the preferred table for querying response bodies of a certain type, for example:
 
 ```sql
 #standardSQL
