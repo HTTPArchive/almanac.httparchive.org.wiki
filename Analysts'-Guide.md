@@ -2,19 +2,21 @@ Analysts are responsible for researching the stats and trends used throughout th
 
 ## Table of Contents
 
-  * [Commitment summary](#commitment-summary)
-    + [How to join](#how-to-join)
-  * [Expensing queries](#expensing-queries)
-  * [Analysis workflow](#analysis-workflow)
-  * [Dates to use](#dates-to-use)
-  * [Query conventions](#query-conventions)
-    + [Mobile or Desktop or Both?](#mobile-or-desktop-or-both-)
-    + [SQL Linting](#sql-linting)
-  * [Formatting results](#formatting-results)
-  * [A warning on totals](#a-warning-on-totals)
-  * [Almanac custom metrics and UDFs](#almanac-custom-metrics-and-udfs)
-  * [Almanac dataset](#almanac-dataset)
-  * [Rank](#rank)
+- [Table of Contents](#table-of-contents)
+- [Commitment summary](#commitment-summary)
+  - [How to join](#how-to-join)
+- [Expensing queries](#expensing-queries)
+- [Analysis workflow](#analysis-workflow)
+- [Dates to use](#dates-to-use)
+- [Query conventions](#query-conventions)
+  - [Mobile or Desktop or Both?](#mobile-or-desktop-or-both)
+  - [SQL Linting](#sql-linting)
+- [Formatting results](#formatting-results)
+- [A warning on totals](#a-warning-on-totals)
+- [Almanac custom metrics and UDFs](#almanac-custom-metrics-and-udfs)
+- [Almanac dataset](#almanac-dataset)
+- [Rank](#rank)
+- [Appendix](#appendix)
 
 ## Commitment summary
 
@@ -56,7 +58,7 @@ We try to use the July dataset for each year, but there have been exceptions, ei
 
 Almanac Edition|Dataset to use|Exceptions
 ---------------|--------------|-------------------------------------------------------------------------------------------
-2019           |  2019_07_01  | 
+2019           |  2019_07_01  |
 2020           |  2020_08_01  | HTTP Archive performance stats were incorrect for Aug and 2020-09-01 should be used for this (CrUX data was fine, and should really be used in preference to lab-based results anyway).
 2021           |  2021_07_01  | WASM used 2021_09_01
 2022           |  2022_06_01  | Parsed CSS data was not available for June and July data should be used. Also 2022_06_09 contains home AND secondary pages for those chapters wanting to use that (the home page match the data fro 2022_06_01 as the official run kicked off later in the month and we just marked them as 2022_06_01).
@@ -81,15 +83,15 @@ GROUP BY
 2. The next line(s) should be a comment describing what the query is analyzing and the metric ID(s) if relevant
 3. Use uppercase for all SQL keywords (SELECT, COUNT, AS, FROM, etc)
 4. Fields, and tables, are descriptively named in `snake_case` (lowercase and underscore-delimited)
-4. Function names are descriptively named in `camelCase` (lowercase in general with uppercase letter indicating new word) to differentiate them from fields and tables. Do not reuse the exact same function name for different purposes in different queries. See below for [more information on user defined functions](#almanac-custom-metrics-and-udfs).
-5. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
-6. Separate the desktop and mobile results by grouping by client. When using a wildcard, this will be the `_TABLE_SUFFIX` special value.
-7. Filenames should have a `.sql` extension for syntax highlighting in GitHub and other editors, and also allow them to be recognised by the linter (see below).
-8. Filenames should not have spaces in them to make them easier to reference from the web.
+5. Function names are descriptively named in `camelCase` (lowercase in general with uppercase letter indicating new word) to differentiate them from fields and tables. Do not reuse the exact same function name for different purposes in different queries. See below for [more information on user defined functions](#almanac-custom-metrics-and-udfs).
+6. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
+7. Separate the desktop and mobile results by grouping by client. When using a wildcard, this will be the `_TABLE_SUFFIX` special value.
+8. Filenames should have a `.sql` extension for syntax highlighting in GitHub and other editors, and also allow them to be recognised by the linter (see below).
+9. Filenames should not have spaces in them to make them easier to reference from the web.
 
 ### Mobile or Desktop or Both?
 
-In general we would like both data sets queried. It is tempting for some stats to only run one, whether there should not be any difference between the two (e.g. HTTP version supported, or looking at robots.txt), but that makes the assumption that we tests the same sites on both! There is a huge overlap alright, but not exactly the same because we base our crawl on CrUX's list which is based on usage. So https://m.facebook.com might appear on mobile but not on desktop. And maybe facebook forgot to add a robots.txt (or added a really weird one!) to their mobile site?
+In general we would like both data sets queried. It is tempting for some stats to only run one, whether there should not be any difference between the two (e.g. HTTP version supported, or looking at robots.txt), but that makes the assumption that we tests the same sites on both! There is a huge overlap alright, but not exactly the same because we base our crawl on CrUX's list which is based on usage. So <https://m.facebook.com> might appear on mobile but not on desktop. And maybe facebook forgot to add a robots.txt (or added a really weird one!) to their mobile site?
 
 Most stats are available to both, the big exception being Lighthouse which currently is only available for the mobile crawl (due primarily to capacity constraints but something we are working on!).
 
@@ -103,7 +105,7 @@ Most of the above standards will be enforced by the linter ([SQLFluff](https://w
 
 You can run the linter locally if you have a python environment set up, which can be set up with the following commands if using Virtual Env:
 
-```
+```bash
 cd src
 virtualenv --python python3.8 .venv
 source .venv/bin/activate
@@ -112,7 +114,7 @@ pip install -r requirements.txt
 
 Or for those on Windows:
 
-```
+```bash
 cd src
 virtualenv --python python3 .venv
 .venv\Scripts\activate.bat
@@ -123,13 +125,13 @@ The environment will need to be activated each time but the virtual env should o
 
 To lint the 2020 resource-hints SQL files, for example, install the python environment as per above, and then issue the following command:
 
-```
+```bash
 sqlfluff lint ../sql/2020/resource-hints
 ```
 
 This will return errors like the following:
 
-```
+```bash
 % sqlfluff lint ../sql/2020/resource-hints
 == [../sql/2020/resource-hints/adoption_service_workers.sql] FAIL
 L:  25 | P:  26 | L010 | Inconsistent capitalisation of keywords.
@@ -139,6 +141,7 @@ All Finished 📜 🎉!
 ```
 
 This states that:
+
 - On line 25, in position 26 you are using lowercase for keywords (e.g. `as` instead of `AS`) so failed rule L010.
 - Similarly on line 26, position 37.
 - And finally on line 34, position 63 you have an unnecessary comma (e.g. `SELECT a,b, FROM table`) and so failed rule L038. Remove the extra comma.
@@ -149,13 +152,13 @@ If you see any "unparseable" or PRS errors, then this is either an error in your
 
 To attempt to autofix the errors you can use the `fix` command, instead of `lint`:
 
-```
+```bash
 sqlfluff fix ../sql/2020/resource-hints
 ```
 
 Which will produce similar output but with an offer to fix the issues it thinks it can fix:
 
-```
+```bash
 % sqlfluff fix ../sql/2020/resource-hints
 ==== finding fixable violations ====
 == [../sql/2020/resource-hints/adoption_service_workers.sql] FAIL
@@ -169,8 +172,8 @@ Are you sure you wish to attempt to fix these? [Y/n]
 
 If you lint again you should see most of the errors are fixed. Note that not all errors can be autofixed and some will require manual intervention but autofixing is useful for the simple errors. So while it's generally OK to run the `fix` command, do run the `lint` command when all clean to make sure the `fix` command didn't miss any issues.
 
-
 ## Formatting results
+
 When returning a percent value, ensure that the number is between 0 and 1, not 0 and 100 (we used 0 to 100 in 2019 but switched in 2020 to allow easier formatting in Sheets). We also stopped rounding in BigQuery from 2020 onwards and present the full decimal value and round in Sheets.
 
 ```sql
@@ -288,6 +291,7 @@ ORDER BY
 ```
 
 The last looks the simplest and is a very handy way of not having to do another join. However care must be taken with this, as it's easy to get the wrong total with this. In particular:
+
 - `UNNEST` queries change the totals and even using `DISTINCT url` or similar will not remove this as you are doing a `SUM` of those `DISTINCT url`'s rather than a `DISTINCT` of the `SUM`. This often leads to a total much LARGER than expected.
 - `WHERE` clauses are applied before the windowing function, so your total may already be being filtered. This often leads to a total SMALLER than expected.
 - `HAVING` clauses are applied before the windowing function, so your total may already be being filtered. This often leads to a total SMALLER than expected. You can use the `QUALIFY` option instead which is basically the same as `HAVING` but is applied after.
@@ -297,7 +301,8 @@ So for simple functions with no joins, and no filters (using `WHERE` or `HAVING`
 It is always best to include the total in your exports so you can validate the numbers - why is this out of 500 million URLs? I thought our crawl was 7 million URLs?
 
 ## Almanac custom metrics and UDFs
-In the `pages` dataset, there is a payload property of `_almanac` containing an object with several custom metrics. See https://github.com/HTTPArchive/legacy.httparchive.org/blob/master/custom_metrics/almanac.js for the definitions of each metric.
+
+In the `pages` dataset, there is a payload property of `_almanac` containing an object with several custom metrics. See <https://github.com/HTTPArchive/legacy.httparchive.org/blob/master/custom_metrics/almanac.js> for the definitions of each metric.
 
 Sometimes the values in a custom metric are too complex to process using the `JSON_EXTRACT` functions in BigQuery, so you can do more complex analysis with a user-defined function (UDF). In the example below, the UDF parses both the payload JSON and the JSON-encoded `_almanac` custom metric:
 
@@ -330,8 +335,8 @@ As per the example function names should be written in camelCase (`hasModulePrel
 
 Additionally we have had reports that reusing the same function name in different queries being run at the same time (e.g. two tabs in your browser) in the same session, can mix up the results! Sounds like a BigQuery bug if this is the case, but either way it's easily avoided but not reusing the same function name for different functions across queries within the same set of chapter queries.
 
-
 ## Almanac dataset
+
 `httparchive.almanac` is a dataset containing 1k subset tables for all standard datasets (lighthouse, pages, requests, response_bodies, summary_pages, summary_requests, technologies)
 
 There are also several preprocessed tables to make querying more convenient and cost-effective:
@@ -367,12 +372,12 @@ Since the June 2021 crawl, rank data is taken from the CrUX report allowing quer
 Note that the ranks are exclusive, meaning that a URL may only have one rank. For example, the `100000` rank contains 99,000 URLs because the top 1,000 is its own exclusive segment. To include all URLs you may combine the different ranks as follows:
 
 ```sql
-SELECT 
+SELECT
   client,
   rank_grouping,
   COUNT(0) AS total
 FROM (
-  SELECT 
+  SELECT
     _TABLE_SUFFIX AS client,
     rank,
   FROM
@@ -381,7 +386,7 @@ FROM (
 UNNEST([1000, 10000, 100000, 1000000, 10000000]) AS rank_grouping
 WHERE
   rank <= rank_grouping
-GROUP BY 
+GROUP BY
   client,
   rank_grouping
 ORDER BY
