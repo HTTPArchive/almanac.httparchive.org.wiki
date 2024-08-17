@@ -326,6 +326,8 @@ To get all your queries results uploaded to the Google Sheets follow the steps:
 
    It authenticates your Google account in Google Colab to gain access to BigQuery and Google Sheets.
 
+![configuration steps](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/bq_to_sheets_config.png)
+
 5. Adjust parameters and run 'Upload query results' cell
 
    - `filename_match` - regular expression to match the queries to run. Any query that doesn't match will not be run. Wrap the regex in quotes.
@@ -333,6 +335,8 @@ To get all your queries results uploaded to the Google Sheets follow the steps:
    - `dry_run` - check this to run [queries as dry run](https://cloud.google.com/bigquery/docs/running-queries#dry-run). It will give an overview of the queries to be processed and the estimated data processing volumes.
    - `overwrite_sheets` - check this if the query results must overwrite the sheets that already exist.
    - `maximum_tb_billed` - use [the maximum bytes billed](https://cloud.google.com/bigquery/docs/best-practices-costs#restrict-bytes-billed) setting to limit query costs.
+
+![query results uploads](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/bq_to_sheets_uploads.png)
 
 ## Almanac custom metrics and UDFs
 
