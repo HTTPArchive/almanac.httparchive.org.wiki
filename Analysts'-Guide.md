@@ -13,6 +13,7 @@ Analysts are responsible for researching the stats and trends used throughout th
   - [SQL Linting](#sql-linting)
 - [Formatting results](#formatting-results)
 - [A warning on totals](#a-warning-on-totals)
+- [Saving results to the sheets](#saving-results-to-the-sheets)
 - [Almanac custom metrics and UDFs](#almanac-custom-metrics-and-udfs)
 - [Almanac dataset](#almanac-dataset)
 - [Rank](#rank)
@@ -299,6 +300,39 @@ The last looks the simplest and is a very handy way of not having to do another 
 So for simple functions with no joins, and no filters (using `WHERE` or `HAVING`) by all means use the windowing option, but be aware of its limitations.
 
 It is always best to include the total in your exports so you can validate the numbers - why is this out of 500 million URLs? I thought our crawl was 7 million URLs?
+
+## Saving results to the sheets
+
+Once all the queries are ready you can automate this step using [this Colab Notebook](https://colab.research.google.com/github/HTTPArchive/almanac.httparchive.org/blob/privacy-sql-2024/sql/util/bq_to_sheets.ipynb).
+
+To get all your queries results uploaded to the Google Sheets follow the steps:
+
+1. Run 'Download repo' cell
+
+   This will create a local copy of the Almanac repository. It uses the original repo [https://github.com/HTTPArchive/almanac.httparchive.org](https://github.com/HTTPArchive/almanac.httparchive.org) by default.
+
+2. Adjust parameters and run 'Configure the chapter to process' cell
+
+   - `GCP_PROJECT` - the Google Cloud project ID that is used for billing of BigQuery queries (querying permissions required).
+   - `year` - the year of the Almanac edition.
+   - `chapter` - the name of the chapter. It's used to find branch and sql files. See naming conventions in [Analysis Workflow](#analysis-workflow).
+   - `spreadsheet_url` - the spreadsheet designated for your chapter (edit permission required). You can find it in the chapter issue.
+
+3. Run 'Update local branch' cell
+
+   It switches to the designated chapter branch and fetches any new commits.
+
+4. Run 'Authenticate' cell
+
+   It authenticates your Google account in Google Colab to gain access to BigQuery and Google Sheets.
+
+5. Adjust parameters and run 'Upload query results' cell
+
+   - `filename_match` - regular expression to match the queries to run. Any query that doesn't match will not be run. Wrap the regex in quotes.
+   - `filename_match_exclude` - regular expression to skip the queries by the filename. No queries will be skipped if this left empty. Wrap the regex in quotes.
+   - `dry_run` - check this to run [queries as dry run](https://cloud.google.com/bigquery/docs/running-queries#dry-run). It will give an overview of the queries to be processed and the estimated data processing volumes.
+   - `overwrite_sheets` - check this if the query results must overwrite the sheets that already exist.
+   - `maximum_tb_billed` - use [the maximum bytes billed](https://cloud.google.com/bigquery/docs/best-practices-costs#restrict-bytes-billed) setting to limit query costs.
 
 ## Almanac custom metrics and UDFs
 
