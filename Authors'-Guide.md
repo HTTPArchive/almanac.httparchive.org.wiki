@@ -87,6 +87,8 @@ It may also be relevant to use "I" or "this author" to indicate a personal (part
 
 Once you've written your chapter you should submit the chapter in a pull request. Each chapter is written in Markdown ([GitHub flavor](https://guides.github.com/features/mastering-markdown/))
 
+You can download it from Google Doc as Markdown: _File -> Download -> Markdown_.
+
 ### Metadata to add at the top of your chapters.
 
 The first few lines are a set of metadata about the chapter, in `metadata: value` format. The Example for the 2019 HTTP/2 chapter is shown below:
@@ -137,8 +139,7 @@ This meta data is used to generate the chapter and also display the featured cha
 
 ### Formatting information for your chapter
 
-You can download your Google Doc as Markdown: _File -> Download -> Markdown_.
-We edit the chapter in markdown and then convert it to HTML.
+We edit the chapter in markdown and then will need to convert it to HTML.
 
 Below are some tips and tricks for the markdown:
 
