@@ -137,7 +137,8 @@ This meta data is used to generate the chapter and also display the featured cha
 
 ### Formatting information for your chapter
 
-We write the chapter in markdown and then have to convert to HTML: _File -> Download -> Markdown_
+You can download your Google Doc as Markdown: _File -> Download -> Markdown_.
+We edit the chapter in markdown and then convert it to HTML.
 
 Below are some tips and tricks for the markdown:
 
