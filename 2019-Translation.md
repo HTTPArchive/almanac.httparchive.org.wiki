@@ -21,7 +21,7 @@ Caching        | ✓ |   | ✓ | ✓ |   |   |   |   |   |   |   |   |   
 CDN            | ✓ |   |   | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |
 Page Weight    | ✓ |   |   | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |
 Resource Hints | ✓ |   | ✓ | ✓ | ✓ |   |   |   |   |   |   |   |   |   |   |   |
-HTTP/2         | ✓ |   |   | ✓ | ✓ |   |   |   |   |   |   |   |   |   |   |   |
+HTTP           | ✓ |   |   | ✓ | ✓ |   |   |   |   |   |   |   |   |   |   |   |
 
 ### Translation horserace
 
