@@ -23,7 +23,7 @@ Page Weight    | ✓ |   |   | ✓ |   |   |   |   |   | ✓ | ✓ | ✓ 
 Compression    | ✓ |   |   | ✓ |   |   |   |   |   | ✓ | ✓ |   |   |   |   |   |
 Caching        | ✓ |   |   | ✓ |   |   |   |   |   | ✓ |   |   |   |   |   |   |
 Resource Hints | ✓ |   |   | ✓ |   |   |   |   |   | ✓ | ✓ |   |   |   |   |   |
-HTTP/2         | ✓ | ✓ |   | ✓ |   |   |   |   |   | ✓ | ✓ |   |   |   |   |   |
+HTTP           | ✓ | ✓ |   | ✓ |   |   |   |   |   | ✓ | ✓ |   |   |   |   |   |
 
 ### Translation horserace
 
