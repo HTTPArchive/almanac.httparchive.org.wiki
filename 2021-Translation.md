@@ -25,7 +25,7 @@ Compression    | ✓ |   |   | ✓ |   |   |   |   |   |   |   |   |   |   
 Caching        | ✓ |   |   | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |
 CDN            | ✓ |   |   | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |
 Resource Hints | ✓ |   |   | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |
-HTTP/2         | ✓ |   |   | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |
+HTTP           | ✓ |   |   | ✓ |   |   |   |   |   |   |   |   |   |   |   |   |
 
 ### Translation horserace
 
