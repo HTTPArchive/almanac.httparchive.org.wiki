@@ -51,6 +51,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Use two words for "**web server**" as opposed to "webserver"
 * Use one word for "**website**" as opposed to "web site"
 * Use lowercase "**web**" and "**internet**", avoid "World Wide Web"
+* It's ["**home page**"](https://github.com/HTTPArchive/almanac.httparchive.org/issues/3940) not "homepage".
 * It’s [Jamstack](https://github.com/jamstack/jamstack.org/issues/279) not JAMstack, JAMStack or JAM stack
 * [Filename extensions should be avoided](https://developers.google.com/style/filenames#file-type-names)
 * Use one word for "**dataset**" as opposed to "data set"
