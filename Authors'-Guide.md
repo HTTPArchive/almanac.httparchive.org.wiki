@@ -192,13 +192,13 @@ We have translators who translate the chapters. One way we try to highlight exte
 To do this external links should be written in HTML with a `hreflang="en"` attribute.
 
 ```html
-<a hreflang="en" href="https://web.dev/granular-chunking-nextjs/">archivos individuales y más pequeños</a>
+<a hreflang="en" href="https://www.example.com/page">archivos individuales y más pequeños</a>
 ```
 
 Unfortunately markdown does not allow you to add attributes so we cannot use that, hence why we need to revert to HTML links for those external links.
 
 Note that there are some exceptions:
-- Links with `/en/` or `/en-US/` or `https://en.` (e.g. MDN and Wikipedia) have the `(en)` symbol added even without the `hreflang="en"` attribute so can continue to use Markdown links for them.
+- Some sites (e.g. MDN, Wikipedia, web.dev, developer.chrome.com, developers.google.com) have translations available in many languages (though admittedly the latter use machine translations, with limited human input). Therefore we exclude the `hreflang="en"` attribute and so can use standard markup for these.
 - Internal links to other parts of the Web Almanac do not need the `hreflang="en"` attribute, as we aim to have translations. As this is a volunteer effort not all chapters are translated to every language, but more are added all the time, so we live in (perhaps overly optimistic!) hope that they will be eventually!
 
 We can help auto-convert Markdown links to HTML links with a bit of magic regex, so don't worry about this one too much. But thought worth explaining in case you were confused looking at any existing chapters.
