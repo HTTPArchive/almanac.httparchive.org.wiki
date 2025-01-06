@@ -33,7 +33,13 @@ The 2024 project is underway and we're actively looking for analysts! Browse the
 
 ## Expensing queries
 
-The Analysts team will be given BigQuery coupon codes to offset the cost of analysis. To get your code, join the `#web-almanac-analysts` channel on the [HTTP Archive Slack](https://join.slack.com/t/httparchive/shared_invite/zt-45sgwmnb-eDEatOhqssqNAKxxOSLAaA) and ask `@Paul Calvano`.
+The Analysts team will be given BigQuery access on behalf of HTTP Archive GCP project.
+
+To get your access, request to join the [`httparchive-webalmanac-analysts` Google Group](https://groups.google.com/u/2/g/httparchive-webalmanac-analysts/about).
+
+Once the group manager approves your membership you will get a confirmation email and will be able to use ['httparchive' project in the GCP console](https://console.cloud.google.com/bigquery?project=httparchive) for BigQuery analysis.
+
+Make sure you run your queries within this project to avoid any personal costs. And check our [query cost analysis best practices](https://har.fyi/guides/minimizing-costs/).
 
 ## Analysis workflow
 
