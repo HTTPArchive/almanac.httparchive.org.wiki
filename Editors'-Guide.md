@@ -66,6 +66,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Do a global search any change smart quote to standard quotes for consistency (`[“”]` -> `"`, `[‘’]` -> `'`) - these will automatically be converted again on the site build [point Authors to #1485 for any discussion on this](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1485)
 * Check all instances of "it's" to ensure they mean "it is", and if not it should be "its" without apostrophe. In fact I find it better to explicitly change this to "it is" where appropriate.
 * Actually read the chapter now and make the edits.
+* Compare the chapter to the previous year. Large scale copies of text from previous years chapters with updated stats should be rejected.
 * Split up large paragraphs.
 * Split up long sentences.
 * If it takes you several re-reads to understand a sentence/paragraph, then it is probably not clear. Reword.
