@@ -60,7 +60,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 
 * Open a new branch, and edit the Markdown for the chapter (NOT the HTML).
 * Open the page (either in GitHub markdown or preferable by running the latest version of site as per the src/README.md).
-* Copy and paste the body of the chapter into Word.
+* Copy and paste the body of the chapter into your favourite word processor (Word, Google Docs) to help with spelling and grammar checks.
 * Select the whole text and set Language to US English.
 * Run a spell and grammar check, and make any necessary changes in Markdown.
 * Do a global search any change smart quote to standard quotes for consistency (`[“”]` -> `"`, `[‘’]` -> `'`) - these will automatically be converted again on the site build [point Authors to #1485 for any discussion on this](https://github.com/HTTPArchive/almanac.httparchive.org/issues/1485)
