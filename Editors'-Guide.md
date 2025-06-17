@@ -79,7 +79,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Check for proper hyphenation of [third-party](https://github.com/HTTPArchive/almanac.httparchive.org/issues/339) and first-party: with hyphen for adjective (e.g. third-party performance, third-party assets) and without for noun ("The most popular third party is...").
 * Try to avoid over-use of **bold** and even *italics* – Call out figures should be used for important stats, and *italics* should be used for introducing terms.
 * Remove instances of "please" (e.g. "please refer to..."). See [Politeness and use of please](https://developers.google.com/style/tone?hl=en#politeness).
-* Ensure the required meta data is at the top (check a 2019 chapter for what that is)
+* Ensure the required meta data is at the top (check a previous year's chapter for what that is)
 * Check headings - should start with an H2 introduction (`## Introduction`, and not `## Intro`), as the chapter generator will add the H1 chapter title. All other headings should be H2 - H6. Look at the table of contents in generated version to ensure the headings are at correct level.
 * Headings should be sentence case, that is only have first word, proper nouns and acronyms capitalized (e.g. `## How do cache TTLs compare to resource age?`).
 * Headings should have at least one sentence and not be empty (so called ["Stacked headings"](https://pressbooks.bccampus.ca/technicalwriting/chapter/headings/), which are used to group headings but don't have any content themselves). "A heading is like a chapter title; it must have at least a sentence of information below it.  Stacked headings can indicate inefficient organization of information."
