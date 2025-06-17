@@ -96,7 +96,7 @@ The general tone of the Almanac is "work fun", where we get into the weeds of st
 * Images and graphs should have figure markup as discussed in the [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide).
 * Figures should have very descriptive captions and descriptions.
 * Captions should be in sentence case and end with a period or other punctuation mark like a question mark.
-* Google Sheet gids and SQL links should be provided.
+* Google Sheet gids and SQL links should be provided in the figure markup.
 * Tables with numbers should be written in HTML (e.g. to allow use of `class="numeric"`). Make sure they match [this example](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#simple-html-table-example).
 * Pay special attention to [complex tables](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide#complex-html-table-example).
 * Merge paragraphs into single lines - do not try to use newlines to format the markdown to avoid word wrap as too difficult to maintain with edits.
