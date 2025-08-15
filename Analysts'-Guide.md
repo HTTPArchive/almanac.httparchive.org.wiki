@@ -35,9 +35,9 @@ The 2025 project is underway and we're actively looking for analysts! Browse the
 
 The Analysts team will be given BigQuery access on behalf of HTTP Archive GCP project.
 
-To get your access, request to join the [`httparchive-webalmanac-analysts` Google Group](https://groups.google.com/u/2/g/httparchive-webalmanac-analysts/about).
+To get your access, request to join the [`httparchive-webalmanac-analysts` Google Group](https://groups.google.com/u/2/g/httparchive-webalmanac-analysts/about) (please mention your Github username).
 
-Once the group manager approves your membership you will get a confirmation email and will be able to use ['httparchive' project in the GCP console](https://console.cloud.google.com/bigquery?project=httparchive) for BigQuery analysis.
+Once the group managers approve your membership you will get a confirmation email and will be able to use ['httparchive' project in the GCP console](https://console.cloud.google.com/bigquery?project=httparchive) for BigQuery analysis.
 
 Make sure you run your queries within this project to avoid any personal costs. And check our [query cost analysis best practices](https://har.fyi/guides/minimizing-costs/).
 
