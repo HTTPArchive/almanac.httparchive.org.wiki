@@ -10,6 +10,7 @@ Analysts are responsible for researching the stats and trends used throughout th
 - [Dates to use](#dates-to-use)
 - [Query conventions](#query-conventions)
   - [Mobile or Desktop or Both?](#mobile-or-desktop-or-both)
+  - [Home pages or all pages?](#home-pages-or-all-pages)
   - [SQL Linting](#sql-linting)
 - [Formatting results](#formatting-results)
 - [A warning on totals](#a-warning-on-totals)
@@ -52,7 +53,7 @@ There could be dozens of queries per chapter, so to help stay organized here is 
 5. Open up a pull request to merge with the `main` branch, but leave it in draft mode for now. Edit the PR description to contain a checklist of all of the metrics you triaged as feasible in the doc. See [#1087](https://github.com/HTTPArchive/almanac.httparchive.org/pull/1087), for example.
 6. As you write the queries for each metric, add a comment to the top of the query using the description from step 2, and give the file a short and descriptive name, like `pct_large_images.sql`. _(Note that in 2019 we used a system of metric IDs like `01_22.sql`, which made it hard to understand what a query did by its name.)_
 7. When all of the queries have been written, request a review from the [@HTTPArchive/analysts](https://github.com/orgs/HTTPArchive/teams/analysts) team.
-8. When the 2020_08_01 HTTP Archive crawl is complete at the end of August, run each query and save its results to your designated spreadsheet linked from the chapter issue. Each metric's results should be in its own tab, which is named using the file name (eg `pct large images`). See  [visualizations examples](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit).
+8. When the HTTP Archive crawl is complete at the end of July, run each query and save its results to your designated spreadsheet linked from the chapter issue. Each metric's results should be in its own tab, which is named using the file name (eg `pct large images`). See  [visualizations examples](https://docs.google.com/spreadsheets/d/1OtE2wqjGOMy7pRi3uorK7ITVDJXAVoP-r69k8eeKzeU/edit).
 9. To help others interpret the results, leave a comment on the top row of the results with the correct interpretation. For example: "Read as: 4.28% of mobile pages contain images larger than 10 MB".
 10. Authors and reviewers should check the results to make sure they're within expected limits, otherwise the query may need to be rewritten.
 11. When the authors have drafted the chapter, they should leave a placeholder for the data visualization. Generate a chart using the templates provided, publish it to get its embeddable HTML, and replace the placeholder.
@@ -63,14 +64,14 @@ The Web Almanac is an annual publication and we try to enforce a common HTTP Arc
 
 We try to use the July dataset for each year, but there have been exceptions, either due to issues with that particular dataset making it less reliable (2020), or when we decided to publish earlier than usual (2022). Even within years, there are some exceptions. Below are the dates for each "Almanac Year" and the exceptions.
 
-Almanac Edition|Dataset to use|Exceptions
+Almanac Edition|Dataset&nbsp;to&nbsp;use</span>|Exceptions
 ---------------|--------------|-------------------------------------------------------------------------------------------
-2019           |  2019-07-01  |
-2020           |  2020-08-01  | HTTP Archive performance stats were incorrect for Aug and 2020-09-01 should be used for this (CrUX data was fine, and should really be used in preference to lab-based results anyway).
-2021           |  2021-07-01  | WASM used 2021_09_01
-2022           |  2022-06-01  | Parsed CSS data was not available for June and July data should be used. Also 2022_06_09 contains home AND secondary pages for those chapters wanting to use that (the home page match the data fro 2022_06_01 as the official run kicked off later in the month and we just marked them as 2022_06_01).
-2024           |  2024-06-01  | 
-2025           |  2025-07-01  | 
+2019           |  `2019-07-01`  |
+2020           |  `2020-08-01`  | HTTP Archive performance stats were incorrect for Aug and 2020-09-01 should be used for this (CrUX data was fine, and should really be used in preference to lab-based results anyway).
+2021           |  `2021-07-01`  | WASM used `2021-09-01`
+2022           |  `2022-06-01`  | Parsed CSS data was not available for June and July data should be used. Also `2022-06-09` contains home AND secondary pages for those chapters wanting to use that (the home page match the data fro `2022-06-01` as the official run kicked off later in the month and we just marked them as `2022-06-01`).
+2024           |  `2024-06-01`  | 
+2025           |  `2025-07-01`  | 
 
 We have a linter to attempt to block incorrect usage when copying queries from year to year. You can prevent the linter from flagging in these edge cases by adding `--noqa: L063` to the end of the SQL line with the "incorrect" date.
 
@@ -80,10 +81,13 @@ We have a linter to attempt to block incorrect usage when copying queries from y
 #standardSQL
 # The number of unique websites in the July 2019 crawl.
 SELECT
-  _TABLE_SUFFIX AS client,
-  COUNT(DISTINCT url) AS num_pages
+  client,
+  COUNT(DISTINCT page) AS num_pages
 FROM
-  `httparchive.summary_pages.2019_07_01_*`
+  `httparchive.crawl.pages`
+WHERE
+  date = '2024-07-01` AND
+  is_root_page
 GROUP BY
   client
 ```
@@ -94,7 +98,7 @@ GROUP BY
 4. Fields, and tables, are descriptively named in `snake_case` (lowercase and underscore-delimited)
 5. Function names are descriptively named in `camelCase` (lowercase in general with uppercase letter indicating new word) to differentiate them from fields and tables. Do not reuse the exact same function name for different purposes in different queries. See below for [more information on user defined functions](#almanac-custom-metrics-and-udfs).
 6. Table names should always specify the project (`httparchive`) and include both desktop and mobile when possible by using a wildcard (`*`)
-7. Separate the desktop and mobile results by grouping by client. When using a wildcard, this will be the `_TABLE_SUFFIX` special value.
+7. Separate the desktop and mobile results by grouping by client.
 8. Filenames should have a `.sql` extension for syntax highlighting in GitHub and other editors, and also allow them to be recognised by the linter (see below).
 9. Filenames should not have spaces in them to make them easier to reference from the web.
 
@@ -102,11 +106,25 @@ GROUP BY
 
 In general we would like both data sets queried. It is tempting for some stats to only run one, whether there should not be any difference between the two (e.g. HTTP version supported, or looking at robots.txt), but that makes the assumption that we tests the same sites on both! There is a huge overlap alright, but not exactly the same because we base our crawl on CrUX's list which is based on usage. So <https://m.facebook.com> might appear on mobile but not on desktop. And maybe facebook forgot to add a robots.txt (or added a really weird one!) to their mobile site?
 
-Most stats are available to both, the big exception being Lighthouse which currently is only available for the mobile crawl (due primarily to capacity constraints but something we are working on!).
+All stats are available to both. Historically Lighthouse was only available in mobile, but Desktop was added in May 2022
 
-We've also been surprised before when we wouldn't expect there to be much difference, so unless there's a very good reason (e.g. Lighthouse tests are only run on mobile, or it's for the mobile chapter), we recommend to include both - you might be surprised in the differences which makes interesting information to report on! That's not to say that the author needs to include both stats if they are repetitive, but let's at least run the data so they can make that call.
+We've also been surprised before when we wouldn't expect there to be much difference, so unless there's a very good reason, we recommend to include both - you might be surprised in the differences which makes interesting information to report on! That's not to say that the author needs to include both stats if they are repetitive, but let's at least run the data so they can make that call.
 
-If we really do only need to run (or report on) only one, we generally prefer mobile over desktop because 1) We only have certain stats (Lighthouse) for mobile, 2) we've a bigger dataset for mobile and 3) we live in a mobile first world!
+If we really do only need to run (or report on) only one, we generally prefer mobile over desktop because 1) we've a bigger dataset for mobile and 2) we live in a mobile first world!
+
+### Home pages or all pages?
+
+Each sites is crawled twice: once for the home page and with one secondary page as sometimes the home page is not representative of the site.
+
+Consider whether to include:
+
+- Just home page results (`WHERE is_root_page = true`, or shortened to just `WHERE is_root_page`)
+- Both separated, and grouped by `is_root_page` so they can be reported separated to understand the differences
+- Or together as site-level stats (in which case use `COUNT(root_page)` rather than `COUNT(page)` to only count sites).
+
+This can depend on chapter. For example for HTTP chapter it's unlikely to be different between pages so reporting only one is probably the right thing to do. For Page Weight, there can be large differences as the home page is often a "brochure page" with more media, so reporting both separately is likely more interesting. Finally, for the CMS chapter (or the JavaScript chapter) you probably interested whether a technology is used on any part of the site so want combined stats. Do be aware again that you can be surprised with results, so be careful with assumptions like those listed here.
+
+Regardless of what you use, be sure to work appropriately ("home pages use" or "sites use").
 
 ### SQL Linting
 
@@ -189,23 +207,30 @@ When returning a percent value, ensure that the number is between 0 and 1, not 0
 #standardSQL
 # Take the average percent of external stylesheets over all requests.
 SELECT
-  _TABLE_SUFFIX AS client,
- COUNTIF(type = 'css') / COUNT(0) AS pct_stylesheets
+  client,
+  is_root_page,
+  COUNTIF(type = 'css') / COUNT(0) AS pct_stylesheets
 FROM
-  `httparchive.summary_requests.2020_08_01_*`
+  `httparchive.crawl.requests`
+WHERE
+  date = '2024-07-01'
 GROUP BY
-  client
+  client,
+  is_root_page
+ORDER BY
+  client,
+  is_root_page;
 ```
 
 Usually you would sort by `pct` in `DESC`ing order. Try to reuse the column names rather than reimplement the percentage formula in the `ORDER BY` clause too.
 
 ```sql
  SELECT
-  _TABLE_SUFFIX AS client,
+  client,
   element,
-  COUNT(DISTINCT url) AS pages,
+  COUNT(DISTINCT page) AS pages,
   total,
- COUNT(DISTINCT url) / total, 2 AS pct
+ COUNT(DISTINCT page) / total, 2 AS pct
 FROM
   `some_dataset`
 GROUP BY
@@ -228,25 +253,31 @@ You can use CTE (Common Table Expression):
 ```sql
 WITH totals AS (
   SELECT
-    _TABLE_SUFFIX AS _TABLE_SUFFIX,
+    client,
+    is_root_page,
     COUNT(0) AS total
   FROM
-    `httparchive.pages.2021_07_01_*`
+    `httparchive.crawl.pages`
+  WHERE
+    date = '2024-07-01'
   GROUP BY
-    _TABLE_SUFFIX
+    client,
+    is_root_page
 )
 
 SELECT
-  _TABLE_SUFFIX AS client
+  client,
+  is_root_page,
   COUNT(0) AS freq,
   total,
   COUNT(0) / total AS pct
 FROM
-  `httparchive.pages.2021_07_01_*`
+  `httparchive.crawl.pages`
 JOIN
   totals
-USING (_TABLE_SUFFIX)
+USING (client, is_root_page)
 WHERE
+  date = '2024-07-01'
   ...
 GROUP BY
   client
@@ -258,24 +289,30 @@ You can use a subquery:
 
 ```sql
 SELECT
-  _TABLE_SUFFIX AS client,
+  client,
+  is_root_page,
   COUNT(0) AS freq,
   total,
   COUNT(0) / total AS pct
 FROM
-  `httparchive.pages.2021_07_01_*`
+  `httparchive.crawl.pages`
 JOIN
   (
     SELECT
-      _TABLE_SUFFIX AS _TABLE_SUFFIX,
+      client,
+      is_root_page,
       COUNT(0) AS total
     FROM
-      `httparchive.pages.2021_07_01_*`
+      `httparchive.crawl.pages`
+    WHERE
+      date = '2024-07-01'
     GROUP BY
-      _TABLE_SUFFIX
+      client,
+      is_root_page,
   )
-USING (__TABLE_SUFFIX)
+USING (client, is_root_page)
 WHERE
+  date - '2024-07-01'
   ...
 GROUP BY
   client
@@ -287,12 +324,15 @@ Or you can use a [windowing clause](https://cloud.google.com/bigquery/docs/refer
 
 ```sql
 SELECT
-  _TABLE_SUFFIX AS client,
+  client,
   COUNTIF(...) AS freq,
-  SUM(COUNT(DISTINCT url)) OVER (PARTITION BY client) AS total
-  COUNT(0) / SUM(COUNT(DISTINCT url)) OVER (PARTITION BY client) AS pct
+  SUM(COUNT(DISTINCT page)) OVER (PARTITION BY client) AS total
+  COUNT(0) / SUM(COUNT(DISTINCT page)) OVER (PARTITION BY client) AS pct
 FROM
-  `httparchive.pages.2021_07_01_*`
+  `httparchive.crawl.pages`
+WHERE
+  date = '2024-07-01' AND
+  is_roor_page
 GROUP BY
   client
 ORDER BY
@@ -355,12 +395,10 @@ Sometimes the values in a custom metric are too complex to process using the `JS
 ```sql
 #standardSQL
 # 01_15: Percent of pages that include link[rel=modulepreload]
-CREATE TEMP FUNCTION hasModulePreload(payload STRING)
+CREATE TEMP FUNCTION hasModulePreload(link_nodes JSON)
 RETURNS BOOLEAN LANGUAGE js AS '''
   try {
-    var $ = JSON.parse(payload);
-    var almanac = JSON.parse($._almanac);
-    return !!almanac['link-nodes'].find(e => e.rel.toLowerCase() == 'modulepreload');
+    return !!link_nodes.find(e => e.rel.toLowerCase() == 'modulepreload');
   } catch (e) {
     return false;
   }
@@ -368,11 +406,14 @@ RETURNS BOOLEAN LANGUAGE js AS '''
 ''';
 
 SELECT
-  _TABLE_SUFFIX AS client,
-  COUNTIF(hasModulePreload(payload)) AS num_pages,
-  COUNTIF(hasModulePreload(payload)) / COUNT(0) AS pct_modulepreload
+  client,
+  COUNTIF(hasModulePreload(custom_metrics.other.almanac['link-nodes'])) AS num_pages,
+  COUNTIF(hasModulePreload(custom_metrics.other.almanac['link-nodes'])) / COUNT(0) AS pct_modulepreload
 FROM
-  `httparchive.pages.2019_07_01_*`
+  `httparchive.crawl.pages`
+WHERE
+  date = '2024-07-01' AND
+  is_root_page
 GROUP BY
   client
 ```
@@ -380,36 +421,6 @@ GROUP BY
 As per the example function names should be written in camelCase (`hasModulePreload`) rather than snake_case (`has_module_preload`) to help differentiate them from table names.
 
 Additionally we have had reports that reusing the same function name in different queries being run at the same time (e.g. two tabs in your browser) in the same session, can mix up the results! Sounds like a BigQuery bug if this is the case, but either way it's easily avoided but not reusing the same function name for different functions across queries within the same set of chapter queries.
-
-## Almanac dataset
-
-`httparchive.almanac` is a dataset containing 1k subset tables for all standard datasets (lighthouse, pages, requests, response_bodies, summary_pages, summary_requests, technologies)
-
-There are also several preprocessed tables to make querying more convenient and cost-effective:
-
-- [response_bodies](https://console.cloud.google.com/bigquery?ws=!1m4!1m3!3m2!1shttparchive!2sresponse_bodies): combination of desktop/mobile response bodies clustered by `client`, `page`, and `url` fields
-
-- [summary_requests](https://console.cloud.google.com/bigquery?ws=!1m4!1m3!3m2!1shttparchive!2ssummary_requests): combination of desktop/mobile summary requests clustered by `client`, `page`, and `url` fields. Note that `page` is the URL of the corresponding `pageid` in the summary_pages table.
-
-- [summary_response_bodies](https://console.cloud.google.com/bigquery?ws=!1m5!1m4!4m3!1shttparchive!2salmanac!3ssummary_response_bodies): combination of desktop/mobile response bodies and summary requests data joined by `page` and `url` fields, clustered by `client`, `firstHtml`, and `type` fields. This is the preferred table for querying response bodies of a certain type, for example:
-
-```sql
-#standardSQL
-# Calculates the percent of pages that reference the word "almanac" (case-insensitive).
-SELECT
-  client,
-  COUNTIF(REGEXP_CONTAINS(body, '(?i)almanac')) / COUNT(0) AS pct_almanac
-FROM
-  `httparchive.almanac.summary_response_bodies`
-WHERE
-  firstHtml
-GROUP BY
-  client
-```
-
-Note that `summary_response_bodies` is an 18 TB table, but thanks to the clustering, this query is limited to _only_ the response bodies that are marked as `firstHtml`. So the query actually completes in ~13 seconds and consumes only 850 GB.
-
-![image](https://user-images.githubusercontent.com/1120896/62316499-9241e780-b465-11e9-9083-5c493c5c1a63.png)
 
 ## Rank
 
@@ -424,10 +435,13 @@ SELECT
   COUNT(0) AS total
 FROM (
   SELECT
-    _TABLE_SUFFIX AS client,
+    client,
     rank,
   FROM
-    `httparchive.summary_pages.2021_07_01_*`
+    `httparchive.crawl.pages`
+  WHERE
+    date = '2024-07-01' AND
+    is_root_page
   ),
 UNNEST([1000, 10000, 100000, 1000000, 10000000]) AS rank_grouping
 WHERE
