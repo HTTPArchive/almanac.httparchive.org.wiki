@@ -67,7 +67,7 @@ In short - we all are!
 - Analysts should create the data from SQL queries of the HTTP Archive and CrUX datasets.
 - Authors should then review the data and pick which ones they would like to include in the chapter and provide some guidance on what format they want this presented in (chart, tables...etc.)
 - Authors should also select any external data sources (images, videos...etc.) from their experience as experts in the given topic. Images should be copied locally to the chapter directory in git and so authors should ensure they have permission to use any external images.
-- Analysts should then create the charts in Google Sheets, export the fallback images and add to Git, and provide the basic markup to the Authors as described below.
+- Analysts should then create the charts in Google Sheets, export the fallback images (there's a script for that!) and add to Git, and provide the basic markup to the Authors as described below.
 - Authors should then add/review Captions and Descriptions as they are the writers not the Analysts.
 - Once a chapter is ready for review, Reviewers should review the figures and ensure they are technically correct and back up what is being stated in the text.
 - Editors should review figures to ensure they are marked up correctly, are descriptive, easily understood by non-experts, and follow a consistent style across chapters.
