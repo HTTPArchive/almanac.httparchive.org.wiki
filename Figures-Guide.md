@@ -393,37 +393,17 @@ See [how this looks in the 2019 CSS chapter](https://almanac.httparchive.org/en/
 
 ### Table examples
 
-Tables should be written in HTML rather than Markdown if containing numbers and the cells should be given `class="numeric"` attributes to right align them.
+Tables should be written in HTML rather than Markdown and, if containing numbers then the cells should be given `class="numeric"` attributes to right align them.
 
 The easiest way to generate the correct HTML is to copy from Sheets, paste into a GitHub comment (without submitting it!), which will convert to Markdown for you. Then cut and paste into to the chapter markdown and generate the chapter locally. Copy the HTML from DevTools console. Replace the Markdown in the chapter and add the appropriate `class="numeric"` attributes.
 
 Complex tables should be written in HTML with appropriate `colspan`, `rowspan` and `scope` attributes, as shown below.
 
-The `figure_link` macro should be used to create figures names and other links in the caption.
-
-#### Simple Markdown Table example
-
-As per above Markdown tables should only be used for non-numeric data, but may be initially used before converting to HTML later.
-
-```
-<figure markdown>
-| Protocol | Desktop | Mobile | Both   |
-| -------- | ------- | ------ | ------ |
-|          |  0.09%  |  0.08% |  0.08% |
-| HTTP/1.0 |  0.09%  |  0.08% |  0.09% |
-| HTTP/1.1 | 62.36%  | 63.92% | 63.22% |
-| HTTP/2   | 37.46%  | 35.92% | 36.61% |
-
-<figcaption>{{ figure_link(caption="HTTP version usage for home pages.", sheets_gid="1839783729", sql_file="20_01.sql") }}</figcaption>
-</figure>
-```
-
-Note there needs to be a blank line between the table markdown and the figcaption (so that the markdown convertor knows the table has finished). This blank line is not needed for HTML tables.
-
+The `figure_link` macro should be used to create figures names and links to the sheets and SQL as appropriate.
 
 #### Simple HTML Table example
 
-See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/en/2019/http2#fig-3)
+See [how this looks in the 2020 HTTP/2 chapter](https://almanac.httparchive.org/en/2020/http2#fig-4)
 
 ```
 <figure>
@@ -433,37 +413,27 @@ See [how this looks in the 2019 HTTP/2 chapter](https://almanac.httparchive.org/
         <th>Protocol</th>
         <th>Desktop</th>
         <th>Mobile</th>
-        <th>Both</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td></td>
-        <td class="numeric">0.09%</td>
-        <td class="numeric">0.08%</td>
-        <td class="numeric">0.08%</td>
-      </tr>
-      <tr>
         <td>HTTP/1.0</td>
-        <td class="numeric">0.09%</td>
-        <td class="numeric">0.08%</td>
-        <td class="numeric">0.09%</td>
+        <td class="numeric">0.06%</td>
+        <td class="numeric">0.05%</td>
       </tr>
       <tr>
         <td>HTTP/1.1</td>
-        <td class="numeric">62.36%</td>
-        <td class="numeric">63.92%</td>
-        <td class="numeric">63.22%</td>
+        <td class="numeric">49.22%</td>
+        <td class="numeric">50.05%</td>
       </tr>
       <tr>
         <td>HTTP/2</td>
-        <td class="numeric">37.46%</td>
-        <td class="numeric">35.92%</td>
-        <td class="numeric">36.61%</td>
+        <td class="numeric">49.97%</td>
+        <td class="numeric">49.28%</td>
       </tr>
     </tbody>
   </table>
-  <figcaption>{{ figure_link(caption="HTTP version usage for home pages.") }}</figcaption>
+  <figcaption>{{ figure_link(caption="HTTP version usage for home pages.", sheets_gid="1447413141", sql_file="measure_of_all_http_versions_for_main_page_of_all_sites.sql") }}</figcaption>
 </figure>
 ```
 
