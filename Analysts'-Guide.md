@@ -73,7 +73,7 @@ Almanac Edition|Dataset&nbsp;to&nbsp;use</span>|Exceptions
 2024           |  `2024-06-01`  | 
 2025           |  `2025-07-01`  | 
 
-We have a linter to attempt to block incorrect usage when copying queries from year to year. You can prevent the linter from flagging in these edge cases by adding `--noqa: L063` to the end of the SQL line with the "incorrect" date.
+We have a linter to attempt to block incorrect usage when copying queries from year to year. You can prevent the linter from flagging in these edge cases by adding `--noqa: CV09` to the end of the SQL line with the "incorrect" date.
 
 ## Query conventions
 
