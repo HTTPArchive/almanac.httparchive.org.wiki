@@ -15,6 +15,7 @@
 - [Reviewers' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Reviewers'-Guide)
 - [Analysts' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Analysts'-Guide)
 - [Editors' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Editors'-Guide)
+- [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide)
 
 ### [Translators' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Translators'-Guide)
 
@@ -30,4 +31,3 @@
 
 ## [Git Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Git-Guide)
 
-## [Figures Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Figures-Guide)
