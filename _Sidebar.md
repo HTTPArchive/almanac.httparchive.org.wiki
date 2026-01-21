@@ -19,6 +19,7 @@
 
 ### [Translators' Guide](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/Translators'-Guide)
 
+- [2025 status](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2025-Translation)
 - [2024 status](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2024-Translation)
 - [2022 status](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2022-Translation)
 - [2021 status](https://github.com/HTTPArchive/almanac.httparchive.org/wiki/2021-Translation)
